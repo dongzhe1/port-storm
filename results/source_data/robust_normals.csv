@@ -1,241 +1,241 @@
 variant,outcome,intensity,n,ratio,lo,hi
-default,"Total CO2, storm window",Tropical storm <50 kt,223,0.8228070016260224,0.7398133341629322,0.9117137523995418
-default,"Total CO2, storm window",Strong TS 50–63 kt,54,0.7336611502530068,0.6648306086780139,0.7735046757278805
-default,"Total CO2, storm window",Hurricane ≥64 kt,67,0.47105590776150985,0.358279067336933,0.5892209083001771
-default,"Total CO2, after window",Tropical storm <50 kt,223,1.037738130251944,0.970707501794757,1.104228164633274
-default,"Total CO2, after window",Strong TS 50–63 kt,54,1.022302680913829,0.9664206252811849,1.0735434004339552
-default,"Total CO2, after window",Hurricane ≥64 kt,67,1.077290597739001,0.9714061715036489,1.1874083173535148
-default,"Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9400086268282893,0.8821203930121185,0.9960717809573302
-default,"Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9159384618899529,0.8100988207419517,0.9708551744090554
-default,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.65470564637257,0.49754908637496853,0.8099985953813705
-default,"Berth CO2, storm window",Tropical storm <50 kt,223,0.894165857150674,0.7720510621777885,1.0095054142150441
-default,"Berth CO2, storm window",Strong TS 50–63 kt,54,0.9210856058655092,0.7331539049848325,1.0257619777100608
-default,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.523889808006998,0.3798071202623399,0.6842282083320493
-default,"Anchorage vessel-hours, after window",Tropical storm <50 kt,180,1.149417146256339,0.9922152462239194,1.3697272534860512
-default,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,43,1.0222965928180656,0.919596156068628,1.1137020476269572
-default,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.3802253739615633,1.2665065525251198,1.5286511996734695
-default,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.1907309311764307,0.982400740800708,1.4319455688736629
-default,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1379360431757213,1.0208613336948258,1.3899942155618559
-default,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.5255424986167476,1.0471708679533367,2.1529435550353093
-default,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8283551342057427,0.7123461437569206,0.9355184214477513
-default,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6476224516184811,0.5689909963758419,0.7946196561880382
-default,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.502562462079139,0.3483440642956842,0.6712402215015609
+default,"Total CO2, storm window",Tropical storm <50 kt,220,0.8468576034721373,0.763709838420139,0.9341547249105507
+default,"Total CO2, storm window",Strong TS 50–63 kt,52,0.7209958286150064,0.6267554315216164,0.7725414665961021
+default,"Total CO2, storm window",Hurricane ≥64 kt,67,0.4695103743033432,0.34598314367517874,0.5928320032878581
+default,"Total CO2, after window",Tropical storm <50 kt,220,1.0553290786481624,1.0180340488243458,1.0923517761759125
+default,"Total CO2, after window",Strong TS 50–63 kt,52,1.041383980104132,0.9890882607568794,1.0967459968138624
+default,"Total CO2, after window",Hurricane ≥64 kt,67,1.077251769626228,0.9738420695877867,1.1955037800976323
+default,"Total vessel-hours, storm window",Tropical storm <50 kt,220,0.9391606711577212,0.8906430372453175,0.9855450072406783
+default,"Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.9071949326693013,0.8042102717513662,0.9640104391567509
+default,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6676901757818836,0.5280431193557316,0.8098036677980495
+default,"Berth CO2, storm window",Tropical storm <50 kt,220,0.8904369035683548,0.7679621537394172,1.0088838031093623
+default,"Berth CO2, storm window",Strong TS 50–63 kt,52,0.8673025492005535,0.6450820349720664,0.9924172354903382
+default,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.46924100067687324,0.32671122253383084,0.6210195118374481
+default,"Anchorage vessel-hours, after window",Tropical storm <50 kt,179,1.1718269476576024,1.0335819330929394,1.3808603670816173
+default,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,42,1.033379509679936,0.9428087564661842,1.120246878509438
+default,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.4054501784089253,1.2678173711548761,1.5927324951093484
+default,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.2280864522863428,1.0267152589829698,1.4718814695905753
+default,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1530954224788834,0.9995707797152914,1.4491034203643176
+default,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.570247025144952,1.0962199149791516,2.210047653268445
+default,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8171482728745858,0.7020065525321598,0.9222882556591454
+default,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6252477404441227,0.5362687662428987,0.7825719457063661
+default,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4816900221884693,0.33200062921860785,0.644465607290397
 default,"Port calls, storm window",Tropical storm <50 kt,174,0.7735004440029247,0.6530722628459414,0.9095226233548841
 default,"Port calls, storm window",Strong TS 50–63 kt,43,0.6884857780670638,0.5573593472648345,0.8743655086106682
 default,"Port calls, storm window",Hurricane ≥64 kt,52,0.46086704499314374,0.3008326032724838,0.6117076401099646
-"reference [-60,-11]","Total CO2, storm window",Tropical storm <50 kt,223,0.8221991768084166,0.7462113894857273,0.9047370439074545
-"reference [-60,-11]","Total CO2, storm window",Strong TS 50–63 kt,54,0.7263520574525549,0.6610541165318132,0.7624510455239923
-"reference [-60,-11]","Total CO2, storm window",Hurricane ≥64 kt,67,0.4736114204224177,0.36046509425369494,0.5873950403868287
-"reference [-60,-11]","Total CO2, after window",Tropical storm <50 kt,223,1.0344999010543965,0.9633313372172285,1.1077906626244525
-"reference [-60,-11]","Total CO2, after window",Strong TS 50–63 kt,54,1.016841096471894,0.9595013506384232,1.080171278516202
-"reference [-60,-11]","Total CO2, after window",Hurricane ≥64 kt,67,1.0751344435430341,0.9712070812248915,1.1866429752375214
-"reference [-60,-11]","Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9368326524572544,0.8872576462055509,0.9847581178498915
-"reference [-60,-11]","Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9076347336239527,0.8043822504532017,0.9592979120644365
-"reference [-60,-11]","Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6566674845585915,0.49939972537847,0.8154729827097682
-"reference [-60,-11]","Berth CO2, storm window",Tropical storm <50 kt,223,0.8958285613068275,0.7866432133618654,1.0072109412219254
-"reference [-60,-11]","Berth CO2, storm window",Strong TS 50–63 kt,54,0.9132395871299349,0.7284404747660399,1.012123463851993
-"reference [-60,-11]","Berth CO2, storm window",Hurricane ≥64 kt,67,0.5327873565263229,0.3909250256501779,0.6878319678182034
-"reference [-60,-11]","Anchorage vessel-hours, after window",Tropical storm <50 kt,180,1.1394162892708657,0.9651535378820929,1.3746730943113332
-"reference [-60,-11]","Anchorage vessel-hours, after window",Strong TS 50–63 kt,43,0.9882293511804271,0.9056109925475782,1.0816636386756713
-"reference [-60,-11]","Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.3877319827758805,1.260424530530017,1.5315554268293206
-"reference [-60,-11]","Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.2184183836369207,1.0022878279335183,1.4663938531319467
-"reference [-60,-11]","Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1394433840429612,0.9992121436950083,1.4422714030657646
-"reference [-60,-11]","Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.5331831823650763,1.0605080311932964,2.0990634460775737
-"reference [-60,-11]","Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8315922484314763,0.7136367479042641,0.9381453163833778
-"reference [-60,-11]","Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6564231576812812,0.5768581574014481,0.8087645235028454
-"reference [-60,-11]","Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.5031458785958078,0.3487654009763022,0.66907999882262
+"reference [-60,-11]","Total CO2, storm window",Tropical storm <50 kt,220,0.8462137412378988,0.7624173257185626,0.9311475621439238
+"reference [-60,-11]","Total CO2, storm window",Strong TS 50–63 kt,52,0.7133814983353558,0.6220827979700696,0.764465212850111
+"reference [-60,-11]","Total CO2, storm window",Hurricane ≥64 kt,67,0.4724088329113229,0.3472633024612213,0.5970670452432674
+"reference [-60,-11]","Total CO2, after window",Tropical storm <50 kt,220,1.0509570140923514,1.0143091548206482,1.0874577362593385
+"reference [-60,-11]","Total CO2, after window",Strong TS 50–63 kt,52,1.0334336847900714,0.9825255175541366,1.0898023819233082
+"reference [-60,-11]","Total CO2, after window",Hurricane ≥64 kt,67,1.0767786628000002,0.9782009440992118,1.1927302743726258
+"reference [-60,-11]","Total vessel-hours, storm window",Tropical storm <50 kt,220,0.9351544859594296,0.8882325348907782,0.9809155757252214
+"reference [-60,-11]","Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.903223752502121,0.8013754737022831,0.9552340691024745
+"reference [-60,-11]","Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6691659239463209,0.5290730625660468,0.8125115864308134
+"reference [-60,-11]","Berth CO2, storm window",Tropical storm <50 kt,220,0.88298396210788,0.7604329712716311,1.0044470687664644
+"reference [-60,-11]","Berth CO2, storm window",Strong TS 50–63 kt,52,0.8638850189982374,0.6412574928993744,0.9856502499837481
+"reference [-60,-11]","Berth CO2, storm window",Hurricane ≥64 kt,67,0.4743941183145989,0.3362625977079316,0.6232295501243301
+"reference [-60,-11]","Anchorage vessel-hours, after window",Tropical storm <50 kt,179,1.1591239452309783,1.0107486928870837,1.3708516424948067
+"reference [-60,-11]","Anchorage vessel-hours, after window",Strong TS 50–63 kt,42,0.9975201641794905,0.9186191480465892,1.0919046781584052
+"reference [-60,-11]","Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.4072226200519469,1.2534172489003408,1.6037610635282509
+"reference [-60,-11]","Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.2537788717236475,1.0630495206674595,1.4794426688501547
+"reference [-60,-11]","Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1458291983848197,0.9773310312742206,1.4588220740562623
+"reference [-60,-11]","Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.6062118882423244,1.1679425933875367,2.1729330662772277
+"reference [-60,-11]","Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8182986054498422,0.7027470064681768,0.9212554627432656
+"reference [-60,-11]","Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6390589404817756,0.549987813296341,0.8019286750955036
+"reference [-60,-11]","Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.48019926850691785,0.33206275339096186,0.6427304543338905
 "reference [-60,-11]","Port calls, storm window",Tropical storm <50 kt,174,0.7776419263780106,0.6536101118765344,0.9187546840659491
 "reference [-60,-11]","Port calls, storm window",Strong TS 50–63 kt,43,0.684201757472689,0.5542152430267069,0.8642779179592249
 "reference [-60,-11]","Port calls, storm window",Hurricane ≥64 kt,52,0.4624564527093034,0.3021371805190941,0.6102408149401829
-"reference [-30,-8]","Total CO2, storm window",Tropical storm <50 kt,222,0.8218537448209484,0.7403375601857012,0.9030483253294386
-"reference [-30,-8]","Total CO2, storm window",Strong TS 50–63 kt,54,0.7528197967964352,0.6819233119319255,0.7869691194281365
-"reference [-30,-8]","Total CO2, storm window",Hurricane ≥64 kt,67,0.4663644715999204,0.3550383334965911,0.5794109578027162
-"reference [-30,-8]","Total CO2, after window",Tropical storm <50 kt,222,1.0284010623893252,0.9604125741616992,1.097209861012852
-"reference [-30,-8]","Total CO2, after window",Strong TS 50–63 kt,54,1.0527551028490694,1.0046693375795033,1.097073222837574
-"reference [-30,-8]","Total CO2, after window",Hurricane ≥64 kt,67,1.0558288965509723,0.9614142985287412,1.155962275339627
-"reference [-30,-8]","Total vessel-hours, storm window",Tropical storm <50 kt,222,0.9321017249700655,0.8723006929072541,0.9838676176885317
-"reference [-30,-8]","Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9298257890283906,0.8250522179343249,0.9810486345979819
-"reference [-30,-8]","Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6468109200530525,0.49622181089685047,0.797091545861759
-"reference [-30,-8]","Berth CO2, storm window",Tropical storm <50 kt,222,0.8951285302286383,0.7652930204746151,1.0054149337776337
-"reference [-30,-8]","Berth CO2, storm window",Strong TS 50–63 kt,54,0.9258649139193196,0.740991112175429,1.0344517045858126
-"reference [-30,-8]","Berth CO2, storm window",Hurricane ≥64 kt,67,0.5185874804702987,0.3790510980302073,0.6712070578685846
-"reference [-30,-8]","Anchorage vessel-hours, after window",Tropical storm <50 kt,180,1.1361541854380555,0.9757741732555671,1.3604727762101296
-"reference [-30,-8]","Anchorage vessel-hours, after window",Strong TS 50–63 kt,43,1.033548533505777,0.942434275838659,1.1715124063136588
-"reference [-30,-8]","Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.386945184734004,1.307763180564265,1.4934071629899708
-"reference [-30,-8]","Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.1934765376872363,0.9884684686518768,1.4405140871001456
-"reference [-30,-8]","Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1680011393474772,1.0880776981318723,1.374625747498696
-"reference [-30,-8]","Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.5904138518265671,1.0843287773306873,2.2077404079691605
-"reference [-30,-8]","Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8125297047474974,0.6981459829785378,0.9138998985821936
-"reference [-30,-8]","Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6654416266600945,0.584070859607372,0.792942295582306
-"reference [-30,-8]","Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.48828505952470874,0.3383718424696266,0.6526288471646395
-"reference [-30,-8]","Port calls, storm window",Tropical storm <50 kt,173,0.7788226763299022,0.6548069038004789,0.9141983797310387
+"reference [-30,-8]","Total CO2, storm window",Tropical storm <50 kt,218,0.842872892009794,0.7622431784433251,0.9253517822650761
+"reference [-30,-8]","Total CO2, storm window",Strong TS 50–63 kt,52,0.7449469127932992,0.6464160945099504,0.7957238277294266
+"reference [-30,-8]","Total CO2, storm window",Hurricane ≥64 kt,67,0.4643389665345754,0.34347360418667267,0.5816438200573546
+"reference [-30,-8]","Total CO2, after window",Tropical storm <50 kt,218,1.0467271226968473,1.0052870963842884,1.0862413480038597
+"reference [-30,-8]","Total CO2, after window",Strong TS 50–63 kt,52,1.0769298446047217,1.0259203247004802,1.1234470740615452
+"reference [-30,-8]","Total CO2, after window",Hurricane ≥64 kt,67,1.060609335334522,0.9623599291278357,1.1725853154131292
+"reference [-30,-8]","Total vessel-hours, storm window",Tropical storm <50 kt,218,0.9330351693566475,0.8844601982051826,0.9760426154903821
+"reference [-30,-8]","Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.9246035936986693,0.8168768996087915,0.9816163698702871
+"reference [-30,-8]","Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.656008790961795,0.5189799963238471,0.7942876056798054
+"reference [-30,-8]","Berth CO2, storm window",Tropical storm <50 kt,218,0.8857011147595127,0.7555419712628251,1.001851340262291
+"reference [-30,-8]","Berth CO2, storm window",Strong TS 50–63 kt,52,0.8722625436027236,0.6465626419456201,1.0092435373463053
+"reference [-30,-8]","Berth CO2, storm window",Hurricane ≥64 kt,67,0.46124664239995206,0.3220769851727272,0.6042261184658826
+"reference [-30,-8]","Anchorage vessel-hours, after window",Tropical storm <50 kt,178,1.15598451869582,1.0209680249397661,1.3706309975096787
+"reference [-30,-8]","Anchorage vessel-hours, after window",Strong TS 50–63 kt,42,1.0478354870266406,0.9520225842390296,1.1831885099588997
+"reference [-30,-8]","Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.4022131447176622,1.3029066862318368,1.5448870715893712
+"reference [-30,-8]","Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.238419934827719,1.0519806856556297,1.458965217988082
+"reference [-30,-8]","Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1784516844315647,1.0755887317317716,1.4597238042842067
+"reference [-30,-8]","Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.6265332577864895,1.181882186213605,2.2165654159870223
+"reference [-30,-8]","Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8078108830222415,0.6948812271684087,0.9111037856253851
+"reference [-30,-8]","Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6416239704074346,0.5500965700799444,0.7897607632840822
+"reference [-30,-8]","Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4680407556772712,0.32381487401606324,0.6242451146956692
+"reference [-30,-8]","Port calls, storm window",Tropical storm <50 kt,172,0.7781436089121125,0.6531246640995886,0.9141986800693969
 "reference [-30,-8]","Port calls, storm window",Strong TS 50–63 kt,43,0.6900623153732426,0.5748850332720816,0.8498308125504846
 "reference [-30,-8]","Port calls, storm window",Hurricane ≥64 kt,52,0.4557870804026457,0.29852571970219594,0.6063278362574084
-no day pooling,"Total CO2, storm window",Tropical storm <50 kt,223,0.8170929605673559,0.7324988727871922,0.9051569167377836
-no day pooling,"Total CO2, storm window",Strong TS 50–63 kt,54,0.7216462714464433,0.6543270930478867,0.7609077350400928
-no day pooling,"Total CO2, storm window",Hurricane ≥64 kt,67,0.4645179624513564,0.35184392541768517,0.5819379860565771
-no day pooling,"Total CO2, after window",Tropical storm <50 kt,223,1.0385900852724672,0.9717875214381105,1.1056946431696557
-no day pooling,"Total CO2, after window",Strong TS 50–63 kt,54,1.0132920580469296,0.9608297733961529,1.0606232997362344
-no day pooling,"Total CO2, after window",Hurricane ≥64 kt,67,1.0672784785656952,0.9586907084927783,1.1814951645177707
-no day pooling,"Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9378859076764965,0.8784004175068649,0.9933931036050827
-no day pooling,"Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.913713023672712,0.8048021044735685,0.97100664685502
-no day pooling,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6483783375766089,0.4924892205279231,0.8016403059273564
-no day pooling,"Berth CO2, storm window",Tropical storm <50 kt,223,0.8794406341261085,0.7574062776459946,0.9952710459424006
-no day pooling,"Berth CO2, storm window",Strong TS 50–63 kt,54,0.9075177736372523,0.7241535966319518,1.0018309525456517
-no day pooling,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.5189054517327334,0.37369012891209685,0.6879946629288873
-no day pooling,"Anchorage vessel-hours, after window",Tropical storm <50 kt,187,1.1441337921596964,0.9859591216816774,1.3626682727662356
-no day pooling,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,46,1.0163016782305812,0.9035237056060509,1.1094055847814248
-no day pooling,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.366323814451361,1.249752015715698,1.5077995444301566
-no day pooling,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,132,1.161948806526369,0.9498341387026915,1.4032757330829295
-no day pooling,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,30,1.1483255043127958,1.020974478031603,1.4584591371177233
-no day pooling,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,34,1.463236974793529,0.9882177699104049,2.0367403698375055
-no day pooling,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.827184628184865,0.707775945126493,0.9367673254331981
-no day pooling,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.641893790184021,0.5707370756873792,0.7747581203072514
-no day pooling,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.47904167109621437,0.3309449798018988,0.6532349000537154
+no day pooling,"Total CO2, storm window",Tropical storm <50 kt,220,0.8390851663724551,0.7579290030467841,0.9255448645660962
+no day pooling,"Total CO2, storm window",Strong TS 50–63 kt,52,0.7107099429735639,0.6235625129521523,0.7658501742720071
+no day pooling,"Total CO2, storm window",Hurricane ≥64 kt,67,0.46544039885042454,0.338580029663348,0.5947733811038293
+no day pooling,"Total CO2, after window",Tropical storm <50 kt,220,1.055364506750496,1.0161083806934534,1.094662469809734
+no day pooling,"Total CO2, after window",Strong TS 50–63 kt,52,1.0310505681625202,0.979429774389754,1.0847718539897437
+no day pooling,"Total CO2, after window",Hurricane ≥64 kt,67,1.062383070277795,0.9567612401549099,1.1867810105033223
+no day pooling,"Total vessel-hours, storm window",Tropical storm <50 kt,220,0.9371768776056938,0.8898478594120212,0.9845719108022033
+no day pooling,"Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.904791143604085,0.799557223677517,0.9630299772673344
+no day pooling,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6603033466390954,0.5214942990603791,0.8012612608005598
+no day pooling,"Berth CO2, storm window",Tropical storm <50 kt,220,0.8706779133616055,0.7495978422702854,0.9861436135019044
+no day pooling,"Berth CO2, storm window",Strong TS 50–63 kt,52,0.85526652555827,0.6418770775414663,0.9705967552517112
+no day pooling,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.4570126625091572,0.3146250718471545,0.6120220426938514
+no day pooling,"Anchorage vessel-hours, after window",Tropical storm <50 kt,185,1.1612235571595204,1.0238448357234315,1.3700125780705972
+no day pooling,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,44,1.028101040167292,0.927945449156189,1.1149512156180221
+no day pooling,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.3931468984695554,1.2558749384303514,1.5709956991192828
+no day pooling,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,133,1.20219256567403,0.9902307232938579,1.4291373441901225
+no day pooling,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,30,1.1625723506659438,1.0011071865555792,1.5168271313443233
+no day pooling,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,34,1.5068550755479215,1.0258821861790783,2.089115292560897
+no day pooling,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8198590352621303,0.704161781816885,0.9274290917395933
+no day pooling,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6155729422843477,0.5357005876423834,0.7609578247452202
+no day pooling,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4683907654386171,0.32562761025774645,0.626608727077632
 no day pooling,"Port calls, storm window",Tropical storm <50 kt,186,0.7766591552615772,0.6575803408399311,0.9155070767064523
-no day pooling,"Port calls, storm window",Strong TS 50–63 kt,49,0.6940812742629892,0.5759159330887632,0.866253081577734
+no day pooling,"Port calls, storm window",Strong TS 50–63 kt,48,0.6956944205991152,0.5764410447462681,0.8668205014012789
 no day pooling,"Port calls, storm window",Hurricane ≥64 kt,57,0.44932786309595907,0.28779264661020687,0.6036882748193061
-pool ±7 days,"Total CO2, storm window",Tropical storm <50 kt,223,0.8243502878110323,0.7400502199266871,0.9127965695284137
-pool ±7 days,"Total CO2, storm window",Strong TS 50–63 kt,54,0.7438245024603914,0.6737513605069765,0.7800947365143697
-pool ±7 days,"Total CO2, storm window",Hurricane ≥64 kt,67,0.4754025767193455,0.35887171947614593,0.5977271206733696
-pool ±7 days,"Total CO2, after window",Tropical storm <50 kt,223,1.0379156175791606,0.9714062344006388,1.104136501141974
-pool ±7 days,"Total CO2, after window",Strong TS 50–63 kt,54,1.0201769160103678,0.9677933992512314,1.0697667418401822
-pool ±7 days,"Total CO2, after window",Hurricane ≥64 kt,67,1.0804236284729685,0.9785092068291434,1.1872556768749296
-pool ±7 days,"Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9411840139488847,0.8835188416055083,0.9942233119223709
-pool ±7 days,"Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9170687736788106,0.8113216960153161,0.9718068312745688
-pool ±7 days,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6596351675677734,0.4976586343085107,0.819670384390381
-pool ±7 days,"Berth CO2, storm window",Tropical storm <50 kt,223,0.9004336992207758,0.7781377757550066,1.0182776339376527
-pool ±7 days,"Berth CO2, storm window",Strong TS 50–63 kt,54,0.9202644634772035,0.7389164184295105,1.0253471790038717
-pool ±7 days,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.5201208768924543,0.37282428800601175,0.6839465803105349
-pool ±7 days,"Anchorage vessel-hours, after window",Tropical storm <50 kt,176,1.1498427754783664,0.9945488588192957,1.3680839107412888
-pool ±7 days,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,42,1.0219761530566773,0.9205364072206595,1.1099614388943282
-pool ±7 days,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.37428437201544,1.262050702505867,1.5271833333477236
-pool ±7 days,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.213005010797927,1.0066647612928672,1.4522940470402852
-pool ±7 days,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1417323733013742,1.0280271429379653,1.4249508053428617
-pool ±7 days,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.4946030422716705,1.0333114649644923,2.093279132803358
-pool ±7 days,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8280503912629007,0.7188592661631706,0.9229719280257662
-pool ±7 days,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6563260447073083,0.5730024561677556,0.7957828988249731
-pool ±7 days,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4986335059844115,0.33915946349022813,0.6798433640604504
+pool ±7 days,"Total CO2, storm window",Tropical storm <50 kt,220,0.8490619647184572,0.7679657303199224,0.9337258814022348
+pool ±7 days,"Total CO2, storm window",Strong TS 50–63 kt,52,0.7291676292394526,0.6344897717516059,0.7781556849332081
+pool ±7 days,"Total CO2, storm window",Hurricane ≥64 kt,67,0.4727605844352687,0.3513487940064466,0.5955681953369574
+pool ±7 days,"Total CO2, after window",Tropical storm <50 kt,220,1.0554328013356182,1.018919504002459,1.0922207419532464
+pool ±7 days,"Total CO2, after window",Strong TS 50–63 kt,52,1.0388715633853398,0.9857843229897572,1.0943335939395002
+pool ±7 days,"Total CO2, after window",Hurricane ≥64 kt,67,1.075081369983823,0.9757195566284873,1.1898214089548003
+pool ±7 days,"Total vessel-hours, storm window",Tropical storm <50 kt,220,0.9401505661918149,0.8925431370101272,0.9834828296680962
+pool ±7 days,"Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.9105436976547995,0.8087035943317513,0.9652710875561683
+pool ±7 days,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6724715934852299,0.5304704776974057,0.8171180866389276
+pool ±7 days,"Berth CO2, storm window",Tropical storm <50 kt,220,0.8961260944998005,0.770878920656938,1.0211065427651125
+pool ±7 days,"Berth CO2, storm window",Strong TS 50–63 kt,52,0.8737582700847435,0.6486880073915154,0.996844726597805
+pool ±7 days,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.46682015919354064,0.32479890864121713,0.6173178500419852
+pool ±7 days,"Anchorage vessel-hours, after window",Tropical storm <50 kt,177,1.1703585747065657,1.0347982519397152,1.3771657272194378
+pool ±7 days,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,42,1.0311644513966078,0.9353134105124717,1.1131908046882142
+pool ±7 days,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,57,1.3956832686002658,1.2623358216907836,1.587115380338026
+pool ±7 days,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,114,1.2509565730268166,1.0551266176749983,1.4878981856204099
+pool ±7 days,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,29,1.1549237713579157,1.00602008700353,1.467101122494804
+pool ±7 days,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,33,1.5403521020420121,1.0825088466942268,2.147376225916642
+pool ±7 days,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8170987298586959,0.7068806911670192,0.9163745441066021
+pool ±7 days,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,46,0.6341078408788373,0.5441234569866145,0.7832815827565284
+pool ±7 days,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.47917490895092796,0.32731532372827393,0.6486148216639366
 pool ±7 days,"Port calls, storm window",Tropical storm <50 kt,171,0.7708742284378968,0.6350477383589601,0.8973798396268902
 pool ±7 days,"Port calls, storm window",Strong TS 50–63 kt,41,0.687860838533774,0.5513939378209817,0.8832523780640733
 pool ±7 days,"Port calls, storm window",Hurricane ≥64 kt,51,0.4562026725481646,0.29466944881163354,0.6027894406654782
-mean not median,"Total CO2, storm window",Tropical storm <50 kt,223,0.8194565286106129,0.732355250209061,0.9079502465461244
-mean not median,"Total CO2, storm window",Strong TS 50–63 kt,54,0.7294217667174785,0.658744364728249,0.7705489282212553
-mean not median,"Total CO2, storm window",Hurricane ≥64 kt,67,0.47339670305857445,0.3570257019862362,0.592555168741723
-mean not median,"Total CO2, after window",Tropical storm <50 kt,223,1.0417121337034443,0.9762447462964546,1.106035484324159
-mean not median,"Total CO2, after window",Strong TS 50–63 kt,54,1.0164164553783406,0.9619637670265796,1.067176797799122
-mean not median,"Total CO2, after window",Hurricane ≥64 kt,67,1.075656351233687,0.9691959215320681,1.1890913514240702
-mean not median,"Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9412847526990523,0.881537522557044,0.9950674992733934
-mean not median,"Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9097372483914694,0.7937116349704818,0.9749182908534748
-mean not median,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6585717222931817,0.496013633965717,0.8192544563946222
-mean not median,"Berth CO2, storm window",Tropical storm <50 kt,223,0.8751655888689649,0.7518290272453024,0.9900265644083198
-mean not median,"Berth CO2, storm window",Strong TS 50–63 kt,54,0.8898667185967387,0.7140592245356907,0.9876314132062286
-mean not median,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.5098113760164484,0.36634400944061585,0.6718315077777263
-mean not median,"Anchorage vessel-hours, after window",Tropical storm <50 kt,189,1.0694076229186755,0.9139692883315335,1.2654322316354576
-mean not median,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,47,0.9600480873780244,0.8583061607117337,1.0450783720345755
-mean not median,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,59,1.332927688881193,1.215529536350442,1.4617293102103186
-mean not median,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,146,0.9477868978695356,0.7780062206620108,1.1296116108129934
-mean not median,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,34,0.9320797915755137,0.7427961942368596,1.1230577291606563
-mean not median,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,35,1.094297661056485,0.6318409519540021,1.5976915262442002
-mean not median,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8156328759367047,0.7075664763389317,0.9119161091487457
-mean not median,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,47,0.6343443213794303,0.5598751423490701,0.7678115217309339
-mean not median,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4827540479382344,0.328810184501718,0.6472420409358763
-mean not median,"Port calls, storm window",Tropical storm <50 kt,213,0.7485195800626113,0.6086556082432736,0.8762921822402672
-mean not median,"Port calls, storm window",Strong TS 50–63 kt,52,0.6603123480854041,0.5350650360730546,0.836665736011514
+mean not median,"Total CO2, storm window",Tropical storm <50 kt,220,0.8405883738290545,0.7576813021329954,0.9265186810206429
+mean not median,"Total CO2, storm window",Strong TS 50–63 kt,52,0.7114582697838077,0.6224781017653506,0.7643944356071304
+mean not median,"Total CO2, storm window",Hurricane ≥64 kt,67,0.468584058639976,0.3432695015396459,0.5931293091976457
+mean not median,"Total CO2, after window",Tropical storm <50 kt,220,1.0477057343461076,1.0092152324212431,1.084277821790723
+mean not median,"Total CO2, after window",Strong TS 50–63 kt,52,1.0310981386212212,0.9769270559447324,1.0835121151544593
+mean not median,"Total CO2, after window",Hurricane ≥64 kt,67,1.0749520036990996,0.972003300823887,1.1906940733327263
+mean not median,"Total vessel-hours, storm window",Tropical storm <50 kt,220,0.9373729314384479,0.8895495312033049,0.9825762271017598
+mean not median,"Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.8988891455292067,0.790043707652476,0.9599422381558687
+mean not median,"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6628749456620308,0.5240250672906178,0.8025077948216806
+mean not median,"Berth CO2, storm window",Tropical storm <50 kt,220,0.8601066332233676,0.7387520550608061,0.9759444275926896
+mean not median,"Berth CO2, storm window",Strong TS 50–63 kt,52,0.8396198749030538,0.6292477036837941,0.9572191508142557
+mean not median,"Berth CO2, storm window",Hurricane ≥64 kt,67,0.44506347718225314,0.3079791364826652,0.585782592738633
+mean not median,"Anchorage vessel-hours, after window",Tropical storm <50 kt,186,1.0788045760305793,0.946497909571966,1.2716324391370268
+mean not median,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,45,0.9666361942043621,0.8746320234048898,1.0436806038585669
+mean not median,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,59,1.3454525301547917,1.2085883786054636,1.5115067286765835
+mean not median,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,146,0.9681868627562573,0.801287277651866,1.1531374179012326
+mean not median,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,34,0.9305633388690437,0.7724379560777013,1.13366101630152
+mean not median,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,35,1.091828030070689,0.6412658860126373,1.5793323082424362
+mean not median,"Open-water vessel-hours, storm window",Tropical storm <50 kt,173,0.8104749496547659,0.7007553569350148,0.9077258265146602
+mean not median,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,47,0.6154739889215798,0.5317177685219576,0.7603589458905197
+mean not median,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,52,0.4623704518781167,0.3175681298011274,0.6182937543103776
+mean not median,"Port calls, storm window",Tropical storm <50 kt,211,0.7486038151278686,0.6086561241357415,0.876392228514905
+mean not median,"Port calls, storm window",Strong TS 50–63 kt,50,0.6605667750862296,0.535125162489063,0.837024442666703
 mean not median,"Port calls, storm window",Hurricane ≥64 kt,63,0.44439674004112334,0.29077835848406736,0.5959470593450572
-exclusion 150 km,"Total CO2, storm window",Tropical storm <50 kt,249,0.8339033548531443,0.7525006441184651,0.9152152294028114
-exclusion 150 km,"Total CO2, storm window",Strong TS 50–63 kt,70,0.7366013014496035,0.6852902511715845,0.7637026898766377
-exclusion 150 km,"Total CO2, storm window",Hurricane ≥64 kt,82,0.46937036313057895,0.3719638173343804,0.5757403792792696
-exclusion 150 km,"Total CO2, after window",Tropical storm <50 kt,249,1.0391711128667291,0.9814895731536502,1.0966211571361042
-exclusion 150 km,"Total CO2, after window",Strong TS 50–63 kt,70,1.013042873131171,0.9718602527665857,1.0552748523877615
-exclusion 150 km,"Total CO2, after window",Hurricane ≥64 kt,82,1.079605037676944,0.988026544445934,1.1770222661536054
-exclusion 150 km,"Total vessel-hours, storm window",Tropical storm <50 kt,249,0.9427383389346848,0.8901007892084021,0.990035486730166
-exclusion 150 km,"Total vessel-hours, storm window",Strong TS 50–63 kt,70,0.9125729921950201,0.8188620624201093,0.9636560106747892
-exclusion 150 km,"Total vessel-hours, storm window",Hurricane ≥64 kt,82,0.6504437312335486,0.502373518848661,0.7902229408418108
-exclusion 150 km,"Berth CO2, storm window",Tropical storm <50 kt,249,0.8994674926791361,0.786452697074202,0.9990634498667357
-exclusion 150 km,"Berth CO2, storm window",Strong TS 50–63 kt,70,0.8676620618838876,0.6999708680237755,0.9904092422690421
-exclusion 150 km,"Berth CO2, storm window",Hurricane ≥64 kt,82,0.5168651955279807,0.3834815098158584,0.6508589856752075
-exclusion 150 km,"Anchorage vessel-hours, after window",Tropical storm <50 kt,202,1.156670753693708,1.0031166401954181,1.3640673670840113
-exclusion 150 km,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,57,1.0157628138434271,0.9066572463343618,1.1354621665100602
-exclusion 150 km,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,72,1.3788222777391381,1.247832871175977,1.5202885600112823
-exclusion 150 km,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,126,1.2089664423191708,1.0155548071974867,1.4348571809030326
-exclusion 150 km,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,34,1.1797574497729053,0.9956233199445664,1.527191703366751
-exclusion 150 km,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,38,1.7283375938212329,1.222923399591643,2.615333768655979
-exclusion 150 km,"Open-water vessel-hours, storm window",Tropical storm <50 kt,199,0.8395899616164867,0.7503683391886727,0.9270712489287674
-exclusion 150 km,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,62,0.7068535713584339,0.5896505180111558,0.8505369974808261
-exclusion 150 km,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,67,0.5024617935494654,0.36961616878287973,0.6488430055954223
+exclusion 150 km,"Total CO2, storm window",Tropical storm <50 kt,246,0.8562641299493725,0.7771735554786587,0.9280012383992093
+exclusion 150 km,"Total CO2, storm window",Strong TS 50–63 kt,68,0.7344102889921269,0.6518023232166797,0.7767136352657077
+exclusion 150 km,"Total CO2, storm window",Hurricane ≥64 kt,82,0.46810478867916605,0.3638215105135839,0.5764573156002338
+exclusion 150 km,"Total CO2, after window",Tropical storm <50 kt,246,1.0496824157532811,1.016940308537516,1.0809779464310982
+exclusion 150 km,"Total CO2, after window",Strong TS 50–63 kt,68,1.011029527188415,0.978636493974628,1.0527683984416052
+exclusion 150 km,"Total CO2, after window",Hurricane ≥64 kt,82,1.0828218773469793,0.9928416592213001,1.1895180424593594
+exclusion 150 km,"Total vessel-hours, storm window",Tropical storm <50 kt,246,0.9404779691077061,0.8987174457833663,0.9799885936664084
+exclusion 150 km,"Total vessel-hours, storm window",Strong TS 50–63 kt,68,0.9070606691475225,0.8138885820378655,0.9591763107877763
+exclusion 150 km,"Total vessel-hours, storm window",Hurricane ≥64 kt,82,0.662049209871245,0.5316567103346083,0.7889861921238333
+exclusion 150 km,"Berth CO2, storm window",Tropical storm <50 kt,246,0.8964005023740614,0.7863563952192962,1.0022698272492419
+exclusion 150 km,"Berth CO2, storm window",Strong TS 50–63 kt,68,0.7850793949447361,0.5543489964713001,0.9621790738829813
+exclusion 150 km,"Berth CO2, storm window",Hurricane ≥64 kt,82,0.46015504033428145,0.334207244372769,0.595557560030918
+exclusion 150 km,"Anchorage vessel-hours, after window",Tropical storm <50 kt,202,1.1761367258614799,1.044086075979531,1.382492656372625
+exclusion 150 km,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,57,1.0233564741959453,0.9274313625462336,1.1291172677239651
+exclusion 150 km,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,72,1.4007890475437883,1.2486378752570153,1.5840323867884034
+exclusion 150 km,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,126,1.2467071042441809,1.0582468352320014,1.470788715838143
+exclusion 150 km,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,34,1.2013890743066946,1.0040692503529716,1.5812201110452848
+exclusion 150 km,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,38,1.787676772197101,1.272420666236879,2.769417254108809
+exclusion 150 km,"Open-water vessel-hours, storm window",Tropical storm <50 kt,199,0.8261170266552015,0.73395967866618,0.9144281374233535
+exclusion 150 km,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,62,0.6835621349710969,0.5579956196185324,0.8332896912053331
+exclusion 150 km,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,67,0.48466198742048344,0.35724690072019033,0.6210643091428639
 exclusion 150 km,"Port calls, storm window",Tropical storm <50 kt,195,0.7913054301810787,0.6582207630638994,0.9172544461882531
 exclusion 150 km,"Port calls, storm window",Strong TS 50–63 kt,57,0.7144279888594283,0.5721498008284124,0.8905185188277446
 exclusion 150 km,"Port calls, storm window",Hurricane ≥64 kt,67,0.4574451031347073,0.3170819958333245,0.5772111739729157
-exclusion 400 km,"Total CO2, storm window",Tropical storm <50 kt,181,0.8205841839353892,0.7276120336141034,0.9226136764728643
-exclusion 400 km,"Total CO2, storm window",Strong TS 50–63 kt,44,0.7645987439685854,0.6901201744413287,0.8207285644948237
-exclusion 400 km,"Total CO2, storm window",Hurricane ≥64 kt,53,0.5089035747581515,0.3802724401052553,0.6370510236271144
-exclusion 400 km,"Total CO2, after window",Tropical storm <50 kt,181,1.0338135998362648,0.9437790036016726,1.1056997604489063
-exclusion 400 km,"Total CO2, after window",Strong TS 50–63 kt,44,1.0236056568121934,0.9420859682140595,1.092263676962246
-exclusion 400 km,"Total CO2, after window",Hurricane ≥64 kt,53,1.0670102791550309,0.9407914359790116,1.1881954408257016
-exclusion 400 km,"Total vessel-hours, storm window",Tropical storm <50 kt,181,0.9534610772024754,0.8862497398228671,1.0185065427450408
-exclusion 400 km,"Total vessel-hours, storm window",Strong TS 50–63 kt,44,0.9747121355774686,0.8162727042121176,1.0902930857095763
-exclusion 400 km,"Total vessel-hours, storm window",Hurricane ≥64 kt,53,0.6592012642307667,0.47534665025194694,0.8420514951881342
-exclusion 400 km,"Berth CO2, storm window",Tropical storm <50 kt,181,0.8859033906510448,0.7605041968640173,1.0093705262806194
-exclusion 400 km,"Berth CO2, storm window",Strong TS 50–63 kt,44,0.946147470463476,0.7515203093066551,1.0572512038361266
-exclusion 400 km,"Berth CO2, storm window",Hurricane ≥64 kt,53,0.5124245510904869,0.3455106320836015,0.7373063159786372
-exclusion 400 km,"Anchorage vessel-hours, after window",Tropical storm <50 kt,150,1.198093567426228,0.9994165970016275,1.4433649684800547
-exclusion 400 km,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,35,1.023891072415175,0.9101529517243051,1.192082411237755
-exclusion 400 km,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,48,1.3619499663386947,1.22543900135759,1.5021624480188807
-exclusion 400 km,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,93,1.170534355885945,0.908050176179255,1.457813212444073
-exclusion 400 km,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,25,1.1591478753823077,1.0371889997044805,1.422287123686177
-exclusion 400 km,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,27,1.4430601371980736,0.9548207058260182,1.9643958592641793
-exclusion 400 km,"Open-water vessel-hours, storm window",Tropical storm <50 kt,132,0.8262368495688485,0.6971346195940739,0.9515758076705342
-exclusion 400 km,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,36,0.669266032653291,0.5506722052175365,0.8603778687395556
-exclusion 400 km,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,38,0.4929617503808365,0.35367563510417527,0.6844393034810446
+exclusion 400 km,"Total CO2, storm window",Tropical storm <50 kt,178,0.8482035807559368,0.7467735521907718,0.9491749769342592
+exclusion 400 km,"Total CO2, storm window",Strong TS 50–63 kt,42,0.749928011335344,0.6571875071742266,0.8416189405389484
+exclusion 400 km,"Total CO2, storm window",Hurricane ≥64 kt,53,0.5271705291798614,0.4176020092715808,0.6482060786485232
+exclusion 400 km,"Total CO2, after window",Tropical storm <50 kt,178,1.0573753825171155,1.0169390734887789,1.094933882322765
+exclusion 400 km,"Total CO2, after window",Strong TS 50–63 kt,42,1.0116387612164257,0.939077912603336,1.0901906521424236
+exclusion 400 km,"Total CO2, after window",Hurricane ≥64 kt,53,1.052850620523384,0.952487625586311,1.1571766847658491
+exclusion 400 km,"Total vessel-hours, storm window",Tropical storm <50 kt,178,0.9551532919090221,0.9012131937890501,1.0076746083643735
+exclusion 400 km,"Total vessel-hours, storm window",Strong TS 50–63 kt,42,0.9558032202353544,0.8104581175428114,1.0598921702917294
+exclusion 400 km,"Total vessel-hours, storm window",Hurricane ≥64 kt,53,0.6814633409205619,0.5268964118986441,0.8451227785422438
+exclusion 400 km,"Berth CO2, storm window",Tropical storm <50 kt,178,0.8891491578057337,0.7535735192187403,1.0202128480163413
+exclusion 400 km,"Berth CO2, storm window",Strong TS 50–63 kt,42,0.9141230305537048,0.7021200009488446,1.039295897150063
+exclusion 400 km,"Berth CO2, storm window",Hurricane ≥64 kt,53,0.4853185442115364,0.3215589036464672,0.7074099440248279
+exclusion 400 km,"Anchorage vessel-hours, after window",Tropical storm <50 kt,149,1.2296928811202756,1.0792828401165342,1.4575048787785387
+exclusion 400 km,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,34,1.0345139960825498,0.9318083818064937,1.1803718177488833
+exclusion 400 km,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,48,1.3863515362831607,1.230261741801767,1.571323746125487
+exclusion 400 km,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,93,1.2181560323038882,0.9876681540473883,1.5072587934807917
+exclusion 400 km,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,25,1.16351780587525,1.0183652035417028,1.469694380149795
+exclusion 400 km,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,27,1.5294569639729585,1.0362133755698961,2.0910831324618555
+exclusion 400 km,"Open-water vessel-hours, storm window",Tropical storm <50 kt,132,0.8199272135429709,0.6878588874839465,0.9364413976338738
+exclusion 400 km,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,36,0.6422541143023396,0.504101918535622,0.8474514673690748
+exclusion 400 km,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,38,0.46475881990462753,0.3287842216995555,0.6602859686002235
 exclusion 400 km,"Port calls, storm window",Tropical storm <50 kt,131,0.7398176054498289,0.5888029295321353,0.888028997844318
 exclusion 400 km,"Port calls, storm window",Strong TS 50–63 kt,33,0.7659729758371017,0.6425390260751007,0.8836483553640672
 exclusion 400 km,"Port calls, storm window",Hurricane ≥64 kt,41,0.42894362502856637,0.25029944510876173,0.5840695462366441
-≥4 baseline years,"Total CO2, storm window",Tropical storm <50 kt,200,0.817192349809531,0.7296987663697074,0.9101345064803759
-≥4 baseline years,"Total CO2, storm window",Strong TS 50–63 kt,47,0.7468339814388157,0.681089484872754,0.788003897267769
-≥4 baseline years,"Total CO2, storm window",Hurricane ≥64 kt,53,0.5033242641656411,0.370313442232089,0.6269700890930562
-≥4 baseline years,"Total CO2, after window",Tropical storm <50 kt,200,1.0349980783223525,0.9557196007613912,1.1097631294080506
-≥4 baseline years,"Total CO2, after window",Strong TS 50–63 kt,47,1.015587572418862,0.9472071599049339,1.0773913644941222
-≥4 baseline years,"Total CO2, after window",Hurricane ≥64 kt,53,1.0811626585132716,0.9525739176466753,1.2045950520780724
-≥4 baseline years,"Total vessel-hours, storm window",Tropical storm <50 kt,200,0.9401721685672643,0.8797156055752792,0.9990133580030954
-≥4 baseline years,"Total vessel-hours, storm window",Strong TS 50–63 kt,47,0.9256152377108257,0.8064937785377276,0.9810891073824998
-≥4 baseline years,"Total vessel-hours, storm window",Hurricane ≥64 kt,53,0.6514147385836818,0.4533957627810978,0.8275752050917297
-≥4 baseline years,"Berth CO2, storm window",Tropical storm <50 kt,200,0.8858507461560204,0.77045194835545,0.9980010516495781
-≥4 baseline years,"Berth CO2, storm window",Strong TS 50–63 kt,47,0.9219461681161519,0.7009662494892096,1.02814292112627
-≥4 baseline years,"Berth CO2, storm window",Hurricane ≥64 kt,53,0.49781004717313554,0.3346628584251361,0.6966768380181904
-≥4 baseline years,"Anchorage vessel-hours, after window",Tropical storm <50 kt,163,1.1437844505948704,0.982957303532342,1.3554866908267718
-≥4 baseline years,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,37,1.0217718315371334,0.9184094556452653,1.1127042001533398
-≥4 baseline years,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,48,1.3565635933259697,1.2308383678125463,1.4977146642589296
-≥4 baseline years,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,108,1.2046495235364512,0.9886453825680148,1.4710645978111603
-≥4 baseline years,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,26,1.1462771954017659,1.018929107660387,1.4067870216759772
-≥4 baseline years,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,29,1.5071835703903982,0.9995456120411215,2.0892047362919546
-≥4 baseline years,"Open-water vessel-hours, storm window",Tropical storm <50 kt,150,0.8174609092648043,0.69611973864475,0.9309654108530946
-≥4 baseline years,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,39,0.661423945433005,0.5657463942576086,0.8526895902634769
-≥4 baseline years,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,38,0.4922988083283333,0.3545372444873302,0.6738239841829939
+≥4 baseline years,"Total CO2, storm window",Tropical storm <50 kt,197,0.8485721624091468,0.7538192150776757,0.9410229139065047
+≥4 baseline years,"Total CO2, storm window",Strong TS 50–63 kt,45,0.732694518644779,0.6273685545227065,0.7871006892359156
+≥4 baseline years,"Total CO2, storm window",Hurricane ≥64 kt,53,0.5188037631417964,0.4045202406918127,0.6307336198427431
+≥4 baseline years,"Total CO2, after window",Tropical storm <50 kt,197,1.0546894010253993,1.012778339688573,1.0958229757757767
+≥4 baseline years,"Total CO2, after window",Strong TS 50–63 kt,45,1.022742784236537,0.9635056541538433,1.0760713830653712
+≥4 baseline years,"Total CO2, after window",Hurricane ≥64 kt,53,1.0702437816925374,0.9667212287305433,1.1796804787915238
+≥4 baseline years,"Total vessel-hours, storm window",Tropical storm <50 kt,197,0.9408163995199108,0.8908329018813161,0.9889349294368103
+≥4 baseline years,"Total vessel-hours, storm window",Strong TS 50–63 kt,45,0.9186057224084228,0.8007660391272926,0.9747604133703119
+≥4 baseline years,"Total vessel-hours, storm window",Hurricane ≥64 kt,53,0.6729651269622275,0.5026276772092969,0.8329709146762551
+≥4 baseline years,"Berth CO2, storm window",Tropical storm <50 kt,197,0.8881938920431725,0.767108238091254,1.0091523914217775
+≥4 baseline years,"Berth CO2, storm window",Strong TS 50–63 kt,45,0.8816109161958728,0.6296376284362016,1.0062715941192228
+≥4 baseline years,"Berth CO2, storm window",Hurricane ≥64 kt,53,0.47662668676938585,0.31374747754295623,0.6613329558001987
+≥4 baseline years,"Anchorage vessel-hours, after window",Tropical storm <50 kt,162,1.1664024663389132,1.0254642876229008,1.3714033163143393
+≥4 baseline years,"Anchorage vessel-hours, after window",Strong TS 50–63 kt,36,1.0343715758053988,0.943751375239731,1.1164871637819946
+≥4 baseline years,"Anchorage vessel-hours, after window",Hurricane ≥64 kt,48,1.3835017317721274,1.2354562951467771,1.5768020307690913
+≥4 baseline years,"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,108,1.2411133869153987,1.0254093661583026,1.488211967415801
+≥4 baseline years,"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,26,1.1624506746411107,1.0095314114382021,1.4783594473498316
+≥4 baseline years,"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,29,1.548473031355002,1.041288445072052,2.140704108492558
+≥4 baseline years,"Open-water vessel-hours, storm window",Tropical storm <50 kt,150,0.8071327791210137,0.6857407764159824,0.9206421490705655
+≥4 baseline years,"Open-water vessel-hours, storm window",Strong TS 50–63 kt,39,0.6352367345358012,0.5312886218795086,0.8359239714365797
+≥4 baseline years,"Open-water vessel-hours, storm window",Hurricane ≥64 kt,38,0.46055070123685665,0.3324979321269472,0.6330984429882669
 ≥4 baseline years,"Port calls, storm window",Tropical storm <50 kt,156,0.7584443685724441,0.6218205501015929,0.8923947661017235
 ≥4 baseline years,"Port calls, storm window",Strong TS 50–63 kt,37,0.683592708822271,0.5381989692308978,0.884187587409924
 ≥4 baseline years,"Port calls, storm window",Hurricane ≥64 kt,38,0.41563515618326424,0.2171973349210793,0.5867700774852128
-same-year flat (package style),"Total CO2, storm window",Tropical storm <50 kt,223,0.8018897207674675,0.6974701696337384,0.9029706615979564
-same-year flat (package style),"Total CO2, storm window",Strong TS 50–63 kt,54,0.7532987369784824,0.6717244446062214,0.7973640668507358
-same-year flat (package style),"Total CO2, storm window",Hurricane ≥64 kt,67,0.45511189903319843,0.3467855599296331,0.5697346187090064
-same-year flat (package style),"Total CO2, after window",Tropical storm <50 kt,223,1.0190650975171711,0.9588592106631008,1.0666764602438863
-same-year flat (package style),"Total CO2, after window",Strong TS 50–63 kt,54,1.0306269968351192,0.9854597451823212,1.0675387391071225
-same-year flat (package style),"Total CO2, after window",Hurricane ≥64 kt,67,1.025590427873512,0.929109243853769,1.1223981430105552
-same-year flat (package style),"Total vessel-hours, storm window",Tropical storm <50 kt,223,0.9273416490623118,0.8504282710249381,0.986829595723256
-same-year flat (package style),"Total vessel-hours, storm window",Strong TS 50–63 kt,54,0.9262804873508786,0.794845801488377,0.9844198318796555
-same-year flat (package style),"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6335321086093832,0.47453248707544826,0.792711156817593
-same-year flat (package style),"Berth CO2, storm window",Tropical storm <50 kt,223,0.8800429032718373,0.7490481370602609,0.9937425744751037
-same-year flat (package style),"Berth CO2, storm window",Strong TS 50–63 kt,54,0.9112660969845995,0.7239740527119196,1.0179630071336052
-same-year flat (package style),"Berth CO2, storm window",Hurricane ≥64 kt,67,0.4927184819102839,0.35738363429997505,0.630932088361005
-same-year flat (package style),"Anchorage vessel-hours, after window",Tropical storm <50 kt,193,1.1004176595172768,0.9550220257661267,1.2676726034770907
-same-year flat (package style),"Anchorage vessel-hours, after window",Strong TS 50–63 kt,47,1.0229553520757562,0.8858695938161927,1.128702112146703
-same-year flat (package style),"Anchorage vessel-hours, after window",Hurricane ≥64 kt,59,1.2393224751749046,1.159136567328648,1.3188073516526668
-same-year flat (package style),"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,149,1.0491819510934537,0.9012562116265488,1.191248218246686
-same-year flat (package style),"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,35,1.0830516192495074,0.9452986293463428,1.2467159733228965
-same-year flat (package style),"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,35,1.3382071270527252,0.8385196031197322,1.7761365102023607
-same-year flat (package style),"Open-water vessel-hours, storm window",Tropical storm <50 kt,176,0.80122161208246,0.7130675374057113,0.8826215862271144
-same-year flat (package style),"Open-water vessel-hours, storm window",Strong TS 50–63 kt,47,0.6437302697733746,0.5677645997128538,0.778925967608489
-same-year flat (package style),"Open-water vessel-hours, storm window",Hurricane ≥64 kt,56,0.46023857105953403,0.3138987370775801,0.6191966475914932
-same-year flat (package style),"Port calls, storm window",Tropical storm <50 kt,217,0.7435705625918952,0.5988930878032597,0.8731180319752069
-same-year flat (package style),"Port calls, storm window",Strong TS 50–63 kt,52,0.665819298803093,0.5394155114209938,0.852626030290351
+same-year flat (package style),"Total CO2, storm window",Tropical storm <50 kt,220,0.8282913539157967,0.7305407511234036,0.918727963390909
+same-year flat (package style),"Total CO2, storm window",Strong TS 50–63 kt,52,0.7295110187284573,0.6268204379149597,0.7832361786419021
+same-year flat (package style),"Total CO2, storm window",Hurricane ≥64 kt,67,0.4436958150702705,0.3298970658170025,0.5658611162094127
+same-year flat (package style),"Total CO2, after window",Tropical storm <50 kt,220,1.0357763499381802,1.0084617390712503,1.061082895025738
+same-year flat (package style),"Total CO2, after window",Strong TS 50–63 kt,52,1.0431549828336522,0.9965610709486975,1.0789331306658179
+same-year flat (package style),"Total CO2, after window",Hurricane ≥64 kt,67,1.0166798910724253,0.9233095232530784,1.1190358689867632
+same-year flat (package style),"Total vessel-hours, storm window",Tropical storm <50 kt,220,0.925328933921885,0.8610088875287909,0.975412275236652
+same-year flat (package style),"Total vessel-hours, storm window",Strong TS 50–63 kt,52,0.909037007492571,0.7917202499629823,0.9595766876257041
+same-year flat (package style),"Total vessel-hours, storm window",Hurricane ≥64 kt,67,0.6433824819240354,0.5030127530517005,0.7863612077564621
+same-year flat (package style),"Berth CO2, storm window",Tropical storm <50 kt,220,0.8674880255154696,0.7357165076021033,0.9854326087752304
+same-year flat (package style),"Berth CO2, storm window",Strong TS 50–63 kt,52,0.8465178561364722,0.6313788068001307,0.9675823733235459
+same-year flat (package style),"Berth CO2, storm window",Hurricane ≥64 kt,67,0.42816735036149167,0.29842090962991646,0.5612479210999879
+same-year flat (package style),"Anchorage vessel-hours, after window",Tropical storm <50 kt,190,1.1235927541427648,1.009040346850206,1.2844437481695339
+same-year flat (package style),"Anchorage vessel-hours, after window",Strong TS 50–63 kt,45,1.027289277468758,0.8907194781374299,1.1336972841010635
+same-year flat (package style),"Anchorage vessel-hours, after window",Hurricane ≥64 kt,59,1.2573953530643691,1.1738904454089876,1.3412606810703103
+same-year flat (package style),"Offshore-hold vessel-hours, after window",Tropical storm <50 kt,149,1.0854580894530286,0.972741113609968,1.1932113154106567
+same-year flat (package style),"Offshore-hold vessel-hours, after window",Strong TS 50–63 kt,35,1.0900260285751693,0.9497882346434254,1.2545142122410438
+same-year flat (package style),"Offshore-hold vessel-hours, after window",Hurricane ≥64 kt,35,1.3324931168977407,0.8484473307520023,1.7544523048794032
+same-year flat (package style),"Open-water vessel-hours, storm window",Tropical storm <50 kt,176,0.7944190744017262,0.7046189753851775,0.8784720506948913
+same-year flat (package style),"Open-water vessel-hours, storm window",Strong TS 50–63 kt,47,0.626077606895938,0.541449968494225,0.7715779577284181
+same-year flat (package style),"Open-water vessel-hours, storm window",Hurricane ≥64 kt,56,0.44798226827756155,0.30732244164670447,0.5984281073590186
+same-year flat (package style),"Port calls, storm window",Tropical storm <50 kt,214,0.743689500732699,0.59900227883338,0.8732271337076813
+same-year flat (package style),"Port calls, storm window",Strong TS 50–63 kt,50,0.6660309387582116,0.5395631182148635,0.8529227279435825
 same-year flat (package style),"Port calls, storm window",Hurricane ≥64 kt,67,0.447934845840605,0.290197060225311,0.5881761801200569

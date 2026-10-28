@@ -1,8 +1,9 @@
 #!/bin/bash
 # Full pipeline, from daily AIS to every table in results/pipeline.
 #   bash run_pipeline.sh <input dir> [output dir]
-# The input dir holds ais/<year>/, usace_principal_ports.geojson, ibtracs.NA.csv,
-# fleet_registry.csv and scrubber_install_dates.csv (README, "Reproduce from raw data").
+# The input dir holds ais/<year>/, usace_principal_ports.geojson, ibtracs.NA.csv and
+# commercial/sp_global_export.csv and scrubber_fleet.xlsx (or .csv); fleet_registry.csv and
+# scrubber_install_dates.csv are built from the last two if absent (README, "Reproduce from raw data").
 # Output defaults to <input dir>/processed; per-day intermediates go to <input dir>/work.
 # WORKERS (default 4) sets the process count, TIER_SAMPLE (default 40) the tier-map days.
 set -euo pipefail
@@ -13,6 +14,10 @@ W="${WORKERS:-4}"
 WORK="$IN/work"
 PORTS="$IN/usace_principal_ports.geojson"
 DATES="$IN/scrubber_install_dates.csv"
+FLEET="$IN/fleet_registry.csv"
+SP="$IN/commercial/sp_global_export.csv"
+SCRUB="$IN/commercial/scrubber_fleet.xlsx"
+[ -f "$SCRUB" ] || SCRUB="$IN/commercial/scrubber_fleet.csv"
 EXP="$OUT/storm_exposure.csv"
 mkdir -p "$OUT"
 
@@ -35,11 +40,11 @@ elasticity() {
     mkdir -p "$out"
     ps elasticity --calls "$OUT/port_daily_calls.csv" --emissions "$co2" --exposure "$EXP" \
         --gaps "$OUT/port_daily_gaps.csv" "$@" --out "$out" --placebo | tee "$out/summary.txt"
-    for m in vessels_present co2_ton; do
+    for m in vessels_present co2_t; do
         ps window --panel "$out/matched_panel.csv" --value-col "$m" --exposure "$EXP" \
             --out "$out/window_$m.csv"
     done
-    for spec in "so2_air_ton 0.005" "so2_washwater_ton 0.01" "so2_total_ton 0.01" "fc_total_ton 3"; do
+    for spec in "so2_air_ton 0.005" "so2_washwater_ton 0.01" "so2_total_ton 0.01" "fuel_t 3"; do
         read -r col floor <<< "$spec"
         ps elasticity --calls "$OUT/port_daily_calls.csv" --emissions "$so2" --emission-col "$col" \
             --min-co2 "$floor" --exposure "$EXP" --gaps "$OUT/port_daily_gaps.csv" "$@" \
@@ -54,11 +59,14 @@ resilience "$OUT/port_daily_calls.csv" port_calls 5
 resilience "$OUT/port_daily_calls.csv" vessels_present 5
 ps cyport validate --exposure "$EXP" --metrics "$OUT/resilience_vessels_present_cyport/resilience_metrics.csv"
 
-ps fuel --src "$IN/ais" --out "$WORK/fuel" --fleet "$IN/fleet_registry.csv" --workers "$W"
-ps zones --src "$WORK/fuel" --out "$OUT" --ports "$PORTS" --scrubber-dates "$DATES" \
+[ -s "$FLEET" ] && [ -s "$DATES" ] || ps fleet --sp "$SP" --scrubber "$SCRUB" --out "$FLEET" --install-dates "$DATES"
+ps tiers --src "$IN/ais" --ports "$PORTS" --out "$WORK/tier_map.parquet" --sample "${TIER_SAMPLE:-40}"
+ps fuel --src "$IN/ais" --out "$WORK/fuel" --sp "$SP" --scrubber "$DATES" --registry "$FLEET" \
+    --zones "$WORK/tier_map.parquet" --workers "$W"
+ps zones --src "$WORK/fuel" --out "$OUT" --ports "$PORTS" --fleet "$FLEET" --scrubber-dates "$DATES" \
     --cache-dir "$WORK/cache/ports" --workers "$W"
-resilience "$OUT/port_daily_emissions.csv" co2_ton 10
-resilience "$OUT/port_daily_emissions.csv" fc_total_ton "$(awk 'BEGIN { printf "%.4f", 10 / 3.114 }')"
+resilience "$OUT/port_daily_emissions.csv" co2_t 10
+resilience "$OUT/port_daily_emissions.csv" fuel_t "$(awk 'BEGIN { printf "%.4f", 10 / 3.114 }')"
 
 ps gaps --src "$WORK/fuel" --ports "$PORTS" --out "$OUT/port_daily_gaps.csv" --workers "$W"
 mkdir -p "$OUT/elasticity_all_vessels"
@@ -73,8 +81,7 @@ elasticity "$OUT/elasticity" "$OUT/port_daily_emissions_by_class.csv" \
     "$OUT/port_daily_sulfur_by_class.csv" --classes cargo,tanker
 elasticity "$OUT/elasticity_all_vessels" "$OUT/port_daily_emissions.csv" "$OUT/port_daily_sulfur.csv"
 
-ps tiers --src "$IN/ais" --ports "$PORTS" --out "$WORK/tier_map.parquet" --sample "${TIER_SAMPLE:-40}"
-ps zones --src "$WORK/fuel" --out "$OUT/tiers" --tier-map "$WORK/tier_map.parquet" \
+ps zones --src "$WORK/fuel" --out "$OUT/tiers" --tier-map "$WORK/tier_map.parquet" --fleet "$FLEET" \
     --scrubber-dates "$DATES" --cache-dir "$WORK/cache/tiers" --workers "$W"
 ps sulfur --panel "$OUT/tiers/emissions_by_zone.csv" --group-cols date,complex,tier --scenarios \
     --out "$OUT/tiers/tier_daily_sulfur.csv"

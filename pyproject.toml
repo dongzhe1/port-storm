@@ -7,9 +7,9 @@ name = "portstorm"
 version = "0.1.0"
 description = "Hurricane impacts on U.S. port traffic, fuel, CO2 and SO2 from AIS"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "All rights reserved; for peer review only"}
 requires-python = ">=3.10"
-dependencies = ["numpy", "pandas>=2.0", "polars>=0.20", "pyarrow", "requests"]
+dependencies = ["numpy", "pandas>=2.0", "polars>=0.20", "pyarrow", "requests", "shapely>=2.0"]
 
 [project.optional-dependencies]
 prophet = ["prophet"]
@@ -20,3 +20,6 @@ portstorm = "portstorm.__main__:main"
 
 [tool.setuptools]
 packages = ["portstorm"]
+
+[tool.setuptools.package-data]
+portstorm = ["data/*"]

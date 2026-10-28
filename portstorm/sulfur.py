@@ -36,7 +36,7 @@ SCRUBBER_SPEC = {
 NEVER_FITTED = frozenset({"No Scrubber"})
 DEFAULT_SCRUBBER_FROM = 2020
 
-FUEL_COL = "fc_total_ton"
+FUEL_COL = "fuel_t"
 
 REG_IMO = "IMO Number"
 REG_BUILT = "Built Date"
@@ -113,7 +113,7 @@ def main() -> int:
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--panel", type=Path, required=True,
-                   help="a fuel panel carrying fc_total_ton and scrubber_tech")
+                   help="a fuel panel carrying fuel_t and scrubber_tech")
     p.add_argument("--group-cols", default="date,port",
                    help="comma-separated keys to aggregate to, e.g. date,port "
                         "or date,complex,tier")
@@ -144,7 +144,7 @@ def main() -> int:
     use_flag = "scrubber_fitted" in panel.columns
     scored = apply_sulfur(panel, None if use_flag else args.scrubber_from, args.date_col)
     cols = ["so2_air_ton", "so2_washwater_ton", "so2_retained_ton", "so2_total_ton"]
-    carried = {c: "sum" for c in (FUEL_COL, "co2_ton", "hours", "n_vessels",
+    carried = {c: "sum" for c in (FUEL_COL, "co2_t", "hours", "n_vessels",
                                   "n_vessels_in_cell", "n_messages")
                if c in scored.columns}
     out = (scored.groupby(keys, as_index=False)

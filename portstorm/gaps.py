@@ -1,8 +1,10 @@
-"""Vessel-time the fuel model's DT_MAX_HOURS rule discards, per port and day.
+"""Vessel-time the fuel model leaves unobserved, per port and day.
 
-The raw interval between consecutive messages of a ship is rebuilt from timestamps and
-compared with the credited dt_h. discard_share = discarded / (credited + discarded); test it
-with `portstorm window` to see whether storms make the rule discard more.
+The fuel model credits each message with the time to the ship's next message when the gap is an
+ordinary reporting interval or can be filled (up to 72 h for a ship that stays put, 6 h for a
+moving one); a longer gap is unobserved and carries no fuel. discard_share = unobserved /
+(credited + unobserved), with unobserved time counted up to 24 h per gap; test it with
+`portstorm window` to see whether storms leave more time unobserved.
 
     python -m portstorm gaps --src fuel/ --ports ports.geojson --out port_daily_gaps.csv
 """
@@ -15,10 +17,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .ghg4 import DT_MAX_HOURS
 from .parallel import imap
 from .ports import assign_ports
-from .zones import _geometry
+from .zones import FUEL_FILES, _geometry
 
 SPAN_CAP_HOURS = 24.0
 
@@ -27,7 +28,7 @@ def day_gaps(task: tuple) -> tuple:
     path, ports_path = task
     tag = Path(path).stem.rsplit("_", 1)[-1]
     df = pd.read_parquet(path, columns=["imo", "base_date_time", "longitude",
-                                        "latitude", "dt_h"])
+                                        "latitude", "interval_h", "unobserved_h"])
     if df.empty:
         return tag, pd.DataFrame()
 
@@ -38,32 +39,30 @@ def day_gaps(task: tuple) -> tuple:
     if df.empty:
         return tag, pd.DataFrame()
 
-    df = df.sort_values(["imo", "base_date_time"])
-    t = pd.to_datetime(df["base_date_time"])
-    raw = t.groupby(df["imo"].to_numpy()).diff().dt.total_seconds() / 3600.0
-    df["raw_h"] = raw.fillna(0.0).to_numpy()
-
-    over = df["raw_h"] > DT_MAX_HOURS
-    df["discarded_h"] = np.where(over, df["raw_h"].clip(upper=SPAN_CAP_HOURS), 0.0)
-    df["date"] = t.dt.date
+    df["discarded_h"] = df["unobserved_h"].clip(upper=SPAN_CAP_HOURS)
+    df["date"] = pd.to_datetime(df["base_date_time"]).dt.date
 
     out = (df.groupby(["date", "port"], as_index=False)
-             .agg(n_messages=("dt_h", "size"),
+             .agg(n_messages=("interval_h", "size"),
                   n_vessels=("imo", "nunique"),
-                  hours_credited=("dt_h", "sum"),
+                  hours_credited=("interval_h", "sum"),
                   hours_discarded=("discarded_h", "sum"),
-                  n_gaps_over=("raw_h", lambda s: int((s > DT_MAX_HOURS).sum()))))
+                  n_gaps_over=("unobserved_h", lambda s: int((s > 0).sum()))))
     return tag, out
 
 
 def main() -> int:
-    p = argparse.ArgumentParser(description="Vessel-time discarded by the 3-hour rule")
+    p = argparse.ArgumentParser(description="Vessel-time the fuel model leaves unobserved")
     p.add_argument("--src", type=Path, required=True, help="directory of fuel parquets")
     p.add_argument("--ports", type=Path, required=True, help="USACE Principal Ports GeoJSON")
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--start", default=None, help="first day (YYYY-MM-DD)")
+    p.add_argument("--end", default=None, help="last day (YYYY-MM-DD)")
     p.add_argument("--workers", type=int, default=4)
     args = p.parse_args()
-    files = sorted(args.src.glob("ais_fuel_messages_v2_*.parquet"))
+    files = [f for f in sorted(args.src.glob(FUEL_FILES))
+             if (args.start is None or f.stem[-10:] >= args.start)
+             and (args.end is None or f.stem[-10:] <= args.end)]
     if not files:
         raise SystemExit(f"no fuel parquet under {args.src}")
     frames = [out for _, out in imap(day_gaps, [(str(f), str(args.ports)) for f in files],
@@ -76,7 +75,7 @@ def main() -> int:
     args.out.parent.mkdir(parents=True, exist_ok=True)
     panel.to_csv(args.out, index=False)
     share = panel["hours_discarded"].sum() / total.sum()
-    print(f"{len(panel):,} port-days, {share:.2%} of observed time discarded -> {args.out}")
+    print(f"{len(panel):,} port-days, {share:.2%} of vessel-time unobserved -> {args.out}")
     return 0
 
 

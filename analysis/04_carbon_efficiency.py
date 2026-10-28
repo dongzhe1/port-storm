@@ -28,9 +28,9 @@ for (sid, port), d in Dd.groupby(["SID", "port"]):
             r[f"{kind}_calls"] = g(kind, "all|port|port_calls", a, b)
             for v in CL:
                 for t in TIERS + ["total"]:
-                    r[f"{kind}_{v}_{t}_co2"] = g(kind, f"{v}|{t}|co2_ton", a, b)
+                    r[f"{kind}_{v}_{t}_co2"] = g(kind, f"{v}|{t}|co2_t", a, b)
                     r[f"{kind}_{v}_{t}_hours"] = g(kind, f"{v}|{t}|hours", a, b)
-                    for fu in ["fc_main_ton", "fc_AE_ton", "fc_boiler_ton"]:
+                    for fu in ["me_fuel_t", "ae_fuel_t", "boiler_fuel_t"]:
                         r[f"{kind}_{v}_{t}_{fu}"] = g(kind, f"{v}|{t}|{fu}", a, b)
             r[f"{kind}_wait_hours"] = sum(g(kind, f"{v}|{t}|hours", a, b) for v in ["tanker", "cargo"]
                                          for t in ["anchorage", "offshore_hold"])
@@ -105,7 +105,7 @@ for g, d in q.groupby("intensity"):
                 continue
             r = dict(intensity=g, vclass=v, tier=t, n=len(dd),
                      hours_ratio=dd[f"obs_{v}_{t}_hours"].sum() / dd[f"exp_{v}_{t}_hours"].sum())
-            for fu, lab in [("fc_main_ton", "main"), ("fc_AE_ton", "aux"), ("fc_boiler_ton", "boiler")]:
+            for fu, lab in [("me_fuel_t", "main"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]:
                 est, lo, hi = ratio_of_ratios(dd, f"obs_{v}_{t}_{fu}", f"obs_{v}_{t}_hours", f"exp_{v}_{t}_{fu}", f"exp_{v}_{t}_hours")
                 r[f"{lab}_per_hour"], r[f"{lab}_lo"], r[f"{lab}_hi"] = est, lo, hi
                 r[f"{lab}_share_of_extra_fuel"] = (dd[f"obs_{v}_{t}_{fu}"].sum() - dd[f"exp_{v}_{t}_{fu}"].sum())

@@ -36,7 +36,7 @@ POPULATION_NOTE = ("vessels_present counts cargo and tanker calls only, so b_CO2
                    "cargo,tanker for the decomposition.")
 
 
-def build_panel(calls: pd.DataFrame, emis: pd.DataFrame, value_col: str = "co2_ton",
+def build_panel(calls: pd.DataFrame, emis: pd.DataFrame, value_col: str = "co2_t",
                 date_col: str = "date") -> tuple[pd.DataFrame, list[str]]:
     dc, ec = set(calls[date_col]), set(emis[date_col])
     covered = pd.DatetimeIndex(sorted(dc & ec))
@@ -56,7 +56,7 @@ def build_panel(calls: pd.DataFrame, emis: pd.DataFrame, value_col: str = "co2_t
         frames.append(pd.DataFrame({date_col: covered, "port": p,
                                     "vessels_present": n.to_numpy(),
                                     "hours": e["hours"].to_numpy(),
-                                    "co2_ton": e[value_col].to_numpy()}))
+                                    "co2_t": e[value_col].to_numpy()}))
     return pd.concat(frames, ignore_index=True), ports
 
 
@@ -64,7 +64,7 @@ def _factors(block: pd.DataFrame) -> tuple[float, float, float, float]:
     n_days = len(block)
     n = float(block["vessels_present"].sum())
     h = float(block["hours"].sum())
-    c = float(block["co2_ton"].sum())
+    c = float(block["co2_t"].sum())
     return (n / n_days,
             h / n if n > 0 else np.nan,
             c / h if h > 0 else np.nan,
@@ -77,7 +77,7 @@ def score_windows(panel: pd.DataFrame, expo: pd.DataFrame,
     covered = pd.DatetimeIndex(sorted(panel[date_col].unique()))
     half = pd.Timedelta(days=REF_HALFWIDTH_DAYS)
     mask = pd.Timedelta(days=MASK_DAYS)
-    series = {p: g.set_index(date_col)[["vessels_present", "hours", "co2_ton"]]
+    series = {p: g.set_index(date_col)[["vessels_present", "hours", "co2_t"]]
               for p, g in panel.groupby("port")}
     gap_series = {}
     if gaps is not None:
@@ -241,7 +241,7 @@ def main() -> int:
     p.add_argument("--out", type=Path, required=True, help="output directory")
     p.add_argument("--min-vessels", type=float, default=MIN_VESSELS_PER_DAY)
     p.add_argument("--min-co2", type=float, default=MIN_CO2_PER_DAY)
-    p.add_argument("--emission-col", default="co2_ton",
+    p.add_argument("--emission-col", default="co2_t",
                    help="emission column to estimate the elasticity of; the internal\n"
                         "column names stay CO2-flavoured because the arithmetic is\n"
                         "identical, only the quantity changes")
@@ -303,7 +303,7 @@ def main() -> int:
               f"{gaps['date'].dt.year.min()}-{gaps['date'].dt.year.max()}")
 
     for col, label in [("vessels_present", args.calls.name),
-                       ("co2_ton", args.emissions.name)]:
+                       ("co2_t", args.emissions.name)]:
         nz = (panel[col] > 0).mean()
         if nz < 0.05:
             raise SystemExit(

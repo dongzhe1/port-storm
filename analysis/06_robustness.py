@@ -17,10 +17,10 @@ from panel import load, run, OUT, boot_ratio
 D = load()
 R = pd.read_csv(os.path.join(OUT, "panel_results.csv.gz"))
 HEAD = [  # (label, vclass, tier, measure, phase)
-    ("Total CO2, storm window", "all", "total", "co2_ton", "storm"),
-    ("Total CO2, after window", "all", "total", "co2_ton", "after"),
+    ("Total CO2, storm window", "all", "total", "co2_t", "storm"),
+    ("Total CO2, after window", "all", "total", "co2_t", "after"),
     ("Total vessel-hours, storm window", "all", "total", "hours", "storm"),
-    ("Berth CO2, storm window", "all", "port", "co2_ton", "storm"),
+    ("Berth CO2, storm window", "all", "port", "co2_t", "storm"),
     ("Anchorage vessel-hours, after window", "all", "anchorage", "hours", "after"),
     ("Offshore-hold vessel-hours, after window", "all", "offshore_hold", "hours", "after"),
     ("Open-water vessel-hours, storm window", "all", "offshore", "hours", "storm"),

@@ -18,8 +18,8 @@ EALL = pd.read_csv(os.path.join(OUT, "efficiency_pairs.csv"))
 E = EALL[EALL.window == "storm"]
 INTS = ["Tropical storm <50 kt", "Strong TS 50–63 kt", "Hurricane ≥64 kt"]
 ILAB = {INTS[0]: "tropical storm", INTS[1]: "strong tropical storm", INTS[2]: "hurricane"}
-ENG = [("fc_main_ton", "main", "Main engine", "#2a78d6"), ("fc_AE_ton", "aux", "Generators (auxiliary engines)", "#56b4e9"),
-       ("fc_boiler_ton", "boiler", "Boilers", "#d55e00")]
+ENG = [("me_fuel_t", "main", "Main engine", "#2a78d6"), ("ae_fuel_t", "aux", "Generators (auxiliary engines)", "#56b4e9"),
+       ("boiler_fuel_t", "boiler", "Boilers", "#d55e00")]
 ZONES = [("offshore", "a  Open water"), ("offshore_hold", "b  Offshore holding areas"), ("anchorage", "c  Anchorages")]
 
 
@@ -53,7 +53,7 @@ Q = EALL[(EALL.window == "queue") & (EALL.intensity == INTS[2])]
 qrows = []
 for v in ["tanker", "cargo"]:
     dd = Q[(Q[f"exp_{v}_offshore_hours"] > 0) & (Q[f"obs_{v}_offshore_hours"] > 0)]
-    est, lo, hi = ratio_of_ratios(dd, f"obs_{v}_offshore_fc_main_ton", f"obs_{v}_offshore_hours", f"exp_{v}_offshore_fc_main_ton", f"exp_{v}_offshore_hours")
+    est, lo, hi = ratio_of_ratios(dd, f"obs_{v}_offshore_me_fuel_t", f"obs_{v}_offshore_hours", f"exp_{v}_offshore_me_fuel_t", f"exp_{v}_offshore_hours")
     qrows.append(dict(tier="offshore", vclass=v, window="10 days after", intensity=INTS[2], n=len(dd), main_per_hour=est, main_lo=lo, main_hi=hi))
 pd.DataFrame(qrows).to_csv(os.path.join(OUT, "engine_use_after_hurricanes.csv"), index=False)
 

@@ -16,5 +16,5 @@ pairs = R[["SID", "storm", "season", "port", "min_dist_km", "sshs", "wind_at_clo
            "surge_m", "rain_mm", "k_days", "n_base"]].drop_duplicates()
 pairs.to_csv(os.path.join(OUT, "panel_pairs.csv"), index=False)
 print("pairs:", len(pairs), "ports:", pairs.port.nunique(), "storms:", pairs.SID.nunique())
-h = R[(R.vclass == "all") & (R.tier == "total") & (R.measure == "co2_ton") & (R.phase == "storm")]
+h = R[(R.vclass == "all") & (R.tier == "total") & (R.measure == "co2_t") & (R.phase == "storm")]
 print((h.groupby("intensity", observed=True).obs.sum() / h.groupby("intensity", observed=True).expected.sum()).round(3))

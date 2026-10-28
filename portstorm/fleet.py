@@ -1,10 +1,10 @@
-"""Build the fuel model's fleet registry from an S&P Global vessel export.
+"""Ship registry from an S&P Global vessel export: year of build and scrubber technology.
 
-Output uses the Clarksons columns ghg4.load_fleet reads (IMO Number, Type, Dwt, Built Date,
-SOx Scrubber Technology Type). S&P carries no build year: it is taken from the status date of
-in-service ships and otherwise imputed from the ship's IMO-number block (built_source says
-which). With a Clarksons scrubber register, the scrubber technology is added and
---install-dates writes each scrubber's install date for `portstorm zones --scrubber-dates`.
+The fuel model takes the year of build from it (`portstorm fuel --registry`), and `portstorm
+zones --fleet` the scrubber technology. S&P carries no build year: it is taken from the status
+date of in-service ships and otherwise imputed from the ship's IMO-number block (built_source says
+which). With a Clarksons scrubber register, the scrubber technology is added and --install-dates
+writes each scrubber's install date (`portstorm fuel --scrubber`, `portstorm zones --scrubber-dates`).
 
     python -m portstorm fleet --sp sp_export.csv --scrubber scrubber_fleet.xlsx \
         --out fleet_registry.csv --install-dates scrubber_install_dates.csv
@@ -20,89 +20,9 @@ import pandas as pd
 
 from .sulfur import load_scrubber_install
 
-TYPE_MAP = {
-    "Bulk Carrier": "Bulk Carrier",
-    "Bulk Carrier, Self-discharging": "Bulk Carrier",
-    "Bulk Carrier, Self-discharging, Laker": "Bulk Carrier",
-    "Bulk Carrier, Laker Only": "Bulk Carrier",
-    "Ore Carrier": "Ore Carrier",
-    "Wood Chips Carrier": "Chip Carrier",
-    "Cement Carrier": "Cement Carrier",
-    "Limestone Carrier": "Aggregates Carrier",
-    "Bulk/Caustic Soda Carrier (CABU)": "Bulk Carrier",
-    "Bulk/Oil/Chemical Carrier (CLEANBU)": "Bulk Carrier",
-    "Bulk/Oil Carrier (OBO)": "Bulk Carrier",
-    "Container Ship (Fully Cellular)": "Fully Cellular Container",
-    "Container Ship (Fully Cellular/Ro-Ro Facility)": "Fully Cellular Container",
-    "Container/Ro-Ro Cargo Ship": "Ro-Ro/Container",
-    "Barge Carrier": "Fully Cellular Container",
-    "Crude Oil Tanker": "Tanker",
-    "Crude/Oil Products Tanker": "Tanker",
-    "Products Tanker": "Product Carrier",
-    "Shuttle Tanker": "Shuttle Tanker",
-    "Bunkering Tanker (Oil)": "Oil Bunkering Tanker",
-    "Replenishment Tanker": "Tanker",
-    "Chemical/Products Tanker": "Chemical & Oil Carrier",
-    "Chemical Tanker": "Chemical Bulk Tanker",
-    "LPG/Chemical Tanker": "Chemical Parcel Tanker",
-    "Molten Sulphur Tanker": "Chemical Unknown Carrier",
-    "Fruit Juice Carrier, Refrigerated": "Chemical Parcel Tanker",
-    "LNG Tanker": "LPG Carrier",
-    "LPG Tanker": "LPG Carrier",
-    "Combination Gas Tanker (LNG/LPG)": "Ethylene/LPG",
-    "Gas Processing Vessel": "LPG Carrier",
-    "Bunkering Tanker (LNG)": "LPG Carrier",
-    "FSO, Gas": "LPG Carrier",
-    "Asphalt/Bitumen Tanker": "Product Carrier",
-    "FSO, Oil": "Product Carrier",
-    "FPSO, Oil": "Product Carrier",
-    "General Cargo Ship": "General Cargo",
-    "General Cargo Ship (Open Hatch)": "Open Hatch Carrier",
-    "General Cargo Ship (with Ro-Ro facility)": "Multi-Purpose",
-    "Heavy Load Carrier": "Heavy Lift Cargo Vessel",
-    "Heavy Load Carrier, semi submersible": "Semi-Submersible Heavy Lift",
-    "Yacht Carrier, semi submersible": "Semi-Submersible Heavy Lift",
-    "Deck Cargo Ship": "General Cargo",
-    "Palletised Cargo Ship": "General Cargo",
-    "Replenishment Dry Cargo Vessel": "General Cargo",
-    "Livestock Carrier": "General Cargo",
-    "Nuclear Fuel Carrier": "General Cargo",
-    "Vehicles Carrier": "Pure Car Carrier",
-    "Rail Vehicles Carrier": "Ro-Ro",
-    "Ro-Ro Cargo Ship": "Ro-Ro",
-    "Landing Craft": "Ro-Ro",
-    "Logistics Vessel (Naval Ro-Ro Cargo)": "Ro-Ro",
-    "Refrigerated Cargo Ship": "Reefer",
-    "Fish Carrier": "Reefer Fish Carrier",
-    "Passenger Ship": "Passenger Vessel",
-    "Passenger/Ro-Ro Ship (Vehicles)": "Ro-Ro Freight/Passenger",
-    "Fishing Vessel": "__Fishing",
-    "Fish Factory Ship": "__Fishing",
-    "Fishery Patrol Vessel": "__Fishing",
-    "Research Survey Vessel": "Seismic Survey",
-    "Yacht": "__Yacht",
-    "Yacht (Sailing)": "__Yacht",
-    "Sail Training Ship": "__Yacht",
-}
-
-MAIN_FALLBACK = {
-    "Bulker": "Bulk Carrier", "Container": "Fully Cellular Container",
-    "Tanker": "Tanker", "General Cargo": "General Cargo", "RoRo": "Ro-Ro",
-    "Reefer": "Reefer", "Passenger": "Passenger Vessel", "Other": "__Other",
-}
-
-SENTINELS = {"__Fishing": "Fishing Vessel", "__Yacht": "Yacht", "__Other": "Other Vessel"}
-
-
-def map_type(level5: pd.Series, main: pd.Series) -> pd.Series:
-    out = level5.map(TYPE_MAP)
-    out = out.fillna(main.map(MAIN_FALLBACK))
-    out = out.fillna("Other Vessel")
-    return out.replace(SENTINELS)
-
 
 def main() -> int:
-    p = argparse.ArgumentParser(description="Fleet registry for the fuel model from S&P")
+    p = argparse.ArgumentParser(description="Ship registry (year of build, scrubber technology) from S&P")
     p.add_argument("--sp", type=Path, required=True, help="S&P Global full export CSV")
     p.add_argument("--scrubber", type=Path, default=None, help="Clarksons scrubber register")
     p.add_argument("--sheet", default="Listing (2)")
@@ -136,15 +56,12 @@ def main() -> int:
 
     out = pd.DataFrame({
         "IMO Number": sp["imo"].to_numpy(),
-        "Type": map_type(sp["Shiptype_Level_5"], sp["Main_Vessel_Type"]).to_numpy(),
         "Dwt": dwt.to_numpy(),
         "Built Date": pd.to_datetime(
             year.astype("Float64").astype("float").round(),
             format="%Y", errors="coerce").dt.strftime("01-Jul-%Y").to_numpy(),
         "built_source": source,
         "SOx Scrubber Technology Type": "No Scrubber",
-        "sp_shiptype": sp["Shiptype_Level_5"].to_numpy(),
-        "sp_status": sp["Ship_Status"].to_numpy(),
     })
 
     if args.scrubber:

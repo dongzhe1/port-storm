@@ -100,5 +100,3 @@ def assign_ports(lon: np.ndarray, lat: np.ndarray, polys: list, idx: dict) -> np
             if not todo.any():
                 break
     return out
-
-

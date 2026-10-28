@@ -32,7 +32,7 @@ os.makedirs(FIG, exist_ok=True)
 CORE = os.path.join(ROOT, "")
 TIER = os.path.join(ROOT, "tiers/")
 IDX = pd.date_range("2015-01-01", "2023-12-31")
-MEAS = ["hours", "co2_ton", "fc_main_ton", "fc_AE_ton", "fc_boiler_ton"]
+MEAS = ["hours", "co2_t", "me_fuel_t", "ae_fuel_t", "boiler_fuel_t"]
 TIERS = ["port", "channel", "anchorage", "offshore_hold", "offshore"]
 DEFAULT = dict(max_dist=200, min_wind=34, min_co2=50, min_base=3, excl_km=250,
                ref=(45, 11), pool=3, stat="median", pre=60, post=45, normal="seasonal")
@@ -195,7 +195,7 @@ def run(D, opts=None, cols=None, daily_cols=None, placebo=False, verbose=True):
         lo_d, hi_d = e.start - pd.Timedelta(days=o["pre"]), e.end + pd.Timedelta(days=o["post"])
         base = baseline_years(D, c, lo_d, hi_d, Y, o["excl_km"])
         ref_a, ref_b = e.start - pd.Timedelta(days=o["ref"][0]), e.start - pd.Timedelta(days=o["ref"][1])
-        if "all|total|co2_ton" not in F or F["all|total|co2_ton"][ref_a:ref_b].mean() < o["min_co2"] or len(base) < o["min_base"]:
+        if "all|total|co2_t" not in F or F["all|total|co2_t"][ref_a:ref_b].mean() < o["min_co2"] or len(base) < o["min_base"]:
             continue
         meta = dict(SID=e.SID, storm=e["name"], season=Y, port=c, min_dist_km=e.min_dist_km,
                     sshs=e.sshs_max_in_window, wind_at_closest_kt=e.wind_at_closest_kt, landfall=e.landfall_in_window,
@@ -251,7 +251,7 @@ def class_factors(R):
     all-ship normal of that zone."""
     k = ["SID", "port", "placebo_year", "tier"]
     out = []
-    for meas, name in [("co2_ton", "factor"), ("hours", "factor_h")]:
+    for meas, name in [("co2_t", "factor"), ("hours", "factor_h")]:
         c = R[(R.measure == meas)].copy()
         c["placebo_year"] = c.placebo_year.fillna(0).astype(int)
         a = c[c.vclass == "all"].groupby(k).expected.sum()
@@ -271,7 +271,7 @@ def apply_factors_results(R, F):
     R = R.copy(); py = R.placebo_year.fillna(0).astype(int)
     key = pd.MultiIndex.from_arrays([R.SID, R.port, py, R.tier])
     fac = np.where(R.measure.values == "hours", _fac(F, key, "factor_h"), _fac(F, key, "factor"))
-    fac = np.where(R.vclass.isin(CLS4).values & R.measure.isin(["hours", "co2_ton", "fc_main_ton", "fc_AE_ton", "fc_boiler_ton"]).values, fac, 1.0)
+    fac = np.where(R.vclass.isin(CLS4).values & R.measure.isin(["hours", "co2_t", "me_fuel_t", "ae_fuel_t", "boiler_fuel_t"]).values, fac, 1.0)
     R["expected"] = R.expected * fac
     R["delta"] = R.obs - R.expected
     with np.errstate(all="ignore"):
@@ -290,7 +290,7 @@ def apply_factors_daily(D, F):
         for _, r in g.iterrows():
             for c in [c for c in D.columns if c.startswith("exp:") and c.split(":")[1].split("|")[0] in CLS4 and c.split("|")[1] == r.tier]:
                 meas = c.split("|")[2]
-                f = r.factor_h if meas == "hours" else (r.factor if meas in ("co2_ton", "fc_main_ton", "fc_AE_ton", "fc_boiler_ton") else np.nan)
+                f = r.factor_h if meas == "hours" else (r.factor if meas in ("co2_t", "me_fuel_t", "ae_fuel_t", "boiler_fuel_t") else np.nan)
                 if np.isfinite(f):
                     D.loc[m, c] = D.loc[m, c] * f
     return D
@@ -299,7 +299,7 @@ def apply_factors_daily(D, F):
 # ---------------------------------------------------------------- window sums with anchored pollutants
 EF_POLL = {"nox": {"main_big": 91.9, "main_small": 62.9, "aux": 52.6, "boiler": 6.6},        # g per kg fuel
            "pm25": {"main_big": 0.995, "main_small": 0.898, "aux": 0.856, "boiler": 0.302}}
-ENG = [("fc_main_ton", "main"), ("fc_AE_ton", "aux"), ("fc_boiler_ton", "boiler")]
+ENG = [("me_fuel_t", "main"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]
 WINDOWS = {"prep": lambda k: (-2, -1), "storm": lambda k: (0, k - 1), "after": lambda k: (k, k + 9),
            "event30": lambda k: (-2, k + 29)}
 
@@ -310,7 +310,7 @@ def class_zone(x, kind, tiers):
     for c in CLS4:
         big = c in ("tanker", "cargo")
         for t in tiers:
-            col = f"{kind}:{c}|{t}|co2_ton"
+            col = f"{kind}:{c}|{t}|co2_t"
             if col in x:
                 out["co2cz"] += x[col].fillna(0).sum()
             for m, e in ENG:
@@ -342,7 +342,7 @@ def window_sums(D, windows=None):
                 r = dict(SID=sid, port=port, placebo_year=py, window=w, zone=z)
                 for kind in ("obs", "exp"):
                     r[f"{kind}_hours"] = x.get(f"{kind}:all|{z}|hours", pd.Series(0.0)).sum()
-                    r[f"{kind}_co2"] = x.get(f"{kind}:all|{z}|co2_ton", pd.Series(0.0)).sum()
+                    r[f"{kind}_co2"] = x.get(f"{kind}:all|{z}|co2_t", pd.Series(0.0)).sum()
                     cz = class_zone(x, kind, zz)
                     r[f"{kind}_co2cz"] = cz["co2cz"]
                     for p in EF_POLL:

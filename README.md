@@ -68,15 +68,15 @@ python -m portstorm archive unpack --src results/pipeline --out data/processed
 | `storm_covariates.csv` | port × cyclone | surge, wind and rainfall at the nearest NOAA tide gauge and ASOS station |
 | `storm_track_6h.csv` | cyclone × port × 3 h | distance from the eye to each port within 500 km, wind, SSHS |
 | `port_daily_calls.csv` | port × day | port calls, distinct vessels, median stay, vessels present |
-| `port_daily_emissions.csv` | port × day | fuel by engine (main, auxiliary, boiler), CO2 |
+| `port_daily_emissions.csv` | port × day | fuel by engine (main, LNG pilot, auxiliary, boiler), CO2 |
 | `port_daily_emissions_by_class.csv` | port × day × class × scrubber | the same by ship class and scrubber type |
 | `port_daily_sulfur.csv` | port × day | SO2 to air, to wash water, retained, with scenario bounds |
 | `port_daily_sulfur_by_class.csv` | port × day × class | the same by ship class |
-| `port_daily_gaps.csv` | port × day | vessel-time the fuel model's 3-hour rule credited and discarded |
+| `port_daily_gaps.csv` | port × day | vessel-time the fuel model credited, and left unobserved (gaps beyond its fill rules) |
 | `tiers/emissions_by_zone.csv` | day × port complex × tier × class × scrubber | hours, fuel and CO2 at berth, in the channel, at anchor, in the offshore hold, offshore |
 | `tiers/tier_daily_sulfur.csv` | day × port complex × tier | SO2 by tier |
 | `elasticity/` | – | cargo and tanker emissions on cargo and tanker traffic: `summary.txt` (elasticity, decomposition, dose-response, placebo), `elasticity_windows.csv` (one row per port × cyclone window), `window_*.csv`, and one folder per fuel and SO2 measure |
-| `elasticity_all_vessels/` | – | the same with tugs and harbour craft on the emission side |
+| `elasticity_all_vessels/` | – | the same with every ship in the fuel model on the emission side |
 | `resilience_<measure>/` | port × cyclone | CyPort disruption and recovery metrics, the paper's rule (95% interval) |
 | `resilience_<measure>_cyport/` | port × cyclone | the same in the setting CyPort's released data follows |
 
@@ -92,6 +92,32 @@ The analysis outputs in `results/`:
 | `source_data/` | the table behind every figure |
 | `numbers/` | the tables behind numbers quoted in the text |
 
+## Fuel model
+
+`portstorm fuel` follows the bottom-up method of the Fourth IMO GHG Study 2020 (GHG4). Every
+parameter is in `portstorm/ghg4_tables.py`, with its table and page in the report.
+
+- **Ships.** The S&P StatCode5 gives the GHG4 class (Table 6), and DWT or GT the size bin
+  (Table 8). Installed power and design speed are the Table 35 averages for the bin. Ships with
+  DWT 0 in S&P (tugs, fishing vessels, yachts and other small craft) are left out, as in EPA's
+  large-ship inventory.
+- **Phase** (Table 16) comes from speed, main-engine load and distance to port and coast. Below
+  1 kn the tier map decides between berth and anchorage, and a tanker of 120,000 DWT or more
+  stopped in a lightering area is at berth.
+- **Main engine.** Eq. (8) with draught, weather and fouling corrections; while the ship moves,
+  its load is at least 2%, as in EPA's port emissions inventory guidance.
+- **Auxiliary engines and boilers.** Table 17 power by class, size and phase.
+- **Fuel.** Table 18 (MDO inside the ECA, HFO on scrubber ships after fitting), Table 19 SFC with
+  the load curve of Eq. (10), Table 21 CO2 factors.
+- **Time.** Each message stands for the time to the ship's next message. Gaps of up to 72 h are
+  filled for a ship that stays put and of up to 6 h for a moving ship; longer gaps are unobserved
+  time (`portstorm gaps`).
+
+Reference files in `portstorm/data/`: `ports.csv` (port positions, for the distance to port),
+`coast_points.csv` (Natural Earth 10m coastline, public domain) and `lightering_areas.geojson`
+(the four lightering zones of 33 CFR 156.300, and a 10 nm circle around each named lightering
+area).
+
 ## Reproduce from raw data
 
 ### 1. Prepare the data
@@ -105,8 +131,8 @@ data/
 ├── ibtracs.NA.csv                                                 public
 ├── commercial/sp_global_export.csv                                licensed, you provide
 ├── commercial/scrubber_fleet.xlsx                                 licensed, you provide
-├── fleet_registry.csv                                             built from the two above
-└── scrubber_install_dates.csv                                     built from the two above
+├── fleet_registry.csv                                             built from the two above (step 4)
+└── scrubber_install_dates.csv                                     built from the two above (step 4)
 ```
 
 **Public data.** NOAA MarineCadastre daily AIS, 2015-2023 (3,287 daily files of about 0.3 GB);
@@ -119,8 +145,8 @@ python -m portstorm download ais --start 2015-01-01 --end 2023-12-31 --out data/
 python -m portstorm download cyport --out data/cyport     # only for `portstorm cyport compare`
 ```
 
-**Commercial data.** The fuel model needs each ship's type, deadweight, build year and scrubber.
-We took them from two licensed sources that cannot be redistributed. Put them here, with at
+**Commercial data.** The fuel model needs each ship's type, size, draught, build year and
+scrubber. We took them from two licensed sources that cannot be redistributed. Put them here, with at
 least these columns (other columns are ignored):
 
 `data/commercial/sp_global_export.csv`: S&P Global (Sea-web) vessel export, CSV, one row per ship.
@@ -128,8 +154,10 @@ least these columns (other columns are ignored):
 | column | used for |
 |---|---|
 | `IMO_Number` | the join key to AIS |
-| `Shiptype_Level_5`, `Main_Vessel_Type` | ship type, mapped to the GHG4 classes |
-| `DWT` | deadweight (t), which sets the GHG4 size bin |
+| `Stat_Code_5` | StatCode5 ship type, which gives the GHG4 class and LNG engines |
+| `DWT` | deadweight (t), which sets the GHG4 size bin; ships with 0 are left out |
+| `GT` | gross tonnage, which sets the size bin of cruise ships, ferries and yachts |
+| `Draught` | summer draught (m), for the draught correction of main-engine power |
 | `Ship_Status` | `In Service/Commission` marks delivered ships |
 | `Ship_Status_Effective_Date` | build year of delivered ships; for the others it is imputed from their IMO-number block |
 
@@ -146,7 +174,8 @@ scrubber-fitted ship.
 | `SOx Scrubber Retrofit Date` | install date of retrofits (optional) |
 | `SOx Scrubber Status` | only `Fitted` rows are kept (optional) |
 
-Then build the registry and the install dates:
+`run_pipeline.sh` builds the registry (year of build, scrubber technology) and the install dates
+from these two files when they are missing; by hand:
 
 ```bash
 python -m portstorm fleet --sp data/commercial/sp_global_export.csv \
@@ -154,13 +183,10 @@ python -m portstorm fleet --sp data/commercial/sp_global_export.csv \
     --out data/fleet_registry.csv --install-dates data/scrubber_install_dates.csv
 ```
 
-Without these licences, any `fleet_registry.csv` with the columns `IMO Number, Type, Dwt,
-Built Date, SOx Scrubber Technology Type` (Clarksons type names such as `Bulk Carrier`,
-`Fully Cellular Container`, `Tanker`; dates as `01-Jul-2008`) and any
-`scrubber_install_dates.csv` with `imo, install_date` will do; `python -m portstorm fake`
-writes small examples of both. Ships missing from the registry get no fuel, so coverage decides
-how comparable the emission levels are: ours covers 99.5% of the IMO-carrying hulls that called
-at U.S. ports.
+Without these licences, any two files with these columns will do; `python -m portstorm fake`
+writes small examples of both. Ships missing from the vessel export get no fuel, so coverage
+decides how comparable the emission levels are: ours covers 99.5% of the IMO-carrying hulls that
+called at U.S. ports.
 
 **NOAA station data.** The storm covariates (surge, wind, rainfall) are fetched from the NOAA
 CO-OPS and Iowa Environmental Mesonet ASOS services during the run, so that stage needs a
@@ -177,15 +203,16 @@ WORKERS=8 bash run_pipeline.sh data         # writes data/processed/, per-day fi
 | 1 | `calls extract`, `calls visits` | `port_daily_calls.csv`: CyPort-style port calls and vessels present |
 | 2 | `storms` | `storm_exposure.csv`, `storm_track_6h.csv`: port-cyclone interactions, 500 km buffer |
 | 3 | `resilience`, `cyport validate` | `resilience_port_calls*/`, `resilience_vessels_present*/` |
-| 4 | `fuel` | per-message fuel and CO2, one file per day in `data/work/fuel/` |
-| 5 | `zones --ports` | `port_daily_emissions*.csv`, then `resilience_co2_ton*/`, `resilience_fc_total_ton*/` |
-| 6 | `gaps`, `window` | `port_daily_gaps.csv`, `elasticity_all_vessels/window_discard_share.csv` |
-| 7 | `sulfur` | `port_daily_sulfur*.csv` (GHG4 Eq. 15 with per-ship scrubber dates) |
-| 8 | `elasticity`, `window` | `elasticity/`, `elasticity_all_vessels/` |
-| 9 | `tiers`, `zones --tier-map`, `sulfur` | `tiers/emissions_by_zone.csv`, `tiers/tier_daily_sulfur.csv` |
-| 10 | `covariates` | `storm_covariates.csv` |
+| 4 | `fleet`, `tiers` | `fleet_registry.csv`, `scrubber_install_dates.csv`; the tier map in `data/work/` |
+| 5 | `fuel` | per-message fuel and CO2, one file per day in `data/work/fuel/` |
+| 6 | `zones --ports` | `port_daily_emissions*.csv`, then `resilience_co2_t*/`, `resilience_fuel_t*/` |
+| 7 | `gaps`, `window` | `port_daily_gaps.csv`, `elasticity_all_vessels/window_discard_share.csv` |
+| 8 | `sulfur` | `port_daily_sulfur*.csv` (GHG4 Eq. 15 with per-ship scrubber dates) |
+| 9 | `elasticity`, `window` | `elasticity/`, `elasticity_all_vessels/` |
+| 10 | `zones --tier-map`, `sulfur` | `tiers/emissions_by_zone.csv`, `tiers/tier_daily_sulfur.csv` |
+| 11 | `covariates` | `storm_covariates.csv` |
 
-Every stage is `python -m portstorm <command> --help`. The per-day stages (1, 4, 5, 6, 9) take
+Every stage is `python -m portstorm <command> --help`. The per-day stages (1, 5, 6, 7, 10) take
 roughly 15-20 minutes per year of AIS at 8 workers, with about 4 GB of memory per worker. They
 skip days already written, so an interrupted run resumes where it stopped, and `fuel` takes
 `--start`/`--end` to split the work by year across machines.
@@ -205,29 +232,29 @@ python -m portstorm archive pack --src data/processed --out results/pipeline
 
 ## Main results
 
-Storm panel (`analysis/`; 344 port-cyclone events, 47 Gulf and Atlantic port areas, 48 cyclones,
+Storm panel (`analysis/`; 339 port-cyclone events, 46 Gulf and Atlantic port areas, 48 cyclones,
 2015-2023). CO2 in the storm window against the seasonal normal from storm-free years:
 
 | wind at closest approach | events | CO2 ÷ normal |
 |---|---|---|
-| tropical storm, < 50 kt | 223 | 0.82 |
-| strong tropical storm, 50-63 kt | 54 | 0.73 |
+| tropical storm, < 50 kt | 220 | 0.85 |
+| strong tropical storm, 50-63 kt | 52 | 0.72 |
 | hurricane, ≥ 64 kt | 67 | 0.47 |
 
 Elasticity (`results/pipeline/elasticity/`; 26 ports, 85 cyclones):
 
 | | value | 95% interval |
 |---|---|---|
-| elasticity of CO2 to vessels present, cargo and tanker ships | 1.28 | 1.13 – 1.43 |
-| same, placebo windows (8 time shifts) | 0.95 – 1.20 | |
-| elasticity of total SO2 | 1.45 | 1.30 – 1.61 |
-| CO2 in storm window ÷ normal, ports within 100 km of the eye | 0.77 | |
-| CO2 below normal over all 676 storm windows | 101,246 t | |
+| elasticity of CO2 to vessels present, cargo and tanker ships | 1.31 | 1.19 – 1.43 |
+| same, placebo windows (8 time shifts) | 0.95 – 1.25 | |
+| elasticity of total SO2 | 1.48 | 1.31 – 1.67 |
+| CO2 in storm window ÷ normal, ports within 100 km of the eye | 0.78 | |
+| CO2 below normal over all 676 storm windows | 94,444 t | |
 
-When traffic falls 10% during a storm, cargo and tanker CO2 falls about 12.8%, mostly because
+When traffic falls 10% during a storm, cargo and tanker CO2 falls about 13%, mostly because
 the ships that stay remain for fewer hours. Sulfur falls faster still because scrubber ships,
-burning 3.5% sulfur fuel, leave in greater proportion. Tugs and other harbour craft barely
-respond, so total port emissions including them track traffic less closely (b = 0.73).
+burning 3.5% sulfur fuel, leave in greater proportion. Service, offshore and other non-merchant
+ships barely respond, so total port emissions including them track traffic less closely (b = 0.88).
 
 On CyPort's own released inputs, `resilience --threshold cyport --interval-width 0.80
 --backend prophet` matches their disruption rate to within 1.2 percentage points and their
@@ -238,4 +265,5 @@ bound, and a day with no change counts as recovery.
 
 ## License
 
-MIT. The GHG4 fuel model in `portstorm/ghg4.py` follows the IMO Fourth GHG Study (2020).
+Copyright (c) 2026 the authors. All rights reserved. The code and the result files are provided for
+peer review only; see `LICENSE`. Natural Earth data are in the public domain.

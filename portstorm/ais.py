@@ -2,7 +2,8 @@
 
 Columns are normalised to the pre-2025 names (MMSI, BaseDateTime, LAT, LON, ...) and always
 addressed by name. Accepted files: AIS_YYYY_MM_DD.zip / .csv, ais-YYYY-MM-DD.csv(.zst), flat
-or under per-year directories.
+or under per-year directories. Some NOAA days carry a row with an empty extra field in front;
+that field is removed.
 """
 
 from __future__ import annotations
@@ -67,6 +68,18 @@ def raw_bytes(path: Path) -> bytes:
     return path.read_bytes()
 
 
+def drop_leading_empty_field(raw: bytes, n_fields: int) -> tuple[bytes, int]:
+    parts, last, n = [], 0, 0
+    for m in re.finditer(rb"\n,", raw):
+        s = m.start() + 1
+        e = raw.find(b"\n", s)
+        if raw.count(b",", s, len(raw) if e < 0 else e) == n_fields:
+            parts.append(raw[last:s])
+            last, n = s + 1, n + 1
+    parts.append(raw[last:])
+    return b"".join(parts), n
+
+
 def read_polars(path: Path, columns: list[str] | None = None):
     import polars as pl
 
@@ -86,8 +99,19 @@ def read_polars(path: Path, columns: list[str] | None = None):
         elif want in ("VesselType", "Status", "Cargo"):
             overrides[src_name] = pl.Int64
 
-    df = pl.read_csv(io.BytesIO(raw), schema_overrides=overrides,
-                     try_parse_dates=False, ignore_errors=True, quote_char=None)
+    def parse(b):
+        return pl.read_csv(io.BytesIO(b), schema_overrides=overrides,
+                           try_parse_dates=False, ignore_errors=True, quote_char=None)
+    try:
+        df = parse(raw)
+    except pl.exceptions.ComputeError as exc:
+        if "more fields" not in str(exc):
+            raise
+        raw, n = drop_leading_empty_field(raw, len(present))
+        if not n:
+            raise
+        print(f"{path.name}: removed an empty leading field from {n} rows", file=sys.stderr)
+        df = parse(raw)
     df = df.rename({k: v for k, v in canon.items() if k in df.columns and k != v})
 
     if "BaseDateTime" in df.columns and df["BaseDateTime"].dtype == pl.Utf8:

@@ -17,7 +17,7 @@ OUT = panel.OUT
 CLS = ["tanker", "cargo", "passenger", "other"]
 TIERS = panel.TIERS
 ZONES = TIERS + ["total"]
-ENG = [("fc_main_ton", "main"), ("fc_AE_ton", "aux"), ("fc_boiler_ton", "boiler")]
+ENG = [("me_fuel_t", "main"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]
 EF_NOX = {"main_big": 91.9, "main_small": 62.9, "aux": 52.6, "boiler": 6.6}   # g/kg fuel, as 4.8
 WINDOWS = ["storm", "after", "event30"]
 

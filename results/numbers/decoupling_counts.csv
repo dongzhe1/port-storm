@@ -1,145 +1,145 @@
 env,window,zone,intensity,n,no response,coupled,relative (amplified),relative (damped),absolute,no data
-co2,after,anchorage,all,344,137,10,3,0,0,194
-co2,after,anchorage,Hurricane ≥64 kt,67,27,4,1,0,0,35
-co2,after,anchorage,Strong TS 50–63 kt,54,28,2,0,0,0,24
-co2,after,anchorage,Tropical storm <50 kt,223,82,4,2,0,0,135
-co2,after,channel,all,344,177,15,6,2,0,144
-co2,after,channel,Hurricane ≥64 kt,67,32,3,3,0,0,29
-co2,after,channel,Strong TS 50–63 kt,54,35,1,0,0,0,18
-co2,after,channel,Tropical storm <50 kt,223,110,11,3,2,0,97
-co2,after,offshore,all,344,223,15,1,2,0,103
-co2,after,offshore,Hurricane ≥64 kt,67,42,5,0,0,0,20
-co2,after,offshore,Strong TS 50–63 kt,54,40,2,0,1,0,11
-co2,after,offshore,Tropical storm <50 kt,223,141,8,1,1,0,72
-co2,after,offshore_hold,all,344,52,11,3,0,0,278
-co2,after,offshore_hold,Hurricane ≥64 kt,67,5,1,2,0,0,59
-co2,after,offshore_hold,Strong TS 50–63 kt,54,7,1,1,0,0,45
-co2,after,offshore_hold,Tropical storm <50 kt,223,40,9,0,0,0,174
-co2,after,port,all,344,298,26,6,0,0,14
-co2,after,port,Hurricane ≥64 kt,67,54,9,2,0,0,2
-co2,after,port,Strong TS 50–63 kt,54,49,3,0,0,0,2
-co2,after,port,Tropical storm <50 kt,223,195,14,4,0,0,10
-co2,after,total,all,344,313,26,4,1,0,0
-co2,after,total,Hurricane ≥64 kt,67,57,8,2,0,0,0
-co2,after,total,Strong TS 50–63 kt,54,53,1,0,0,0,0
-co2,after,total,Tropical storm <50 kt,223,203,17,2,1,0,0
-co2,event30,anchorage,all,344,141,10,0,0,0,193
+co2,after,anchorage,all,339,137,8,5,0,0,189
+co2,after,anchorage,Hurricane ≥64 kt,67,27,4,0,0,0,36
+co2,after,anchorage,Strong TS 50–63 kt,52,27,1,3,0,0,21
+co2,after,anchorage,Tropical storm <50 kt,220,83,3,2,0,0,132
+co2,after,channel,all,339,171,15,7,4,0,142
+co2,after,channel,Hurricane ≥64 kt,67,31,6,2,0,0,28
+co2,after,channel,Strong TS 50–63 kt,52,30,1,1,1,0,19
+co2,after,channel,Tropical storm <50 kt,220,110,8,4,3,0,95
+co2,after,offshore,all,339,225,10,2,4,0,98
+co2,after,offshore,Hurricane ≥64 kt,67,43,2,0,2,0,20
+co2,after,offshore,Strong TS 50–63 kt,52,39,2,0,2,0,9
+co2,after,offshore,Tropical storm <50 kt,220,143,6,2,0,0,69
+co2,after,offshore_hold,all,339,57,7,0,0,0,275
+co2,after,offshore_hold,Hurricane ≥64 kt,67,7,0,0,0,0,60
+co2,after,offshore_hold,Strong TS 50–63 kt,52,7,1,0,0,0,44
+co2,after,offshore_hold,Tropical storm <50 kt,220,43,6,0,0,0,171
+co2,after,port,all,339,287,32,12,1,0,7
+co2,after,port,Hurricane ≥64 kt,67,52,9,5,0,0,1
+co2,after,port,Strong TS 50–63 kt,52,43,7,1,1,0,0
+co2,after,port,Tropical storm <50 kt,220,192,16,6,0,0,6
+co2,after,total,all,339,300,27,10,2,0,0
+co2,after,total,Hurricane ≥64 kt,67,51,10,6,0,0,0
+co2,after,total,Strong TS 50–63 kt,52,48,3,0,1,0,0
+co2,after,total,Tropical storm <50 kt,220,201,14,4,1,0,0
+co2,event30,anchorage,all,339,143,6,3,0,0,187
 co2,event30,anchorage,Hurricane ≥64 kt,67,28,4,0,0,0,35
-co2,event30,anchorage,Strong TS 50–63 kt,54,26,3,0,0,0,25
-co2,event30,anchorage,Tropical storm <50 kt,223,87,3,0,0,0,133
-co2,event30,channel,all,344,184,10,1,0,0,149
-co2,event30,channel,Hurricane ≥64 kt,67,31,4,1,0,0,31
-co2,event30,channel,Strong TS 50–63 kt,54,35,1,0,0,0,18
-co2,event30,channel,Tropical storm <50 kt,223,118,5,0,0,0,100
-co2,event30,offshore,all,344,228,6,2,4,0,104
-co2,event30,offshore,Hurricane ≥64 kt,67,45,1,0,0,0,21
-co2,event30,offshore,Strong TS 50–63 kt,54,41,1,0,1,0,11
-co2,event30,offshore,Tropical storm <50 kt,223,142,4,2,3,0,72
-co2,event30,offshore_hold,all,344,57,6,1,0,0,280
-co2,event30,offshore_hold,Hurricane ≥64 kt,67,8,0,0,0,0,59
-co2,event30,offshore_hold,Strong TS 50–63 kt,54,9,1,0,0,0,44
-co2,event30,offshore_hold,Tropical storm <50 kt,223,40,5,1,0,0,177
-co2,event30,port,all,344,283,32,12,2,0,15
-co2,event30,port,Hurricane ≥64 kt,67,49,11,4,0,0,3
-co2,event30,port,Strong TS 50–63 kt,54,48,2,0,1,0,3
-co2,event30,port,Tropical storm <50 kt,223,186,19,8,1,0,9
-co2,event30,total,all,344,318,21,3,2,0,0
-co2,event30,total,Hurricane ≥64 kt,67,60,7,0,0,0,0
-co2,event30,total,Strong TS 50–63 kt,54,51,2,0,1,0,0
-co2,event30,total,Tropical storm <50 kt,223,207,12,3,1,0,0
-co2,storm,anchorage,all,344,122,24,3,0,0,195
-co2,storm,anchorage,Hurricane ≥64 kt,67,18,10,1,0,0,38
-co2,storm,anchorage,Strong TS 50–63 kt,54,26,2,2,0,0,24
-co2,storm,anchorage,Tropical storm <50 kt,223,78,12,0,0,0,133
-co2,storm,channel,all,344,129,48,12,7,0,148
-co2,storm,channel,Hurricane ≥64 kt,67,10,18,6,3,0,30
-co2,storm,channel,Strong TS 50–63 kt,54,23,10,2,0,0,19
-co2,storm,channel,Tropical storm <50 kt,223,96,20,4,4,0,99
-co2,storm,offshore,all,344,152,58,10,19,0,105
-co2,storm,offshore,Hurricane ≥64 kt,67,14,20,4,8,0,21
-co2,storm,offshore,Strong TS 50–63 kt,54,25,11,2,5,0,11
-co2,storm,offshore,Tropical storm <50 kt,223,113,27,4,6,0,73
-co2,storm,offshore_hold,all,344,51,12,1,1,0,279
-co2,storm,offshore_hold,Hurricane ≥64 kt,67,5,4,0,0,0,58
-co2,storm,offshore_hold,Strong TS 50–63 kt,54,8,1,0,1,0,44
-co2,storm,offshore_hold,Tropical storm <50 kt,223,38,7,1,0,0,177
-co2,storm,port,all,344,236,53,36,4,0,15
-co2,storm,port,Hurricane ≥64 kt,67,27,21,14,1,0,4
-co2,storm,port,Strong TS 50–63 kt,54,38,6,6,2,0,2
-co2,storm,port,Tropical storm <50 kt,223,171,26,16,1,0,9
-co2,storm,total,all,344,236,61,42,4,0,1
-co2,storm,total,Hurricane ≥64 kt,67,18,27,20,1,0,1
-co2,storm,total,Strong TS 50–63 kt,54,36,12,5,1,0,0
-co2,storm,total,Tropical storm <50 kt,223,182,22,17,2,0,0
-nox,after,anchorage,all,344,140,8,1,1,0,194
-nox,after,anchorage,Hurricane ≥64 kt,67,28,3,0,1,0,35
-nox,after,anchorage,Strong TS 50–63 kt,54,29,1,0,0,0,24
-nox,after,anchorage,Tropical storm <50 kt,223,83,4,1,0,0,135
-nox,after,channel,all,344,175,19,4,2,0,144
-nox,after,channel,Hurricane ≥64 kt,67,32,4,2,0,0,29
-nox,after,channel,Strong TS 50–63 kt,54,36,0,0,0,0,18
-nox,after,channel,Tropical storm <50 kt,223,107,15,2,2,0,97
-nox,after,offshore,all,344,223,13,0,5,0,103
-nox,after,offshore,Hurricane ≥64 kt,67,40,6,0,1,0,20
-nox,after,offshore,Strong TS 50–63 kt,54,40,1,0,2,0,11
-nox,after,offshore,Tropical storm <50 kt,223,143,6,0,2,0,72
-nox,after,offshore_hold,all,344,53,11,2,0,0,278
-nox,after,offshore_hold,Hurricane ≥64 kt,67,5,1,2,0,0,59
-nox,after,offshore_hold,Strong TS 50–63 kt,54,8,1,0,0,0,45
-nox,after,offshore_hold,Tropical storm <50 kt,223,40,9,0,0,0,174
-nox,after,port,all,344,292,31,6,1,0,14
-nox,after,port,Hurricane ≥64 kt,67,53,10,2,0,0,2
-nox,after,port,Strong TS 50–63 kt,54,46,5,1,0,0,2
-nox,after,port,Tropical storm <50 kt,223,193,16,3,1,0,10
-nox,after,total,all,344,309,29,4,2,0,0
-nox,after,total,Hurricane ≥64 kt,67,55,10,2,0,0,0
-nox,after,total,Strong TS 50–63 kt,54,51,2,0,1,0,0
-nox,after,total,Tropical storm <50 kt,223,203,17,2,1,0,0
-nox,event30,anchorage,all,344,142,8,1,0,0,193
-nox,event30,anchorage,Hurricane ≥64 kt,67,28,4,0,0,0,35
-nox,event30,anchorage,Strong TS 50–63 kt,54,27,2,0,0,0,25
-nox,event30,anchorage,Tropical storm <50 kt,223,87,2,1,0,0,133
-nox,event30,channel,all,344,181,9,4,1,0,149
-nox,event30,channel,Hurricane ≥64 kt,67,31,3,2,0,0,31
-nox,event30,channel,Strong TS 50–63 kt,54,36,0,0,0,0,18
-nox,event30,channel,Tropical storm <50 kt,223,114,6,2,1,0,100
-nox,event30,offshore,all,344,228,8,0,4,0,104
-nox,event30,offshore,Hurricane ≥64 kt,67,44,2,0,0,0,21
-nox,event30,offshore,Strong TS 50–63 kt,54,41,1,0,1,0,11
-nox,event30,offshore,Tropical storm <50 kt,223,143,5,0,3,0,72
-nox,event30,offshore_hold,all,344,53,10,1,0,0,280
-nox,event30,offshore_hold,Hurricane ≥64 kt,67,6,1,1,0,0,59
-nox,event30,offshore_hold,Strong TS 50–63 kt,54,9,1,0,0,0,44
-nox,event30,offshore_hold,Tropical storm <50 kt,223,38,8,0,0,0,177
-nox,event30,port,all,344,278,41,10,0,0,15
-nox,event30,port,Hurricane ≥64 kt,67,46,14,4,0,0,3
-nox,event30,port,Strong TS 50–63 kt,54,47,3,1,0,0,3
-nox,event30,port,Tropical storm <50 kt,223,185,24,5,0,0,9
-nox,event30,total,all,344,315,18,7,4,0,0
-nox,event30,total,Hurricane ≥64 kt,67,57,7,3,0,0,0
-nox,event30,total,Strong TS 50–63 kt,54,51,2,0,1,0,0
-nox,event30,total,Tropical storm <50 kt,223,207,9,4,3,0,0
-nox,storm,anchorage,all,344,122,19,4,4,0,195
-nox,storm,anchorage,Hurricane ≥64 kt,67,18,7,2,2,0,38
-nox,storm,anchorage,Strong TS 50–63 kt,54,26,2,2,0,0,24
-nox,storm,anchorage,Tropical storm <50 kt,223,78,10,0,2,0,133
-nox,storm,channel,all,344,112,59,17,8,0,148
-nox,storm,channel,Hurricane ≥64 kt,67,6,19,8,4,0,30
-nox,storm,channel,Strong TS 50–63 kt,54,21,11,3,0,0,19
-nox,storm,channel,Tropical storm <50 kt,223,85,29,6,4,0,99
-nox,storm,offshore,all,344,145,62,11,21,0,105
-nox,storm,offshore,Hurricane ≥64 kt,67,13,22,3,8,0,21
-nox,storm,offshore,Strong TS 50–63 kt,54,23,13,2,5,0,11
-nox,storm,offshore,Tropical storm <50 kt,223,109,27,6,8,0,73
-nox,storm,offshore_hold,all,344,51,9,1,4,0,279
-nox,storm,offshore_hold,Hurricane ≥64 kt,67,5,3,0,1,0,58
-nox,storm,offshore_hold,Strong TS 50–63 kt,54,8,1,0,1,0,44
-nox,storm,offshore_hold,Tropical storm <50 kt,223,38,5,1,2,0,177
-nox,storm,port,all,344,244,55,26,4,0,15
-nox,storm,port,Hurricane ≥64 kt,67,26,24,12,1,0,4
-nox,storm,port,Strong TS 50–63 kt,54,39,6,4,3,0,2
-nox,storm,port,Tropical storm <50 kt,223,179,25,10,0,0,9
-nox,storm,total,all,344,218,59,59,5,2,1
-nox,storm,total,Hurricane ≥64 kt,67,14,22,26,4,0,1
-nox,storm,total,Strong TS 50–63 kt,54,36,12,5,0,1,0
-nox,storm,total,Tropical storm <50 kt,223,168,25,28,1,1,0
+co2,event30,anchorage,Strong TS 50–63 kt,52,28,0,1,0,0,23
+co2,event30,anchorage,Tropical storm <50 kt,220,87,2,2,0,0,129
+co2,event30,channel,all,339,179,11,2,1,0,146
+co2,event30,channel,Hurricane ≥64 kt,67,32,3,2,0,0,30
+co2,event30,channel,Strong TS 50–63 kt,52,31,2,0,1,0,18
+co2,event30,channel,Tropical storm <50 kt,220,116,6,0,0,0,98
+co2,event30,offshore,all,339,225,7,3,6,0,98
+co2,event30,offshore,Hurricane ≥64 kt,67,45,0,0,2,0,20
+co2,event30,offshore,Strong TS 50–63 kt,52,40,1,1,1,0,9
+co2,event30,offshore,Tropical storm <50 kt,220,140,6,2,3,0,69
+co2,event30,offshore_hold,all,339,53,8,1,1,0,276
+co2,event30,offshore_hold,Hurricane ≥64 kt,67,7,1,0,0,0,59
+co2,event30,offshore_hold,Strong TS 50–63 kt,52,8,0,0,1,0,43
+co2,event30,offshore_hold,Tropical storm <50 kt,220,38,7,1,0,0,174
+co2,event30,port,all,339,281,40,9,2,0,7
+co2,event30,port,Hurricane ≥64 kt,67,45,16,4,1,0,1
+co2,event30,port,Strong TS 50–63 kt,52,46,5,1,0,0,0
+co2,event30,port,Tropical storm <50 kt,220,190,19,4,1,0,6
+co2,event30,total,all,339,296,29,7,7,0,0
+co2,event30,total,Hurricane ≥64 kt,67,55,9,1,2,0,0
+co2,event30,total,Strong TS 50–63 kt,52,47,3,1,1,0,0
+co2,event30,total,Tropical storm <50 kt,220,194,17,5,4,0,0
+co2,storm,anchorage,all,339,121,18,5,5,0,190
+co2,storm,anchorage,Hurricane ≥64 kt,67,19,8,0,1,0,39
+co2,storm,anchorage,Strong TS 50–63 kt,52,26,2,2,1,0,21
+co2,storm,anchorage,Tropical storm <50 kt,220,76,8,3,3,0,130
+co2,storm,channel,all,339,123,55,12,8,0,141
+co2,storm,channel,Hurricane ≥64 kt,67,10,22,4,4,0,27
+co2,storm,channel,Strong TS 50–63 kt,52,20,10,4,0,0,18
+co2,storm,channel,Tropical storm <50 kt,220,93,23,4,4,0,96
+co2,storm,offshore,all,339,151,52,11,24,1,100
+co2,storm,offshore,Hurricane ≥64 kt,67,14,17,4,11,0,21
+co2,storm,offshore,Strong TS 50–63 kt,52,24,13,2,4,0,9
+co2,storm,offshore,Tropical storm <50 kt,220,113,22,5,9,1,70
+co2,storm,offshore_hold,all,339,53,11,0,2,0,273
+co2,storm,offshore_hold,Hurricane ≥64 kt,67,5,5,0,0,0,57
+co2,storm,offshore_hold,Strong TS 50–63 kt,52,9,0,0,1,0,42
+co2,storm,offshore_hold,Tropical storm <50 kt,220,39,6,0,1,0,174
+co2,storm,port,all,339,240,45,41,2,1,10
+co2,storm,port,Hurricane ≥64 kt,67,26,17,18,1,1,4
+co2,storm,port,Strong TS 50–63 kt,52,39,5,7,1,0,0
+co2,storm,port,Tropical storm <50 kt,220,175,23,16,0,0,6
+co2,storm,total,all,339,223,65,47,2,1,1
+co2,storm,total,Hurricane ≥64 kt,67,18,22,24,2,0,1
+co2,storm,total,Strong TS 50–63 kt,52,32,12,8,0,0,0
+co2,storm,total,Tropical storm <50 kt,220,173,31,15,0,1,0
+nox,after,anchorage,all,339,137,6,6,1,0,189
+nox,after,anchorage,Hurricane ≥64 kt,67,27,2,1,1,0,36
+nox,after,anchorage,Strong TS 50–63 kt,52,28,1,2,0,0,21
+nox,after,anchorage,Tropical storm <50 kt,220,82,3,3,0,0,132
+nox,after,channel,all,339,172,19,2,4,0,142
+nox,after,channel,Hurricane ≥64 kt,67,30,8,1,0,0,28
+nox,after,channel,Strong TS 50–63 kt,52,31,1,0,1,0,19
+nox,after,channel,Tropical storm <50 kt,220,111,10,1,3,0,95
+nox,after,offshore,all,339,222,13,1,5,0,98
+nox,after,offshore,Hurricane ≥64 kt,67,40,5,0,2,0,20
+nox,after,offshore,Strong TS 50–63 kt,52,39,2,0,2,0,9
+nox,after,offshore,Tropical storm <50 kt,220,143,6,1,1,0,69
+nox,after,offshore_hold,all,339,57,6,0,1,0,275
+nox,after,offshore_hold,Hurricane ≥64 kt,67,7,0,0,0,0,60
+nox,after,offshore_hold,Strong TS 50–63 kt,52,7,1,0,0,0,44
+nox,after,offshore_hold,Tropical storm <50 kt,220,43,5,0,1,0,171
+nox,after,port,all,339,292,28,11,1,0,7
+nox,after,port,Hurricane ≥64 kt,67,52,8,6,0,0,1
+nox,after,port,Strong TS 50–63 kt,52,42,7,2,1,0,0
+nox,after,port,Tropical storm <50 kt,220,198,13,3,0,0,6
+nox,after,total,all,339,307,23,6,3,0,0
+nox,after,total,Hurricane ≥64 kt,67,55,9,3,0,0,0
+nox,after,total,Strong TS 50–63 kt,52,49,2,0,1,0,0
+nox,after,total,Tropical storm <50 kt,220,203,12,3,2,0,0
+nox,event30,anchorage,all,339,142,6,3,1,0,187
+nox,event30,anchorage,Hurricane ≥64 kt,67,28,3,0,1,0,35
+nox,event30,anchorage,Strong TS 50–63 kt,52,28,0,1,0,0,23
+nox,event30,anchorage,Tropical storm <50 kt,220,86,3,2,0,0,129
+nox,event30,channel,all,339,170,11,8,4,0,146
+nox,event30,channel,Hurricane ≥64 kt,67,30,2,4,1,0,30
+nox,event30,channel,Strong TS 50–63 kt,52,30,2,1,1,0,18
+nox,event30,channel,Tropical storm <50 kt,220,110,7,3,2,0,98
+nox,event30,offshore,all,339,227,7,1,6,0,98
+nox,event30,offshore,Hurricane ≥64 kt,67,45,0,0,2,0,20
+nox,event30,offshore,Strong TS 50–63 kt,52,41,1,0,1,0,9
+nox,event30,offshore,Tropical storm <50 kt,220,141,6,1,3,0,69
+nox,event30,offshore_hold,all,339,57,5,1,0,0,276
+nox,event30,offshore_hold,Hurricane ≥64 kt,67,8,0,0,0,0,59
+nox,event30,offshore_hold,Strong TS 50–63 kt,52,8,1,0,0,0,43
+nox,event30,offshore_hold,Tropical storm <50 kt,220,41,4,1,0,0,174
+nox,event30,port,all,339,284,32,15,1,0,7
+nox,event30,port,Hurricane ≥64 kt,67,49,11,5,1,0,1
+nox,event30,port,Strong TS 50–63 kt,52,47,3,2,0,0,0
+nox,event30,port,Tropical storm <50 kt,220,188,18,8,0,0,6
+nox,event30,total,all,339,297,27,6,9,0,0
+nox,event30,total,Hurricane ≥64 kt,67,54,9,2,2,0,0
+nox,event30,total,Strong TS 50–63 kt,52,47,4,0,1,0,0
+nox,event30,total,Tropical storm <50 kt,220,196,14,4,6,0,0
+nox,storm,anchorage,all,339,122,16,3,8,0,190
+nox,storm,anchorage,Hurricane ≥64 kt,67,19,7,0,2,0,39
+nox,storm,anchorage,Strong TS 50–63 kt,52,28,0,1,2,0,21
+nox,storm,anchorage,Tropical storm <50 kt,220,75,9,2,4,0,130
+nox,storm,channel,all,339,114,55,18,11,0,141
+nox,storm,channel,Hurricane ≥64 kt,67,9,16,9,6,0,27
+nox,storm,channel,Strong TS 50–63 kt,52,20,9,4,1,0,18
+nox,storm,channel,Tropical storm <50 kt,220,85,30,5,4,0,96
+nox,storm,offshore,all,339,144,57,12,25,1,100
+nox,storm,offshore,Hurricane ≥64 kt,67,12,16,5,13,0,21
+nox,storm,offshore,Strong TS 50–63 kt,52,22,15,2,4,0,9
+nox,storm,offshore,Tropical storm <50 kt,220,110,26,5,8,1,70
+nox,storm,offshore_hold,all,339,53,8,0,5,0,273
+nox,storm,offshore_hold,Hurricane ≥64 kt,67,5,4,0,1,0,57
+nox,storm,offshore_hold,Strong TS 50–63 kt,52,9,0,0,1,0,42
+nox,storm,offshore_hold,Tropical storm <50 kt,220,39,4,0,3,0,174
+nox,storm,port,all,339,251,44,30,4,0,10
+nox,storm,port,Hurricane ≥64 kt,67,29,18,15,1,0,4
+nox,storm,port,Strong TS 50–63 kt,52,41,5,4,2,0,0
+nox,storm,port,Tropical storm <50 kt,220,181,21,11,1,0,6
+nox,storm,total,all,339,216,71,46,4,1,1
+nox,storm,total,Hurricane ≥64 kt,67,16,23,24,3,0,1
+nox,storm,total,Strong TS 50–63 kt,52,32,15,5,0,0,0
+nox,storm,total,Tropical storm <50 kt,220,168,33,17,1,1,0

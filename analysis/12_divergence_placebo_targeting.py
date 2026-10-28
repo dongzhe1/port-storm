@@ -142,7 +142,7 @@ A = pd.DataFrame(A); A.to_csv(os.path.join(OUT, "rev_anchorage_robustness.csv"),
 # ------------------------------------------------------------------ (3) recovery arrival management
 Dd = pd.read_csv(os.path.join(OUT, "panel_daily.csv.gz")); Dd = Dd[Dd.placebo_year.isna()]
 EFN = {"main_big": 91.9, "aux": 52.6, "boiler": 6.6}          # tankers and cargo ships: slow-speed main engines
-ENG = [("fc_main_ton", "main_big"), ("fc_AE_ton", "aux"), ("fc_boiler_ton", "boiler")]
+ENG = [("me_fuel_t", "main_big"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]
 J = pd.read_csv(os.path.join(OUT, "jit_pairs.csv")); J = J[J.window == "queue"]
 PER_H = 72 * (1 - (72 / 96) ** 2) / 24
 rows = []
@@ -154,27 +154,27 @@ for (sid, port), d in Dd.groupby(["SID", "port"]):
         wz = {"co2": 0.0, "nox": 0.0, "hotel_nox": 0.0}
         for v in ("tanker", "cargo"):
             for t in ("anchorage", "offshore_hold"):
-                c = f"{kind}:{v}|{t}|co2_ton"
+                c = f"{kind}:{v}|{t}|co2_t"
                 wz["co2"] += x[c].loc[a:b].sum() if c in x else 0.0
                 for m, e in ENG:
                     c = f"{kind}:{v}|{t}|{m}"
                     val = x[c].loc[a:b].sum() * EFN[e] / 1000 if c in x else 0.0
                     wz["nox"] += val
-                    if m != "fc_main_ton":
+                    if m != "me_fuel_t":
                         wz["hotel_nox"] += val
         r.update({f"{kind}_wait_{k_}": v_ for k_, v_ in wz.items()})
         # all zones, all vessels: the post-storm anomaly the intervention is measured against
-        r[f"{kind}_all_co2"] = x[f"{kind}:all|total|co2_ton"].loc[a:b].sum()
+        r[f"{kind}_all_co2"] = x[f"{kind}:all|total|co2_t"].loc[a:b].sum()
         nox = 0.0
         for v in ("tanker", "cargo", "passenger", "other"):
             for t in panel.TIERS:
                 for m, e in ENG:
                     c = f"{kind}:{v}|{t}|{m}"
                     if c in x:
-                        ee = e if (v in ("tanker", "cargo") or m != "fc_main_ton") else "main_small"
+                        ee = e if (v in ("tanker", "cargo") or m != "me_fuel_t") else "main_small"
                         nox += x[c].loc[a:b].sum() * {"main_small": 62.9, **EFN}[ee] / 1000
         r[f"{kind}_all_nox"] = nox
-    r["normal_co2_day"] = x["exp:all|total|co2_ton"].loc[-2:k + 29].sum() / (k + 32)
+    r["normal_co2_day"] = x["exp:all|total|co2_t"].loc[-2:k + 29].sum() / (k + 32)
     rows.append(r)
 I = pd.DataFrame(rows).merge(P[["SID", "port", "storm", "season", "intensity"]], on=["SID", "port"])
 js = J.assign(s=J.net_excess_wait_h * J.f_main_t_per_h * PER_H).groupby(["SID", "port"]).s.sum().rename("main_fuel_saved_t")

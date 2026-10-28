@@ -133,7 +133,6 @@ SID,storm,season,port,min_dist_km,sshs,wind_at_closest_kt,intensity,landfall,sur
 2020154N19269,CRISTOBAL,2020,"Terrebonne Parish Port, LA",100.7,0,45,Tropical storm <50 kt,1,0.569,9.14,3,6
 2020188N28271,FAY,2020,"Albany Port District, NY",38.8,0,28,Tropical storm <50 kt,1,,0.0,2,7
 2020188N28271,FAY,2020,"Baltimore, MD",189.4,0,45,Tropical storm <50 kt,1,0.342,,3,5
-2020188N28271,FAY,2020,"Bridgeport, CT",90.8,0,30,Tropical storm <50 kt,1,1.099,32.28,2,6
 2020188N28271,FAY,2020,"Morehead City, NC",70.2,0,25,Tropical storm <50 kt,1,0.592,18.06,3,3
 2020188N28271,FAY,2020,"New Haven, CT",108.5,0,30,Tropical storm <50 kt,1,0.985,4.84,2,6
 2020188N28271,FAY,2020,"New York, NY & NJ",24.7,0,33,Tropical storm <50 kt,1,0.797,1.02,2,6
@@ -148,7 +147,6 @@ SID,storm,season,port,min_dist_km,sshs,wind_at_closest_kt,intensity,landfall,sur
 2020205N26272,HANNA,2020,"Corpus Christi, TX",117.5,1,80,Hurricane ≥64 kt,1,,87.9,3,5
 2020211N13306,ISAIAS,2020,"Albany Port District, NY",31.2,0,50,Strong TS 50–63 kt,1,,0.0,2,6
 2020211N13306,ISAIAS,2020,"Baltimore, MD",53.1,0,58,Strong TS 50–63 kt,1,0.451,,1,5
-2020211N13306,ISAIAS,2020,"Bridgeport, CT",162.9,0,55,Strong TS 50–63 kt,1,1.228,18.8,2,5
 2020211N13306,ISAIAS,2020,"Canaveral Port District, FL",90.9,1,60,Strong TS 50–63 kt,1,0.918,0.0,4,4
 2020211N13306,ISAIAS,2020,"New Haven, CT",164.2,0,50,Strong TS 50–63 kt,1,1.108,2.8,2,5
 2020211N13306,ISAIAS,2020,"New York, NY & NJ",92.2,0,55,Strong TS 50–63 kt,1,1.046,5.09,2,5
@@ -250,7 +248,6 @@ SID,storm,season,port,min_dist_km,sshs,wind_at_closest_kt,intensity,landfall,sur
 2021179N30287,DANNY,2021,"Port of Savannah, GA",52.1,0,30,Tropical storm <50 kt,1,1.361,20.84,2,5
 2021182N09317,ELSA,2021,"Baltimore, MD",146.5,0,50,Strong TS 50–63 kt,1,0.248,,2,5
 2021182N09317,ELSA,2021,"Boston, MA",37.1,0,45,Tropical storm <50 kt,1,1.436,55.14,2,7
-2021182N09317,ELSA,2021,"Bridgeport, CT",81.6,0,50,Strong TS 50–63 kt,1,1.301,14.74,1,6
 2021182N09317,ELSA,2021,"Jacksonville, FL",151.3,1,45,Tropical storm <50 kt,1,0.456,79.01,3,5
 2021182N09317,ELSA,2021,"Manatee County Port, FL",107.5,1,60,Strong TS 50–63 kt,1,0.658,47.02,3,5
 2021182N09317,ELSA,2021,"New Haven, CT",69.4,0,50,Strong TS 50–63 kt,1,1.23,86.62,2,6
@@ -269,7 +266,6 @@ SID,storm,season,port,min_dist_km,sshs,wind_at_closest_kt,intensity,landfall,sur
 2021182N09317,ELSA,2021,"Wilmington, NC",175.8,0,45,Tropical storm <50 kt,1,0.754,13.23,2,4
 2021227N36297,HENRI,2021,"Albany Port District, NY",96.0,1,28,Tropical storm <50 kt,1,,0.0,3,6
 2021227N36297,HENRI,2021,"Boston, MA",46.7,1,20,Tropical storm <50 kt,1,2.012,62.26,3,6
-2021227N36297,HENRI,2021,"Bridgeport, CT",25.2,1,23,Tropical storm <50 kt,1,1.507,63.52,3,5
 2021227N36297,HENRI,2021,"New Haven, CT",21.2,1,20,Tropical storm <50 kt,1,1.383,92.98,3,5
 2021227N36297,HENRI,2021,"New York, NY & NJ",88.7,1,25,Tropical storm <50 kt,1,1.017,57.15,3,5
 2021227N36297,HENRI,2021,"Philadelphia Regional Port, PA",179.5,1,25,Tropical storm <50 kt,1,1.4,45.22,3,4
@@ -278,7 +274,6 @@ SID,storm,season,port,min_dist_km,sshs,wind_at_closest_kt,intensity,landfall,sur
 2021227N36297,HENRI,2021,"Portland, ME",168.8,1,20,Tropical storm <50 kt,1,1.929,16.78,3,6
 2021239N17281,IDA,2021,"Baltimore, MD",34.0,-4,33,Tropical storm <50 kt,1,0.466,,2,5
 2021239N17281,IDA,2021,"Boston, MA",147.8,-4,40,Tropical storm <50 kt,1,1.171,96.53,1,5
-2021239N17281,IDA,2021,"Bridgeport, CT",73.3,-4,40,Tropical storm <50 kt,1,1.055,115.32,2,5
 2021239N17281,IDA,2021,"Greater Lafourche Port, LA",21.2,4,125,Hurricane ≥64 kt,1,0.917,16.0,4,4
 2021239N17281,IDA,2021,"New Haven, CT",79.7,-4,40,Tropical storm <50 kt,1,0.939,125.99,2,5
 2021239N17281,IDA,2021,"New Orleans, LA",59.5,4,105,Hurricane ≥64 kt,1,1.44,98.31,3,4

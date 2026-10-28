@@ -14,7 +14,7 @@ ALL = TIERS + ["total"]
 
 # 1) pooled ratios
 out = []
-for m in ["hours", "co2_ton", "n_vessels_in_cell", "so2_air_ton", "so2_washwater_ton", "port_calls", "vessels_present"]:
+for m in ["hours", "co2_t", "n_vessels_in_cell", "so2_air_ton", "so2_washwater_ton", "port_calls", "vessels_present"]:
     for grp in ["intensity", "dist"]:
         for g, d0 in R[(R.vclass == "all") & (R.measure == m)].groupby(grp, observed=True):
             for t in d0.tier.unique():
@@ -33,7 +33,7 @@ rec = []
 for (sid, port), d in Dd.groupby(["SID", "port"]):
     k = int(d.k_days.iloc[0]); d = d.set_index("rel_day")
     for v in ["tanker", "cargo", "other", "all"]:
-        for m in ["hours", "co2_ton"]:
+        for m in ["hours", "co2_t"]:
             c = f"{v}|total|{m}"
             if "obs:" + c not in d:
                 continue
@@ -60,7 +60,7 @@ for (v, m, g), d0 in REC.groupby(["vclass", "measure", "intensity"]):
 pd.DataFrame(rows).to_csv(os.path.join(OUT, "recovery_pooled.csv"), index=False)
 
 # 3) engine intensity in the storm window
-e = R[(R.phase == "storm") & R.measure.isin(["hours", "fc_main_ton", "fc_AE_ton", "fc_boiler_ton"])]
+e = R[(R.phase == "storm") & R.measure.isin(["hours", "me_fuel_t", "ae_fuel_t", "boiler_fuel_t"])]
 pv = e.pivot_table(index=["SID", "port", "vclass", "tier", "intensity"], columns="measure", values=["obs", "expected"],
                    aggfunc="sum", observed=True)
 eng = []
@@ -69,9 +69,9 @@ for (v, t, g), d in pv.groupby(level=["vclass", "tier", "intensity"]):
         continue
     ho, he = d[("obs", "hours")].sum(), d[("expected", "hours")].sum()
     r = dict(vclass=v, tier=t, intensity=g, n=len(d), hours_ratio=ho / he)
-    for f, lab in [("fc_main_ton", "main"), ("fc_AE_ton", "aux"), ("fc_boiler_ton", "boiler")]:
+    for f, lab in [("me_fuel_t", "main"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]:
         if ("obs", f) in d:
             r[f"{lab}_per_hour_ratio"] = (d[("obs", f)].sum() / ho) / (d[("expected", f)].sum() / he)
     eng.append(r)
 pd.DataFrame(eng).to_csv(os.path.join(OUT, "engine_intensity.csv"), index=False)
-print(A[(A.group == "intensity") & (A.measure == "co2_ton") & (A.tier == "total")][["level", "phase", "ratio", "lo", "hi"]].round(2).to_string(index=False))
+print(A[(A.group == "intensity") & (A.measure == "co2_t") & (A.tier == "total")][["level", "phase", "ratio", "lo", "hi"]].round(2).to_string(index=False))

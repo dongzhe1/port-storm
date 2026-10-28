@@ -1,12 +1,14 @@
-"""Aggregate message-level fuel and CO2 to ports or operational tiers, per day.
+"""Aggregate message-level fuel and CO2 (ghg4_fuel_msg_<date>.parquet) to ports or operational tiers, per day.
 
 Ports mode (--ports) assigns each message to a USACE port polygon and writes
 port_daily_emissions.csv and port_daily_emissions_by_class.csv. Tier mode (--tier-map) labels
 each message berth/channel/anchorage/offshore_hold/offshore from the map built by
-`portstorm tiers` and writes emissions_by_zone.csv.
+`portstorm tiers` and writes emissions_by_zone.csv. Vessel class comes from the GHG4 ship class
+of the fuel files, the scrubber technology from the registry (--fleet), and whether the scrubber
+was fitted on the day from the install dates (--scrubber-dates).
 
-    python -m portstorm zones --src fuel/ --out out/ --ports ports.geojson
-    python -m portstorm zones --src fuel/ --out out/tiers --tier-map tier_map.parquet
+    python -m portstorm zones --src fuel/ --out out/ --ports ports.geojson --fleet fleet_registry.csv
+    python -m portstorm zones --src fuel/ --out out/tiers --tier-map tier_map.parquet --fleet fleet_registry.csv
 """
 from __future__ import annotations
 
@@ -20,21 +22,24 @@ import pandas as pd
 from .parallel import imap
 from .ports import assign_ports, grid_index, load_polygons
 
-EMISSION_COLS = ["fc_main_ton", "fc_AE_ton", "fc_boiler_ton", "fc_total_ton", "co2_ton"]
+EMISSION_COLS = ["me_fuel_t", "pilot_fuel_t", "ae_fuel_t", "boiler_fuel_t", "fuel_t", "co2_t"]
+FUEL_FILES = "ghg4_fuel_msg_*.parquet"
 TIERS = ["port", "channel", "anchorage", "offshore_hold", "offshore"]
 TIER_RES_DEG = 0.005
 TRANSIT_SOG = 3.0
 NEVER = np.datetime64("2262-01-01")
-TYPE_TO_CLASS = {
-    "Container": "cargo", "General": "cargo", "Refrigerated-Cargo": "cargo",
-    "Auto": "cargo", "Bulk": "cargo",
-    "Oil": "tanker", "Chemical": "tanker", "Tanker": "tanker",
-    "Other-Liquids": "tanker", "Liquified-Gas": "tanker",
-    "Passenger": "passenger", "Fishing": "fishing",
+GHG4_CLASS = {
+    "Oil tanker": "tanker", "Chemical tanker": "tanker", "Liquefied gas tanker": "tanker",
+    "Other liquids tankers": "tanker", "Bulk carrier": "cargo", "Container": "cargo",
+    "General cargo": "cargo", "Refrigerated bulk": "cargo", "Ro-Ro": "cargo", "Vehicle": "cargo",
+    "Cruise": "passenger", "Ferry-pax only": "passenger", "Ferry-RoPax": "passenger",
+    "Miscellaneous - fishing": "fishing",
 }
+NO_SCRUBBER = "No Scrubber"
 _POLYS: dict = {}
 _TIER_MAPS: dict = {}
 _INSTALL: dict = {}
+_TECH: dict = {}
 
 
 def _geometry(ports_path: str):
@@ -50,6 +55,27 @@ def _install_dates(path: str) -> dict:
         _INSTALL[path] = dict(zip(d["imo"].astype("int64").to_numpy(),
                                   d["install_date"].to_numpy()))
     return _INSTALL[path]
+
+
+def _scrubber_tech(path: str | None) -> dict:
+    if not path:
+        return {}
+    if path not in _TECH:
+        r = pd.read_csv(path, encoding="latin-1", low_memory=False,
+                        usecols=["IMO Number", "SOx Scrubber Technology Type"])
+        r["imo"] = pd.to_numeric(r["IMO Number"], errors="coerce")
+        r = r.dropna(subset=["imo"]).drop_duplicates("imo")
+        tech = r["SOx Scrubber Technology Type"].astype(str).str.strip()
+        tech = tech.where(~tech.isin(["", "nan", "None"]), "Unknown")
+        _TECH[path] = dict(zip(r["imo"].astype("int64").to_numpy(), tech.to_numpy()))
+    return _TECH[path]
+
+
+def add_class(df: pd.DataFrame, fleet_path: str | None) -> pd.DataFrame:
+    df["vclass"] = df["ghg4_class"].map(GHG4_CLASS).fillna("other")
+    lut = _scrubber_tech(fleet_path)
+    df["scrubber_tech"] = df["imo"].astype("int64").map(lut).fillna(NO_SCRUBBER).to_numpy()
+    return df
 
 
 def _tier_map(path: str) -> list:
@@ -84,9 +110,7 @@ def by_usace_port(df: pd.DataFrame, polys: list, idx: dict) -> pd.DataFrame:
     out = df.copy()
     out["port"] = assign_ports(out["longitude"].to_numpy(), out["latitude"].to_numpy(),
                                polys, idx)
-    out = out[out["port"] != ""]
-    out["vclass"] = out["vessel_type_str"].map(TYPE_TO_CLASS).fillna("other")
-    return out
+    return out[out["port"] != ""].copy()
 
 
 def classify_by_map(df: pd.DataFrame, map_path: str) -> pd.DataFrame:
@@ -104,12 +128,11 @@ def classify_by_map(df: pd.DataFrame, map_path: str) -> pd.DataFrame:
     moving = df["sog"].to_numpy() >= TRANSIT_SOG
     df.loc[moving & (df["tier"] == "port"), "tier"] = "channel"
     df["in_region"] = df["tier"] != "outside"
-    df["vclass"] = df["vessel_type_str"].map(TYPE_TO_CLASS).fillna("other")
     return df
 
 
 def cache_fingerprint(src: Path, **inputs) -> str:
-    files = sorted(src.glob("ais_fuel_messages_v2_*.parquet"))
+    files = sorted(src.glob(FUEL_FILES))
     newest = max((f.stat().st_mtime for f in files), default=0.0)
     parts = [f"fuel={len(files)}@{int(newest)}"]
     for key in sorted(inputs):
@@ -153,13 +176,13 @@ def _store(cache: Path | None, out: pd.DataFrame) -> None:
 
 
 def day_ports(task: tuple):
-    path, ports_path, cache_dir, dates_path = task
+    path, ports_path, cache_dir, dates_path, fleet_path = task
     tag = Path(path).stem.rsplit("_", 1)[-1]
     cache = Path(cache_dir) / f"portemis_{tag}.parquet" if cache_dir else None
     if (hit := _cached(cache)) is not None:
         return tag, hit, "cached"
     polys, idx = _geometry(ports_path)
-    df = add_fitted(by_usace_port(pd.read_parquet(path), polys, idx), dates_path)
+    df = add_fitted(add_class(by_usace_port(pd.read_parquet(path), polys, idx), fleet_path), dates_path)
     if df.empty:
         return tag, pd.DataFrame(), "ok"
     df["date"] = pd.to_datetime(df["base_date_time"]).dt.date
@@ -168,25 +191,25 @@ def day_ports(task: tuple):
         keys.append("scrubber_fitted")
     out = (df.groupby(keys, as_index=False)
              .agg(n_messages=("sog", "size"), n_vessels=("imo", "nunique"),
-                  hours=("dt_h", "sum"), **{c: (c, "sum") for c in EMISSION_COLS}))
+                  hours=("interval_h", "sum"), **{c: (c, "sum") for c in EMISSION_COLS}))
     _store(cache, out)
     return tag, out, "ok"
 
 
 def day_tiers(task: tuple):
-    path, tier_map, cache_dir, dates_path = task
+    path, tier_map, cache_dir, dates_path, fleet_path = task
     tag = Path(path).stem.rsplit("_", 1)[-1]
     cache = Path(cache_dir) / f"tieremis_{tag}.parquet" if cache_dir else None
     if (hit := _cached(cache)) is not None:
         return tag, hit, "cached"
-    df = add_fitted(classify_by_map(pd.read_parquet(path), tier_map), dates_path)
+    df = add_fitted(add_class(classify_by_map(pd.read_parquet(path), tier_map), fleet_path), dates_path)
     df["date"] = pd.to_datetime(df["base_date_time"]).dt.date
     keys = ["date", "complex", "tier", "vclass", "scrubber_tech"]
     if "scrubber_fitted" in df.columns:
         keys.append("scrubber_fitted")
     out = (df.groupby(keys, as_index=False)
              .agg(n_messages=("sog", "size"), n_vessels_in_cell=("imo", "nunique"),
-                  hours=("dt_h", "sum"), **{c: (c, "sum") for c in EMISSION_COLS}))
+                  hours=("interval_h", "sum"), **{c: (c, "sum") for c in EMISSION_COLS}))
     _store(cache, out)
     return tag, out, "ok"
 
@@ -202,24 +225,33 @@ def main() -> int:
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--ports", type=Path, help="USACE Principal Ports GeoJSON")
     mode.add_argument("--tier-map", type=Path, help="tier map from `portstorm tiers`")
+    p.add_argument("--fleet", type=Path, default=None,
+                   help="registry with IMO Number and SOx Scrubber Technology Type (`portstorm fleet`)")
     p.add_argument("--scrubber-dates", type=Path, default=None,
                    help="CSV of imo,install_date; adds the scrubber_fitted flag")
+    p.add_argument("--start", default=None, help="first day (YYYY-MM-DD)")
+    p.add_argument("--end", default=None, help="last day (YYYY-MM-DD)")
     p.add_argument("--cache-dir", type=Path, default=None)
     p.add_argument("--workers", type=int, default=8)
     args = p.parse_args()
 
-    files = sorted(args.src.glob("ais_fuel_messages_v2_*.parquet"))
+    files = [f for f in sorted(args.src.glob(FUEL_FILES))
+             if (args.start is None or f.stem[-10:] >= args.start)
+             and (args.end is None or f.stem[-10:] <= args.end)]
     if not files:
-        p.error(f"no ais_fuel_messages_v2_*.parquet in {args.src}")
+        p.error(f"no {FUEL_FILES} in {args.src} for the dates asked")
     geo = args.ports or args.tier_map
-    if not geo.is_file():
-        p.error(f"not found: {geo}")
+    for f in (geo, args.fleet, args.scrubber_dates):
+        if f is not None and not f.is_file():
+            p.error(f"not found: {f}")
     args.out.mkdir(parents=True, exist_ok=True)
     dates = str(args.scrubber_dates) if args.scrubber_dates else None
     cache = prepare_cache(args.cache_dir, cache_fingerprint(
         args.src, mode="ports" if args.ports else "tiers", ports=args.ports,
-        tier_map=args.tier_map, scrubber_dates=args.scrubber_dates))
-    tasks = [(str(f), str(geo), str(cache) if cache else None, dates) for f in files]
+        tier_map=args.tier_map, scrubber_dates=args.scrubber_dates, fleet=args.fleet,
+        start=args.start, end=args.end))
+    fleet = str(args.fleet) if args.fleet else None
+    tasks = [(str(f), str(geo), str(cache) if cache else None, dates, fleet) for f in files]
 
     if args.ports:
         frames = run_days(day_ports, tasks, args.workers)
@@ -245,7 +277,7 @@ def main() -> int:
         ["date", "complex", "tier", "vclass", "scrubber_tech"])
     zone.to_csv(args.out / "emissions_by_zone.csv", index=False)
     inside = zone[zone["tier"] != "outside"]
-    share = inside.groupby("tier")["fc_total_ton"].sum().reindex(
+    share = inside.groupby("tier")["fuel_t"].sum().reindex(
         [t for t in TIERS if t in set(inside["tier"])])
     print(f"{len(zone):,} rows -> {args.out / 'emissions_by_zone.csv'}")
     print((100 * share / share.sum()).round(1).to_string())

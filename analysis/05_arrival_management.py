@@ -31,10 +31,10 @@ for (sid, port), d in Dd.groupby(["SID", "port"]):
             s = lambda kind, t, m: d[f"{kind}:{v}|{t}|{m}"].loc[a:b].sum() if f"{kind}:{v}|{t}|{m}" in d else 0.0
             H_obs = s("obs", "anchorage", "hours") + s("obs", "offshore_hold", "hours")
             H_exp = s("exp", "anchorage", "hours") + s("exp", "offshore_hold", "hours")
-            fuel_wait_obs = sum(s("obs", t, m) for t in ["anchorage", "offshore_hold"] for m in ["fc_AE_ton", "fc_boiler_ton", "fc_main_ton"])
-            fuel_wait_exp = sum(s("exp", t, m) for t in ["anchorage", "offshore_hold"] for m in ["fc_AE_ton", "fc_boiler_ton", "fc_main_ton"])
+            fuel_wait_obs = sum(s("obs", t, m) for t in ["anchorage", "offshore_hold"] for m in ["ae_fuel_t", "boiler_fuel_t", "me_fuel_t"])
+            fuel_wait_exp = sum(s("exp", t, m) for t in ["anchorage", "offshore_hold"] for m in ["ae_fuel_t", "boiler_fuel_t", "me_fuel_t"])
             he = d[f"exp:{v}|offshore|hours"].loc[a:b].sum() if f"exp:{v}|offshore|hours" in d else 0
-            fm = d[f"exp:{v}|offshore|fc_main_ton"].loc[a:b].sum() / he if he > 0 else np.nan
+            fm = d[f"exp:{v}|offshore|me_fuel_t"].loc[a:b].sum() / he if he > 0 else np.nan
             rows.append(dict(SID=sid, port=port, window=w, vclass=v, net_excess_wait_h=H_obs - H_exp,
                              wait_h_obs=H_obs, wait_h_exp=H_exp, net_excess_wait_fuel_t=fuel_wait_obs - fuel_wait_exp,
                              f_main_t_per_h=fm))

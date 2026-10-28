@@ -29,9 +29,9 @@ for (sid, port), d in Dd.groupby(["SID", "port"]):
     k = int(d.k_days.iloc[0]); x = d.set_index("rel_day").loc[-2:k + 29]
     r = dict(SID=sid, port=port, days=len(x))
     for v in ["tanker", "cargo", "passenger", "other", "all"]:
-        r[v] = x.get(f"exp:{v}|total|co2_ton", pd.Series(0.0)).sum()
+        r[v] = x.get(f"exp:{v}|total|co2_t", pd.Series(0.0)).sum()
     for t in panel.TIERS:
-        r["z_" + t] = x.get(f"exp:all|{t}|co2_ton", pd.Series(0.0)).sum()
+        r["z_" + t] = x.get(f"exp:all|{t}|co2_t", pd.Series(0.0)).sum()
     rows.append(r)
 TR = pd.DataFrame(rows)
 PT = TR.groupby("port").sum(numeric_only=True)
