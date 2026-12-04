@@ -91,10 +91,10 @@ nox,after,port,all,339,292,28,11,1,0,7
 nox,after,port,Hurricane ≥64 kt,67,52,8,6,0,0,1
 nox,after,port,Strong TS 50–63 kt,52,42,7,2,1,0,0
 nox,after,port,Tropical storm <50 kt,220,198,13,3,0,0,6
-nox,after,total,all,339,307,23,6,3,0,0
+nox,after,total,all,339,306,24,6,3,0,0
 nox,after,total,Hurricane ≥64 kt,67,55,9,3,0,0,0
 nox,after,total,Strong TS 50–63 kt,52,49,2,0,1,0,0
-nox,after,total,Tropical storm <50 kt,220,203,12,3,2,0,0
+nox,after,total,Tropical storm <50 kt,220,202,13,3,2,0,0
 nox,event30,anchorage,all,339,142,6,3,1,0,187
 nox,event30,anchorage,Hurricane ≥64 kt,67,28,3,0,1,0,35
 nox,event30,anchorage,Strong TS 50–63 kt,52,28,0,1,0,0,23

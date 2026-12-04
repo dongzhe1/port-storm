@@ -16,7 +16,7 @@ SOURCE = ["divergence_pooled", "dose_bins_all_measures", "ed_engine_storm", "eff
           "fig2_zone_ratios", "fig3_port_coast", "het_class_counts", "het_determinants", "het_port_traits", "het_winners_losers",
           "jit_pairs", "jit_scenarios", "map_ports", "map_tracks", "panel_pairs", "pollutant_intensity_test",
           "pollutant_tier_pairs", "rev_D_distributions", "rev_anchorage_robustness", "rev_intervention_events",
-          "robust_dose_bins", "robust_normals", "robust_permutation", "robust_placebo"]
+          "robust_dose_bins", "robust_normals", "robust_permutation", "robust_placebo", "robust_runs_pooled"]
 NUMBERS = ["pooled_ratios", "recovery_pooled", "efficiency_pooled", "robust_dose_response", "robust_loo", "decoupling_counts",
            "het_grouped", "het_grouped_strong_storms", "het_jit_concentration", "rev_intervention_concentration",
            "rev_intervention_totals", "claims_loo", "claims_landfall", "engine_use_after_hurricanes", "pollutant_pooled"]

@@ -74,9 +74,15 @@ VARLAB = {"default": "default", "reference [-60,-11]": "reference period \u22126
           "reference [-30,-8]": "reference period \u221230 to \u22128 days", "no day pooling": "no pooling of days",
           "pool ±7 days": "pooling \u00b17 days", "mean not median": "mean instead of median",
           "exclusion 150 km": "exclusion radius 150 km", "exclusion 400 km": "exclusion radius 400 km",
-          "≥4 baseline years": "\u22654 baseline years", "same-year flat (package style)": "flat same-year normal"}
+          "≥4 baseline years": "\u22654 baseline years", "same-year flat (package style)": "flat same-year normal",
+          "2020–2021 not baseline years": "2020\u20132021 not baseline years",
+          "2020–2021 not baseline years, their events dropped": "same, 2020\u20132021 events dropped",
+          "without reference-window overlap": "no other cyclone in reference period",
+          "without event-window overlap": "no other cyclone in event window",
+          "without either overlap": "no other cyclone in either", "storm weather penalty": "storm weather penalty (Kwon)"}
 LBL = lambda o: OUTLAB.get(o, o)
-fig, axs = plt.subplots(1, 2, figsize=(11.5, 4.6), gridspec_kw=dict(width_ratios=[1.0, 1.0], wspace=.9))
+fig, axs = plt.subplots(1, 2, figsize=(11.5, 4.6 + 0.22 * max(0, NR.variant.nunique() - 10)),
+                        gridspec_kw=dict(width_ratios=[1.0, 1.0], wspace=.9))
 ax = axs[0]
 d = PLc[PLc.intensity == "Hurricane ≥64 kt"].reset_index(drop=True)
 pm = PM[PM.intensity == "Hurricane ≥64 kt"].set_index("outcome")

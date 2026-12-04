@@ -1,0 +1,29 @@
+study sample: 339 events, 46 ports, 48 storms
+1739 pair x zone cells (zones and port-area total) rescaled
+count     1738.000
+mean        14.668
+std        540.225
+min          0.001
+25%          1.002
+50%          1.032
+75%          1.109
+max      22520.692
+count     1739.000
+mean        32.448
+std       1252.911
+min          0.001
+25%          1.001
+50%          1.027
+75%          1.104
+max      52242.881
+          SID                        port  placebo_year          tier   factor  factor_h
+2020299N18277                  Mobile, AL             0 offshore_hold 0.000699  0.000699
+2019299N25265  Greater Lafourche Port, LA             0 offshore_hold 0.030622  0.003920
+2020299N18277  Greater Lafourche Port, LA             0 offshore_hold 0.252743  0.212784
+2020138N28281           Morehead City, NC             0     anchorage 0.371005  0.499476
+2020233N14313                Beaumont, TX             0     anchorage 0.385854  0.820243
+2020154N19269                  Mobile, AL             0 offshore_hold 0.442747  0.610227
+2019236N10314 Canaveral Port District, FL             0     anchorage 0.474786  8.574572
+2017242N16333 Canaveral Port District, FL             0     anchorage 0.475974  1.209525
+2021256N21265  Terrebonne Parish Port, LA             0 offshore_hold 0.479588  0.927955
+2018246N22283                  Mobile, AL             0 offshore_hold 0.503131  0.710760

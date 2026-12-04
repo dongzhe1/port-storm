@@ -1,0 +1,340 @@
+SID,port,season,intensity,ref_overlap,ref_overlap_cyclones,window_overlap,window_overlap_cyclones
+2015126N27281,"Morehead City, NC",2015,Tropical storm <50 kt,False,,False,
+2015126N27281,"Port of Charleston, SC",2015,Tropical storm <50 kt,False,,False,
+2015126N27281,"Virginia, VA, Port of",2015,Tropical storm <50 kt,False,,False,
+2015126N27281,"Wilmington, NC",2015,Tropical storm <50 kt,False,,False,
+2015167N27266,"Calhoun Port Authority, TX",2015,Tropical storm <50 kt,False,,False,
+2015167N27266,"Corpus Christi, TX",2015,Strong TS 50–63 kt,False,,False,
+2015167N27266,"Galveston, TX",2015,Tropical storm <50 kt,False,,False,
+2015167N27266,"Houston Port Authority, TX",2015,Tropical storm <50 kt,False,,False,
+2015167N27266,"Port Freeport, TX",2015,Strong TS 50–63 kt,False,,False,
+2015167N27266,"Texas City, TX",2015,Strong TS 50–63 kt,False,,False,
+2016148N27288,"Morehead City, NC",2016,Tropical storm <50 kt,False,,True,Colin
+2016148N27288,"Port of Brunswick, GA",2016,Tropical storm <50 kt,False,,True,Colin
+2016148N27288,"Port of Charleston, SC",2016,Tropical storm <50 kt,False,,True,Colin
+2016148N27288,"Port of Savannah, GA",2016,Tropical storm <50 kt,False,,True,Colin
+2016148N27288,"Wilmington, NC",2016,Tropical storm <50 kt,False,,True,Colin
+2016158N22272,"Jacksonville, FL",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Morehead City, NC",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Panama City Port Authority, FL",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Port of Brunswick, GA",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Port of Charleston, SC",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Port of Savannah, GA",2016,Tropical storm <50 kt,False,,False,
+2016158N22272,"Wilmington, NC",2016,Tropical storm <50 kt,False,,False,
+2016242N24279,"Boston, MA",2016,Tropical storm <50 kt,False,,False,
+2016242N24279,"New York, NY & NJ",2016,Tropical storm <50 kt,False,,False,
+2016242N24279,"Port Jefferson, NY",2016,Tropical storm <50 kt,False,,False,
+2016242N24279,"Port of Providence, RI",2016,Tropical storm <50 kt,False,,False,
+2016257N27280,"Canaveral Port District, FL",2016,Tropical storm <50 kt,False,,True,Matthew
+2016257N27280,"Manatee County Port, FL",2016,Tropical storm <50 kt,False,,False,
+2016257N27280,"Port Everglades, FL",2016,Tropical storm <50 kt,False,,True,Matthew
+2016257N27280,"Port of Palm Beach District, FL",2016,Tropical storm <50 kt,False,,True,Matthew
+2016257N27280,"PortMiami, FL",2016,Tropical storm <50 kt,True,Hermine,True,Matthew
+2016273N13300,"Canaveral Port District, FL",2016,Hurricane ≥64 kt,True,Julia,False,
+2016273N13300,"Port Everglades, FL",2016,Hurricane ≥64 kt,True,Julia,False,
+2016273N13300,"Port of Palm Beach District, FL",2016,Hurricane ≥64 kt,True,Julia,False,
+2016273N13300,"PortMiami, FL",2016,Hurricane ≥64 kt,True,Hermine Julia,False,
+2017171N24271,"Beaumont, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Galveston, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Houston Port Authority, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Lake Charles Harbor District, LA",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Orange County Nav District, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Port Arthur, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Port Freeport, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Port of Iberia District, LA",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Sabine Pass Port Authority, TX",2017,Tropical storm <50 kt,False,,False,
+2017171N24271,"Texas City, TX",2017,Tropical storm <50 kt,False,,False,
+2017212N28275,"Canaveral Port District, FL",2017,Tropical storm <50 kt,False,,False,
+2017212N28275,"Port Everglades, FL",2017,Tropical storm <50 kt,False,,False,
+2017212N28275,"Port of Palm Beach District, FL",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Beaumont, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Brownsville, TX",2017,Hurricane ≥64 kt,False,,False,
+2017228N14314,"Calhoun Port Authority, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Corpus Christi, TX",2017,Hurricane ≥64 kt,False,,False,
+2017228N14314,"Galveston, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Houston Port Authority, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Lake Charles Harbor District, LA",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Orange County Nav District, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Port Arthur, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Port Freeport, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Port of Greater Baton Rouge, LA",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Port of Iberia District, LA",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Sabine Pass Port Authority, TX",2017,Tropical storm <50 kt,False,,False,
+2017228N14314,"Texas City, TX",2017,Tropical storm <50 kt,False,,False,
+2017242N16333,"Canaveral Port District, FL",2017,Hurricane ≥64 kt,True,Emily Unnamed,False,
+2017242N16333,"Manatee County Port, FL",2017,Hurricane ≥64 kt,True,Emily,False,
+2017242N16333,"Port Everglades, FL",2017,Hurricane ≥64 kt,True,Emily,False,
+2017242N16333,"Port of Palm Beach District, FL",2017,Hurricane ≥64 kt,True,Emily,False,
+2017242N16333,"PortMiami, FL",2017,Hurricane ≥64 kt,True,Emily,False,
+2017277N11279,"Greater Lafourche Port, LA",2017,Hurricane ≥64 kt,False,,False,
+2017277N11279,"Mobile, AL",2017,Tropical storm <50 kt,False,,False,
+2017277N11279,"New Orleans, LA",2017,Hurricane ≥64 kt,False,,False,
+2017277N11279,"Plaquemines Port District, LA",2017,Hurricane ≥64 kt,False,,False,
+2017277N11279,"Port of Pascagoula, MS",2017,Strong TS 50–63 kt,False,,False,
+2017277N11279,"South Louisiana, LA, Port of",2017,Hurricane ≥64 kt,True,Harvey,False,
+2017277N11279,"Terrebonne Parish Port, LA",2017,Hurricane ≥64 kt,False,,False,
+2018146N19273,"Mobile, AL",2018,Tropical storm <50 kt,False,,False,
+2018146N19273,"Panama City Port Authority, FL",2018,Tropical storm <50 kt,False,,False,
+2018246N22283,"Mobile, AL",2018,Strong TS 50–63 kt,False,,False,
+2018246N22283,"New Orleans, LA",2018,Tropical storm <50 kt,False,,False,
+2018246N22283,"Plaquemines Port District, LA",2018,Strong TS 50–63 kt,False,,False,
+2018246N22283,"Port Everglades, FL",2018,Tropical storm <50 kt,False,,False,
+2018246N22283,"Port of Palm Beach District, FL",2018,Tropical storm <50 kt,False,,False,
+2018246N22283,"Port of Pascagoula, MS",2018,Strong TS 50–63 kt,False,,False,
+2018246N22283,"South Louisiana, LA, Port of",2018,Tropical storm <50 kt,False,,False,
+2018280N18273,"Virginia, VA, Port of",2018,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Beaumont, TX",2019,Tropical storm <50 kt,False,,False,
+2019192N29274,"Greater Lafourche Port, LA",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Lake Charles Harbor District, LA",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"New Orleans, LA",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Orange County Nav District, TX",2019,Tropical storm <50 kt,False,,False,
+2019192N29274,"Plaquemines Port District, LA",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Port Arthur, TX",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Port of Greater Baton Rouge, LA",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Port of Iberia District, LA",2019,Hurricane ≥64 kt,False,,False,
+2019192N29274,"Sabine Pass Port Authority, TX",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"South Louisiana, LA, Port of",2019,Strong TS 50–63 kt,False,,False,
+2019192N29274,"Terrebonne Parish Port, LA",2019,Strong TS 50–63 kt,False,,False,
+2019236N10314,"Canaveral Port District, FL",2019,Hurricane ≥64 kt,True,Unnamed,False,
+2019236N10314,"Port of Palm Beach District, FL",2019,Hurricane ≥64 kt,True,Unnamed,False,
+2019246N24266,"Brownsville, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Beaumont, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Calhoun Port Authority, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Corpus Christi, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Galveston, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Houston Port Authority, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Lake Charles Harbor District, LA",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Orange County Nav District, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Port Arthur, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Port Freeport, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Sabine Pass Port Authority, TX",2019,Tropical storm <50 kt,False,,False,
+2019261N28264,"Texas City, TX",2019,Tropical storm <50 kt,False,,False,
+2019291N22264,"Virginia, VA, Port of",2019,Tropical storm <50 kt,True,Dorian,False,
+2019299N25265,"Greater Lafourche Port, LA",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"New Orleans, LA",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"Plaquemines Port District, LA",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"Port of Greater Baton Rouge, LA",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"Port of Iberia District, LA",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"Port of Pascagoula, MS",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"South Louisiana, LA, Port of",2019,Tropical storm <50 kt,False,,False,
+2019299N25265,"Terrebonne Parish Port, LA",2019,Tropical storm <50 kt,False,,False,
+2020138N28281,"Morehead City, NC",2020,Tropical storm <50 kt,False,,False,
+2020138N28281,"Wilmington, NC",2020,Tropical storm <50 kt,False,,False,
+2020148N32281,"Port of Charleston, SC",2020,Tropical storm <50 kt,False,,False,
+2020148N32281,"Port of Savannah, GA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Greater Lafourche Port, LA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Mobile, AL",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"New Orleans, LA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Plaquemines Port District, LA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Port of Greater Baton Rouge, LA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Port of Iberia District, LA",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Port of Pascagoula, MS",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"South Louisiana, LA, Port of",2020,Tropical storm <50 kt,False,,False,
+2020154N19269,"Terrebonne Parish Port, LA",2020,Tropical storm <50 kt,False,,False,
+2020188N28271,"Albany Port District, NY",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Baltimore, MD",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Morehead City, NC",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"New Haven, CT",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"New York, NY & NJ",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Philadelphia Regional Port, PA",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Port Jefferson, NY",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Port of Charleston, SC",2020,Tropical storm <50 kt,True,Bertha,True,Isaias
+2020188N28271,"South Jersey Port Corp, NJ",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Virginia, VA, Port of",2020,Tropical storm <50 kt,False,,True,Isaias
+2020188N28271,"Wilmington, NC",2020,Tropical storm <50 kt,True,Bertha,True,Isaias
+2020205N26272,"Brownsville, TX",2020,Hurricane ≥64 kt,False,,False,
+2020205N26272,"Calhoun Port Authority, TX",2020,Hurricane ≥64 kt,False,,False,
+2020205N26272,"Corpus Christi, TX",2020,Hurricane ≥64 kt,False,,False,
+2020211N13306,"Albany Port District, NY",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Baltimore, MD",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Canaveral Port District, FL",2020,Strong TS 50–63 kt,False,,False,
+2020211N13306,"New Haven, CT",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"New York, NY & NJ",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Philadelphia Regional Port, PA",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Port Everglades, FL",2020,Strong TS 50–63 kt,False,,False,
+2020211N13306,"Port Jefferson, NY",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Port of Palm Beach District, FL",2020,Strong TS 50–63 kt,False,,False,
+2020211N13306,"South Jersey Port Corp, NJ",2020,Strong TS 50–63 kt,True,Fay,False,
+2020211N13306,"Virginia, VA, Port of",2020,Strong TS 50–63 kt,True,Fay,True,Kyle
+2020233N14313,"Beaumont, TX",2020,Hurricane ≥64 kt,False,,True,Beta
+2020233N14313,"Galveston, TX",2020,Hurricane ≥64 kt,True,Hanna,True,Beta
+2020233N14313,"Lake Charles Harbor District, LA",2020,Hurricane ≥64 kt,False,,True,Marco Beta
+2020233N14313,"Orange County Nav District, TX",2020,Hurricane ≥64 kt,False,,True,Marco Beta
+2020233N14313,"Port Arthur, TX",2020,Hurricane ≥64 kt,False,,True,Marco Beta
+2020233N14313,"Port of Iberia District, LA",2020,Hurricane ≥64 kt,False,,True,Marco Beta
+2020233N14313,"Sabine Pass Port Authority, TX",2020,Hurricane ≥64 kt,False,,True,Marco Beta
+2020233N14313,"Texas City, TX",2020,Hurricane ≥64 kt,False,,True,Beta
+2020234N14280,"Greater Lafourche Port, LA",2020,Tropical storm <50 kt,False,,False,
+2020234N14280,"Lake Charles Harbor District, LA",2020,Tropical storm <50 kt,False,,True,Laura Beta
+2020234N14280,"New Orleans, LA",2020,Tropical storm <50 kt,False,,True,Sally
+2020234N14280,"Orange County Nav District, TX",2020,Tropical storm <50 kt,False,,True,Laura Beta
+2020234N14280,"Plaquemines Port District, LA",2020,Tropical storm <50 kt,False,,True,Sally
+2020234N14280,"Port Arthur, TX",2020,Tropical storm <50 kt,False,,True,Laura Beta
+2020234N14280,"Port of Greater Baton Rouge, LA",2020,Tropical storm <50 kt,False,,False,
+2020234N14280,"Port of Iberia District, LA",2020,Tropical storm <50 kt,False,,True,Laura Beta
+2020234N14280,"Port of Pascagoula, MS",2020,Tropical storm <50 kt,False,,True,Sally
+2020234N14280,"Sabine Pass Port Authority, TX",2020,Tropical storm <50 kt,False,,True,Laura Beta
+2020234N14280,"South Louisiana, LA, Port of",2020,Tropical storm <50 kt,False,,False,
+2020234N14280,"Terrebonne Parish Port, LA",2020,Tropical storm <50 kt,False,,False,
+2020256N25281,"Manatee County Port, FL",2020,Tropical storm <50 kt,False,,False,
+2020256N25281,"Mobile, AL",2020,Hurricane ≥64 kt,True,Marco,False,
+2020256N25281,"New Orleans, LA",2020,Hurricane ≥64 kt,True,Marco,False,
+2020256N25281,"Plaquemines Port District, LA",2020,Hurricane ≥64 kt,True,Marco,False,
+2020256N25281,"Port Everglades, FL",2020,Tropical storm <50 kt,True,Isaias,False,
+2020256N25281,"Port of Palm Beach District, FL",2020,Tropical storm <50 kt,True,Isaias,False,
+2020256N25281,"Port of Pascagoula, MS",2020,Hurricane ≥64 kt,True,Marco,False,
+2020256N25281,"PortMiami, FL",2020,Tropical storm <50 kt,True,Isaias,False,
+2020261N21265,"Beaumont, TX",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Calhoun Port Authority, TX",2020,Tropical storm <50 kt,False,,False,
+2020261N21265,"Corpus Christi, TX",2020,Tropical storm <50 kt,False,,False,
+2020261N21265,"Galveston, TX",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Houston Port Authority, TX",2020,Tropical storm <50 kt,True,Laura,False,
+2020261N21265,"Lake Charles Harbor District, LA",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Orange County Nav District, TX",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Port Arthur, TX",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Port Freeport, TX",2020,Tropical storm <50 kt,True,Laura,True,Delta
+2020261N21265,"Port of Greater Baton Rouge, LA",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Port of Iberia District, LA",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"Sabine Pass Port Authority, TX",2020,Tropical storm <50 kt,True,Laura Marco,True,Delta
+2020261N21265,"South Louisiana, LA, Port of",2020,Tropical storm <50 kt,True,Marco,False,
+2020261N21265,"Texas City, TX",2020,Tropical storm <50 kt,True,Laura,True,Delta
+2020279N16284,"Beaumont, TX",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Galveston, TX",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Lake Charles Harbor District, LA",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Orange County Nav District, TX",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Port Arthur, TX",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Port Freeport, TX",2020,Hurricane ≥64 kt,True,Laura Beta,False,
+2020279N16284,"Port of Greater Baton Rouge, LA",2020,Strong TS 50–63 kt,True,Laura Marco Beta,True,Zeta
+2020279N16284,"Port of Iberia District, LA",2020,Hurricane ≥64 kt,True,Laura Marco Beta,True,Zeta
+2020279N16284,"Sabine Pass Port Authority, TX",2020,Hurricane ≥64 kt,True,Laura Marco Beta,False,
+2020279N16284,"Texas City, TX",2020,Hurricane ≥64 kt,True,Laura Beta,False,
+2020299N18277,"Baltimore, MD",2020,Tropical storm <50 kt,False,,False,
+2020299N18277,"Greater Lafourche Port, LA",2020,Hurricane ≥64 kt,True,Sally,False,
+2020299N18277,"Mobile, AL",2020,Hurricane ≥64 kt,True,Sally,False,
+2020299N18277,"New Orleans, LA",2020,Hurricane ≥64 kt,True,Sally Beta,False,
+2020299N18277,"Philadelphia Regional Port, PA",2020,Tropical storm <50 kt,False,,False,
+2020299N18277,"Plaquemines Port District, LA",2020,Hurricane ≥64 kt,True,Sally,False,
+2020299N18277,"Port of Greater Baton Rouge, LA",2020,Hurricane ≥64 kt,True,Beta Delta,False,
+2020299N18277,"Port of Iberia District, LA",2020,Hurricane ≥64 kt,True,Beta Delta,False,
+2020299N18277,"Port of Pascagoula, MS",2020,Hurricane ≥64 kt,True,Sally,False,
+2020299N18277,"South Jersey Port Corp, NJ",2020,Tropical storm <50 kt,False,,False,
+2020299N18277,"South Louisiana, LA, Port of",2020,Hurricane ≥64 kt,True,Sally Beta Delta,False,
+2020299N18277,"Terrebonne Parish Port, LA",2020,Hurricane ≥64 kt,True,Beta Delta,False,
+2020299N18277,"Virginia, VA, Port of",2020,Tropical storm <50 kt,False,,False,
+2020306N15288,"Jacksonville, FL",2020,Tropical storm <50 kt,False,,False,
+2020306N15288,"Manatee County Port, FL",2020,Strong TS 50–63 kt,False,,False,
+2020306N15288,"Port Everglades, FL",2020,Strong TS 50–63 kt,False,,False,
+2020306N15288,"Port of Brunswick, GA",2020,Tropical storm <50 kt,False,,False,
+2020306N15288,"Port of Charleston, SC",2020,Tropical storm <50 kt,False,,False,
+2020306N15288,"Port of Savannah, GA",2020,Tropical storm <50 kt,False,,False,
+2020306N15288,"PortMiami, FL",2020,Strong TS 50–63 kt,False,,False,
+2020306N15288,"Tampa Port Authority, FL",2020,Strong TS 50–63 kt,False,,False,
+2021165N32282,"Morehead City, NC",2021,Tropical storm <50 kt,False,,True,Claudette
+2021169N23268,"Greater Lafourche Port, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Mobile, AL",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Morehead City, NC",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"New Orleans, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Plaquemines Port District, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Port of Charleston, SC",2021,Tropical storm <50 kt,False,,True,Danny Elsa
+2021169N23268,"Port of Greater Baton Rouge, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Port of Iberia District, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Port of Pascagoula, MS",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"South Louisiana, LA, Port of",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Terrebonne Parish Port, LA",2021,Tropical storm <50 kt,False,,False,
+2021169N23268,"Virginia, VA, Port of",2021,Tropical storm <50 kt,False,,True,Elsa
+2021169N23268,"Wilmington, NC",2021,Tropical storm <50 kt,False,,True,Elsa
+2021179N30287,"Port of Brunswick, GA",2021,Tropical storm <50 kt,False,,True,Elsa
+2021179N30287,"Port of Charleston, SC",2021,Tropical storm <50 kt,True,Bill,True,Elsa
+2021179N30287,"Port of Savannah, GA",2021,Tropical storm <50 kt,False,,True,Elsa
+2021182N09317,"Baltimore, MD",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Boston, MA",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"Jacksonville, FL",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"Manatee County Port, FL",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"New Haven, CT",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"New York, NY & NJ",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Philadelphia Regional Port, PA",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Port Jefferson, NY",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Port of Brunswick, GA",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"Port of Charleston, SC",2021,Tropical storm <50 kt,True,Bill Claudette,False,
+2021182N09317,"Port of Providence, RI",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"Port of Savannah, GA",2021,Tropical storm <50 kt,True,Claudette,False,
+2021182N09317,"Portland, ME",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"Searsport, ME",2021,Tropical storm <50 kt,False,,False,
+2021182N09317,"South Jersey Port Corp, NJ",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Tampa Port Authority, FL",2021,Strong TS 50–63 kt,False,,False,
+2021182N09317,"Virginia, VA, Port of",2021,Tropical storm <50 kt,True,Claudette,False,
+2021182N09317,"Wilmington, NC",2021,Tropical storm <50 kt,True,Bill Claudette,False,
+2021227N36297,"Albany Port District, NY",2021,Tropical storm <50 kt,True,Elsa,False,
+2021227N36297,"Boston, MA",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"New Haven, CT",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"New York, NY & NJ",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"Philadelphia Regional Port, PA",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"Port Jefferson, NY",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"Port of Providence, RI",2021,Tropical storm <50 kt,True,Elsa,True,Ida
+2021227N36297,"Portland, ME",2021,Tropical storm <50 kt,True,Elsa,False,
+2021239N17281,"Baltimore, MD",2021,Tropical storm <50 kt,True,Fred,False,
+2021239N17281,"Boston, MA",2021,Tropical storm <50 kt,True,Fred Henri,False,
+2021239N17281,"Greater Lafourche Port, LA",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021239N17281,"New Haven, CT",2021,Tropical storm <50 kt,True,Fred,False,
+2021239N17281,"New Orleans, LA",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021239N17281,"New York, NY & NJ",2021,Tropical storm <50 kt,True,Fred,False,
+2021239N17281,"Philadelphia Regional Port, PA",2021,Tropical storm <50 kt,False,,False,
+2021239N17281,"Plaquemines Port District, LA",2021,Hurricane ≥64 kt,False,,False,
+2021239N17281,"Port Jefferson, NY",2021,Tropical storm <50 kt,True,Fred,False,
+2021239N17281,"Port of Greater Baton Rouge, LA",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021239N17281,"Port of Iberia District, LA",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021239N17281,"Port of Providence, RI",2021,Tropical storm <50 kt,True,Fred Henri,False,
+2021239N17281,"Searsport, ME",2021,Tropical storm <50 kt,True,Henri,False,
+2021239N17281,"South Jersey Port Corp, NJ",2021,Tropical storm <50 kt,True,Henri,False,
+2021239N17281,"South Louisiana, LA, Port of",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021239N17281,"Terrebonne Parish Port, LA",2021,Hurricane ≥64 kt,False,,True,Nicholas
+2021256N21265,"Beaumont, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"Brownsville, TX",2021,Strong TS 50–63 kt,False,,False,
+2021256N21265,"Calhoun Port Authority, TX",2021,Hurricane ≥64 kt,False,,False,
+2021256N21265,"Corpus Christi, TX",2021,Strong TS 50–63 kt,False,,False,
+2021256N21265,"Galveston, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"Greater Lafourche Port, LA",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Houston Port Authority, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"Lake Charles Harbor District, LA",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"New Orleans, LA",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Orange County Nav District, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"Port Arthur, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"Port Freeport, TX",2021,Strong TS 50–63 kt,False,,False,
+2021256N21265,"Port of Greater Baton Rouge, LA",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Port of Iberia District, LA",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Sabine Pass Port Authority, TX",2021,Tropical storm <50 kt,False,,False,
+2021256N21265,"South Louisiana, LA, Port of",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Terrebonne Parish Port, LA",2021,Tropical storm <50 kt,True,Ida,False,
+2021256N21265,"Texas City, TX",2021,Tropical storm <50 kt,False,,False,
+2021299N33284,"Boston, MA",2021,Strong TS 50–63 kt,False,,False,
+2021299N33284,"Port of Providence, RI",2021,Strong TS 50–63 kt,False,,False,
+2022154N21273,"Canaveral Port District, FL",2022,Tropical storm <50 kt,False,,False,
+2022154N21273,"Manatee County Port, FL",2022,Tropical storm <50 kt,False,,False,
+2022154N21273,"Port Everglades, FL",2022,Tropical storm <50 kt,False,,False,
+2022154N21273,"Port of Palm Beach District, FL",2022,Tropical storm <50 kt,False,,False,
+2022154N21273,"PortMiami, FL",2022,Tropical storm <50 kt,False,,False,
+2022154N21273,"Tampa Port Authority, FL",2022,Tropical storm <50 kt,False,,False,
+2022183N32280,"Jacksonville, FL",2022,Tropical storm <50 kt,False,,False,
+2022183N32280,"Port of Brunswick, GA",2022,Tropical storm <50 kt,False,,False,
+2022183N32280,"Port of Charleston, SC",2022,Tropical storm <50 kt,False,,False,
+2022183N32280,"Port of Savannah, GA",2022,Tropical storm <50 kt,False,,False,
+2022183N32280,"Wilmington, NC",2022,Tropical storm <50 kt,False,,False,
+2022266N12294,"Canaveral Port District, FL",2022,Strong TS 50–63 kt,False,,False,
+2022266N12294,"Manatee County Port, FL",2022,Hurricane ≥64 kt,False,,False,
+2022266N12294,"Port Everglades, FL",2022,Hurricane ≥64 kt,False,,False,
+2022266N12294,"Port of Palm Beach District, FL",2022,Hurricane ≥64 kt,False,,False,
+2022266N12294,"PortMiami, FL",2022,Hurricane ≥64 kt,False,,False,
+2022266N12294,"Tampa Port Authority, FL",2022,Hurricane ≥64 kt,False,,False,
+2022311N21293,"Canaveral Port District, FL",2022,Strong TS 50–63 kt,True,Ian,False,
+2022311N21293,"Jacksonville, FL",2022,Tropical storm <50 kt,True,Ian,False,
+2022311N21293,"Manatee County Port, FL",2022,Strong TS 50–63 kt,True,Ian,False,
+2022311N21293,"Panama City Port Authority, FL",2022,Tropical storm <50 kt,False,,False,
+2022311N21293,"Port Everglades, FL",2022,Hurricane ≥64 kt,True,Ian,False,
+2022311N21293,"Port of Palm Beach District, FL",2022,Hurricane ≥64 kt,True,Ian,False,
+2022311N21293,"Tampa Port Authority, FL",2022,Tropical storm <50 kt,True,Ian,False,
+2023234N25271,"Brownsville, TX",2023,Strong TS 50–63 kt,False,,False,
+2023234N25271,"Calhoun Port Authority, TX",2023,Strong TS 50–63 kt,False,,False,
+2023234N25271,"Corpus Christi, TX",2023,Strong TS 50–63 kt,False,,False,
+2023265N29284,"Baltimore, MD",2023,Tropical storm <50 kt,False,,False,
+2023265N29284,"South Jersey Port Corp, NJ",2023,Tropical storm <50 kt,False,,False,
+2023265N29284,"Virginia, VA, Port of",2023,Tropical storm <50 kt,False,,False,

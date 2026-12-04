@@ -1,0 +1,19 @@
+             tier  vclass              intensity    n  hours_ratio  main_per_hour  main_lo  main_hi  aux_per_hour  boiler_per_hour
+0        offshore  tanker  Tropical storm <50 kt  165         1.15           0.68     0.56     0.87          0.95             0.79
+1        offshore  tanker     Strong TS 50–63 kt   44         0.97           0.71     0.63     0.88          0.99             1.19
+2        offshore  tanker       Hurricane ≥64 kt   48         0.67           0.78     0.73     0.85          0.97             0.89
+3        offshore   cargo  Tropical storm <50 kt  168         0.97           0.89     0.81     0.96          1.02             2.29
+4        offshore   cargo     Strong TS 50–63 kt   45         0.77           0.86     0.74     0.98          0.96             1.53
+5        offshore   cargo       Hurricane ≥64 kt   49         0.60           0.69     0.60     0.89          1.05             2.95
+6   offshore_hold  tanker  Tropical storm <50 kt   57         0.66           1.69     1.35     2.21          1.17             1.32
+7   offshore_hold  tanker     Strong TS 50–63 kt   15         1.08           2.15     1.44     2.93          1.19             1.16
+8   offshore_hold  tanker       Hurricane ≥64 kt   11         0.29           6.83     1.55    11.04          1.21             1.43
+9   offshore_hold   cargo  Tropical storm <50 kt   61         1.23           0.83     0.59     1.24          1.05             1.02
+10  offshore_hold   cargo     Strong TS 50–63 kt   12         0.87           0.50     0.19     1.53          0.99             1.09
+11  offshore_hold   cargo       Hurricane ≥64 kt    5         0.88           1.62     0.93    12.40          0.77             0.85
+12      anchorage  tanker  Tropical storm <50 kt   86         0.83           1.17     0.84     1.39          1.01             0.94
+13      anchorage  tanker     Strong TS 50–63 kt   26         0.80           0.85     0.57     2.15          0.92             0.75
+14      anchorage  tanker       Hurricane ≥64 kt   23         0.69           0.59     0.20     1.71          0.97             1.01
+15      anchorage   cargo  Tropical storm <50 kt  118         1.18           0.63     0.45     0.89          0.94             0.95
+16      anchorage   cargo     Strong TS 50–63 kt   26         0.95           0.72     0.47     1.71          0.95             0.96
+17      anchorage   cargo       Hurricane ≥64 kt   28         1.12           0.32     0.10     1.07          0.95             0.99

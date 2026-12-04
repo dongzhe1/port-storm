@@ -1,0 +1,92 @@
+definition,destination,observed,expected,excess
+berth,"New Orleans, LA",8393.83,6256.62,2137.21
+berth,"South Louisiana, LA, Port of",6271.67,4353.31,1918.36
+berth,"Plaquemines Port District, LA",3888.21,1995.54,1892.67
+berth,no berth within 14 days,4381.37,3102.22,1279.15
+berth,"Orange County Nav District, TX",1710.1,902.366,807.737
+berth,"Port of Greater Baton Rouge, LA",5776.99,5245.46,531.527
+berth,"Houston Port Authority, TX",771.48,353.56,417.919
+berth,"Beaumont, TX",671.297,320.799,350.498
+berth,"Sabine Pass Port Authority, TX",952.561,634.808,317.753
+berth,"Lake Charles Harbor District, LA",262.538,44.4446,218.093
+berth,"Texas City, TX",283.921,114.295,169.626
+berth,"Port Arthur, TX",302.396,174.392,128.003
+berth,"Galveston, TX",146.59,59.2421,87.3479
+berth,"Mobile, AL",113.676,64.129,49.5466
+berth,"Greater Lafourche Port, LA",41.0092,7.54821,33.461
+berth,"Port Everglades, FL",13.2335,5.20726,8.02626
+berth,"Conneaut, OH",3.86804,0.720784,3.14725
+berth,"Marine City, MI",2.53854,0,2.53854
+berth,"San Juan, PR",1.80683,0,1.80683
+berth,"Canaveral Port District, FL",5.81987,4.32268,1.49719
+berth,"Boston, MA",2.48931,1.21559,1.27371
+berth,"Port of Providence, RI",1.03724,0,1.03724
+berth,"Guayama, PR",8.33385,7.37601,0.957837
+berth,"Calhoun Port Authority, TX",6.86932,6.27643,0.592897
+berth,"Baltimore, MD",1.91195,1.5903,0.321652
+berth,"Albany Port District, NY",2.77849,2.66666,0.111831
+berth,"Port of Gulfport, MS",0.781163,0.695047,0.0861159
+berth,"Guaynabo, PR",0.554066,0.610363,-0.056297
+berth,"Paducah-McCracken Riverport, KY",0,0.155779,-0.155779
+berth,"Brownsville, TX",18.445,18.6367,-0.191659
+berth,"Guntersville, AL",0,0.22919,-0.22919
+berth,"Wilmington, NC",0,0.889378,-0.889378
+berth,"Searsport, ME",0,1.84731,-1.84731
+berth,"Port Freeport, TX",36.3762,39.2422,-2.86598
+berth,"Port of Savannah, GA",2.10483,5.55081,-3.44598
+berth,"Wilmington, DE",0,4.69503,-4.69503
+berth,"Virgin Islands - St. Croix, VI",0,4.7117,-4.7117
+berth,"Jacksonville, FL",0,8.54895,-8.54895
+berth,"Morehead City, NC",0,9.31317,-9.31317
+berth,"New York, NY & NJ",3.59308,14.9292,-11.3361
+berth,"Port of Pascagoula, MS",33.2508,44.75,-11.4992
+berth,"Port of Charleston, SC",8.32431,21.3934,-13.0691
+berth,"Panama City Port Authority, FL",0,16.1308,-16.1308
+berth,"Manatee County Port, FL",3.5008,21.9363,-18.4355
+berth,"Tampa Port Authority, FL",22.9051,42.9782,-20.0731
+berth,"Virginia, VA, Port of",0,20.1825,-20.1825
+berth,"Terrebonne Parish Port, LA",0,23.0316,-23.0316
+berth,"South Jersey Port Corp, NJ",0,23.1751,-23.1751
+berth,"PortMiami, FL",71.2226,95.7508,-24.5282
+berth,"Corpus Christi, TX",28.0502,99.8707,-71.8204
+call,"Plaquemines Port District, LA",9850.65,6526.9,3323.75
+call,"New Orleans, LA",5497.21,3014.49,2482.72
+call,no new call within 14 days,5368.85,3659.56,1709.29
+call,"Beaumont, TX",2020.59,1072.73,947.86
+call,"South Louisiana, LA, Port of",8169.38,7321.34,848.046
+call,"Lake Charles Harbor District, LA",234.154,21.9569,212.197
+call,"Houston Port Authority, TX",483.825,319.248,164.577
+call,"Texas City, TX",275.585,111.297,164.287
+call,"Galveston, TX",197.594,38.4746,159.119
+call,"Port Arthur, TX",765.211,625.943,139.268
+call,"Port of Greater Baton Rouge, LA",1006.48,872.655,133.827
+call,"Orange County Nav District, TX",173.425,109.512,63.9136
+call,"Brownsville, TX",18.2367,8.69266,9.54406
+call,"Calhoun Port Authority, TX",4.06011,1.69053,2.36958
+call,"Canaveral Port District, FL",2.6051,0.790816,1.81428
+call,"San Juan, PR",1.34247,0,1.34247
+call,"New York, NY & NJ",9.17002,8.83171,0.338307
+call,"Baltimore, MD",1.63579,1.49136,0.144426
+call,"Guaynabo, PR",0.554066,0.417431,0.136635
+call,"Wilmington, DE",0,0.213922,-0.213922
+call,"Greater Lafourche Port, LA",0,0.219196,-0.219196
+call,"Boston, MA",0,0.241424,-0.241424
+call,"Port of Gulfport, MS",0,0.494628,-0.494628
+call,"Wilmington, NC",0,0.76247,-0.76247
+call,"Virgin Islands - St. Croix, VI",0,1.34193,-1.34193
+call,"Panama City Port Authority, FL",0,2.15217,-2.15217
+call,"Port of Savannah, GA",1.48187,5.7961,-4.31423
+call,"Virginia, VA, Port of",0,4.49725,-4.49725
+call,"Morehead City, NC",0,8.97722,-8.97722
+call,"Port of Charleston, SC",7.14795,17.1505,-10.0026
+call,"Sabine Pass Port Authority, TX",2.16964,12.2815,-10.1118
+call,"Jacksonville, FL",0,13.849,-13.849
+call,"Port of Pascagoula, MS",27.7191,41.6535,-13.9345
+call,"Port Everglades, FL",21.6362,38.2219,-16.5857
+call,"Manatee County Port, FL",1.74636,19.7933,-18.047
+call,"Tampa Port Authority, FL",19.0773,39.5666,-20.4893
+call,"South Jersey Port Corp, NJ",0,22.2804,-22.2804
+call,"Mobile, AL",17.8979,41.823,-23.9251
+call,"PortMiami, FL",37.3825,63.4195,-26.037
+call,"Port Freeport, TX",16.4853,45.8716,-29.3863
+call,"Corpus Christi, TX",14.1334,80.7498,-66.6164

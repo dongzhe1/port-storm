@@ -1,0 +1,10 @@
+                level phase  ratio   lo   hi
+     Hurricane ≥64 kt  prep   1.01 0.93 1.09
+     Hurricane ≥64 kt storm   0.47 0.35 0.59
+     Hurricane ≥64 kt after   1.08 0.97 1.20
+   Strong TS 50–63 kt  prep   0.94 0.88 0.98
+   Strong TS 50–63 kt storm   0.72 0.63 0.77
+   Strong TS 50–63 kt after   1.04 0.99 1.10
+Tropical storm <50 kt  prep   0.98 0.94 1.03
+Tropical storm <50 kt storm   0.85 0.76 0.93
+Tropical storm <50 kt after   1.06 1.02 1.09

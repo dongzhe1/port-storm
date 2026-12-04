@@ -1,0 +1,138 @@
+ window port_type intensity  n_events  n_placebo  mean_storm  median_storm  sd_storm  mean_placebo  median_placebo  sd_placebo  iqr_placebo   diff  diff_lo  diff_hi  ks_p  share_storm_beyond_band  share_placebo_beyond_band
+  storm       All       All       338       1458      -0.174        -0.108     0.410         0.012           0.007       0.226        0.235 -0.186   -0.263   -0.121 0.000                    0.195                      0.051
+  storm     Cargo       All        91        361      -0.057        -0.021     0.308         0.012           0.014       0.201        0.217 -0.069   -0.139   -0.003 0.144                    0.110                      0.039
+  storm     Mixed       All       102        380      -0.202        -0.138     0.427         0.006          -0.005       0.205        0.241 -0.208   -0.328   -0.110 0.000                    0.216                      0.092
+  storm    Energy       All       123        610      -0.229        -0.125     0.468         0.017           0.009       0.256        0.259 -0.246   -0.367   -0.144 0.000                    0.236                      0.039
+  storm   Service       All        22        107      -0.226        -0.252     0.251        -0.001           0.002       0.182        0.190 -0.225   -0.328   -0.132 0.000                    0.227                      0.009
+  after       All       All       339       1458       0.006         0.012     0.177         0.015           0.012       0.175        0.182 -0.009   -0.034    0.016 0.746                    0.056                      0.051
+  after     Cargo       All        91        361       0.030         0.018     0.135         0.014           0.010       0.147        0.167  0.015   -0.010    0.043 0.048                    0.033                      0.036
+  after     Mixed       All       103        380       0.010         0.024     0.183         0.008           0.010       0.174        0.208  0.002   -0.041    0.044 0.462                    0.107                      0.097
+  after    Energy       All       123        610      -0.016        -0.001     0.205         0.023           0.018       0.197        0.190 -0.039   -0.087    0.005 0.300                    0.041                      0.039
+  after   Service       All        22        107       0.011        -0.019     0.124        -0.004           0.001       0.115        0.142  0.015   -0.042    0.079 0.898                    0.000                      0.000
+event30       All       All       339       1458      -0.009        -0.003     0.142         0.014           0.010       0.141        0.148 -0.023   -0.040   -0.006 0.042                    0.068                      0.051
+event30     Cargo       All        91        361       0.024         0.008     0.107         0.013           0.005       0.121        0.138  0.011   -0.010    0.033 0.546                    0.022                      0.033
+event30     Mixed       All       103        380      -0.013        -0.000     0.171         0.012           0.013       0.151        0.145 -0.025   -0.063    0.016 0.404                    0.165                      0.105
+event30    Energy       All       123        610      -0.028        -0.023     0.138         0.020           0.013       0.151        0.160 -0.048   -0.068   -0.025 0.007                    0.024                      0.036
+event30   Service       All        22        107      -0.023        -0.029     0.126        -0.006          -0.010       0.095        0.103 -0.017   -0.074    0.043 0.544                    0.045                      0.000
+window port_type             intensity  n_events  n_placebo  mean_storm  median_storm  sd_storm  mean_placebo  median_placebo  sd_placebo  iqr_placebo   diff  diff_lo  diff_hi  ks_p  share_storm_beyond_band  share_placebo_beyond_band
+ storm       All                   All       338       1458      -0.174        -0.108     0.410         0.012           0.007       0.226        0.235 -0.186   -0.263   -0.121   0.0                    0.195                      0.051
+ storm       All Tropical storm <50 kt       220        983      -0.081        -0.072     0.274         0.012           0.009       0.221        0.239 -0.094   -0.150   -0.040   0.0                    0.136                      0.049
+ storm       All    Strong TS 50–63 kt        52        234      -0.197        -0.107     0.295         0.000          -0.001       0.203        0.203 -0.197   -0.274   -0.106   0.0                    0.173                      0.056
+ storm       All      Hurricane ≥64 kt        66        241      -0.466        -0.288     0.659         0.020           0.005       0.262        0.280 -0.486   -0.717   -0.291   0.0                    0.409                      0.054
+           outcome                                                                             spec cluster   coef     lo     hi     p    n
+   Whole-event CO2                                                             1 waiting share only   storm  0.003 -0.013  0.019 0.716  339
+   Whole-event CO2                                                             1 waiting share only    port  0.003 -0.013  0.019 0.712  339
+   Whole-event CO2                                                             1 waiting share only two-way  0.003 -0.013  0.020 0.719  339
+   Whole-event CO2               2 + storm (wind, class, distance, duration, surge, rain, landfall)   storm  0.001 -0.014  0.016 0.864  339
+   Whole-event CO2               2 + storm (wind, class, distance, duration, surge, rain, landfall)    port  0.001 -0.014  0.016 0.865  339
+   Whole-event CO2               2 + storm (wind, class, distance, duration, surge, rain, landfall) two-way  0.001 -0.014  0.016 0.866  339
+   Whole-event CO2                                               3 + port size and baseline traffic   storm  0.005 -0.008  0.018 0.490  339
+   Whole-event CO2                                               3 + port size and baseline traffic    port  0.005 -0.013  0.022 0.600  339
+   Whole-event CO2                                               3 + port size and baseline traffic two-way  0.005 -0.011  0.020 0.558  339
+   Whole-event CO2                          4 + fleet mix (tanker, passenger, service-craft shares)   storm  0.002 -0.013  0.016 0.840  339
+   Whole-event CO2                          4 + fleet mix (tanker, passenger, service-craft shares)    port  0.002 -0.021  0.024 0.892  339
+   Whole-event CO2                          4 + fleet mix (tanker, passenger, service-craft shares) two-way  0.002 -0.019  0.022 0.882  339
+   Whole-event CO2                                                                         5 + Gulf   storm -0.002 -0.016  0.013 0.806  339
+   Whole-event CO2                                                                         5 + Gulf    port -0.002 -0.026  0.022 0.880  339
+   Whole-event CO2                                                                         5 + Gulf two-way -0.002 -0.023  0.020 0.868  339
+   Whole-event CO2                                   6 + geography (open-water share, river/inland)   storm -0.005 -0.021  0.011 0.526  339
+   Whole-event CO2                                   6 + geography (open-water share, river/inland)    port -0.005 -0.029  0.019 0.671  339
+   Whole-event CO2                                   6 + geography (open-water share, river/inland) two-way -0.005 -0.027  0.017 0.640  339
+   Whole-event CO2                                                                         7 + year   storm -0.005 -0.022  0.011 0.522  339
+   Whole-event CO2                                                                         7 + year    port -0.005 -0.029  0.019 0.667  339
+   Whole-event CO2                                                                         7 + year two-way -0.005 -0.027  0.017 0.637  339
+   Whole-event CO2 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls   storm -0.016 -0.038  0.007 0.175  339
+   Whole-event CO2 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls    port -0.016 -0.039  0.008 0.188  339
+   Whole-event CO2 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls two-way -0.016 -0.040  0.009 0.212  339
+   Whole-event CO2                                                          9 without Galveston, TX two-way -0.009 -0.034  0.015 0.452  331
+   Whole-event CO2                                         9 without Sabine Pass Port Authority, TX two-way -0.008 -0.031  0.015 0.493  330
+   Whole-event CO2                                           9 without South Louisiana, LA, Port of two-way  0.009 -0.007  0.024 0.269  328
+   Whole-event CO2                                                        9 without New Orleans, LA two-way -0.007 -0.027  0.014 0.521  328
+   Whole-event CO2                                                 9 without Port of Pascagoula, MS two-way -0.005 -0.027  0.017 0.646  331
+   Whole-event CO2                                          9 without Plaquemines Port District, LA two-way -0.005 -0.028  0.017 0.661  329
+   Whole-event CO2                                                   9 without Port of Savannah, GA two-way -0.006 -0.028  0.016 0.592  332
+   Whole-event CO2                                                      9 without New York, NY & NJ two-way -0.005 -0.027  0.017 0.664  333
+   Whole-event CO2                                10 placebo dates (cyclone-free years), full model two-way -0.010 -0.020 -0.000 0.043 1458
+   Whole-event NOx                                                             1 waiting share only   storm  0.002 -0.015  0.018 0.834  339
+   Whole-event NOx                                                             1 waiting share only    port  0.002 -0.011  0.014 0.784  339
+   Whole-event NOx                                                             1 waiting share only two-way  0.002 -0.012  0.016 0.807  339
+   Whole-event NOx               2 + storm (wind, class, distance, duration, surge, rain, landfall)   storm  0.002 -0.015  0.019 0.837  339
+   Whole-event NOx               2 + storm (wind, class, distance, duration, surge, rain, landfall)    port  0.002 -0.012  0.016 0.797  339
+   Whole-event NOx               2 + storm (wind, class, distance, duration, surge, rain, landfall) two-way  0.002 -0.014  0.018 0.822  339
+   Whole-event NOx                                               3 + port size and baseline traffic   storm  0.006 -0.010  0.021 0.465  339
+   Whole-event NOx                                               3 + port size and baseline traffic    port  0.006 -0.010  0.021 0.466  339
+   Whole-event NOx                                               3 + port size and baseline traffic two-way  0.006 -0.009  0.020 0.437  339
+   Whole-event NOx                          4 + fleet mix (tanker, passenger, service-craft shares)   storm  0.005 -0.012  0.023 0.538  339
+   Whole-event NOx                          4 + fleet mix (tanker, passenger, service-craft shares)    port  0.005 -0.011  0.022 0.529  339
+   Whole-event NOx                          4 + fleet mix (tanker, passenger, service-craft shares) two-way  0.005 -0.011  0.022 0.520  339
+   Whole-event NOx                                                                         5 + Gulf   storm  0.002 -0.015  0.019 0.807  339
+   Whole-event NOx                                                                         5 + Gulf    port  0.002 -0.015  0.019 0.804  339
+   Whole-event NOx                                                                         5 + Gulf two-way  0.002 -0.014  0.018 0.793  339
+   Whole-event NOx                                   6 + geography (open-water share, river/inland)   storm  0.001 -0.016  0.018 0.918  339
+   Whole-event NOx                                   6 + geography (open-water share, river/inland)    port  0.001 -0.018  0.020 0.927  339
+   Whole-event NOx                                   6 + geography (open-water share, river/inland) two-way  0.001 -0.017  0.019 0.924  339
+   Whole-event NOx                                                                         7 + year   storm  0.001 -0.016  0.018 0.928  339
+   Whole-event NOx                                                                         7 + year    port  0.001 -0.018  0.020 0.935  339
+   Whole-event NOx                                                                         7 + year two-way  0.001 -0.018  0.019 0.933  339
+   Whole-event NOx 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls   storm -0.003 -0.024  0.018 0.787  339
+   Whole-event NOx 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls    port -0.003 -0.024  0.018 0.786  339
+   Whole-event NOx 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls two-way -0.003 -0.025  0.019 0.800  339
+   Whole-event NOx                                                          9 without Galveston, TX two-way -0.004 -0.024  0.017 0.724  331
+   Whole-event NOx                                         9 without Sabine Pass Port Authority, TX two-way  0.001 -0.016  0.018 0.869  330
+   Whole-event NOx                                           9 without South Louisiana, LA, Port of two-way  0.010 -0.008  0.029 0.270  328
+   Whole-event NOx                                                        9 without New Orleans, LA two-way -0.001 -0.017  0.015 0.885  328
+   Whole-event NOx                                                 9 without Port of Pascagoula, MS two-way  0.001 -0.018  0.019 0.928  331
+   Whole-event NOx                                          9 without Plaquemines Port District, LA two-way  0.001 -0.017  0.020 0.884  329
+   Whole-event NOx                                                   9 without Port of Savannah, GA two-way  0.000 -0.018  0.019 0.970  332
+   Whole-event NOx                                                      9 without New York, NY & NJ two-way  0.001 -0.017  0.020 0.902  333
+   Whole-event NOx                                10 placebo dates (cyclone-free years), full model two-way -0.006 -0.012  0.001 0.086 1458
+CO2, 10 days after                                                             1 waiting share only   storm  0.005 -0.018  0.027 0.685  339
+CO2, 10 days after                                                             1 waiting share only    port  0.005 -0.017  0.026 0.670  339
+CO2, 10 days after                                                             1 waiting share only two-way  0.005 -0.016  0.025 0.653  339
+CO2, 10 days after               2 + storm (wind, class, distance, duration, surge, rain, landfall)   storm  0.003 -0.018  0.025 0.777  339
+CO2, 10 days after               2 + storm (wind, class, distance, duration, surge, rain, landfall)    port  0.003 -0.015  0.022 0.742  339
+CO2, 10 days after               2 + storm (wind, class, distance, duration, surge, rain, landfall) two-way  0.003 -0.015  0.021 0.736  339
+CO2, 10 days after                                               3 + port size and baseline traffic   storm  0.009 -0.010  0.028 0.372  339
+CO2, 10 days after                                               3 + port size and baseline traffic    port  0.009 -0.012  0.029 0.401  339
+CO2, 10 days after                                               3 + port size and baseline traffic two-way  0.009 -0.007  0.024 0.284  339
+CO2, 10 days after                          4 + fleet mix (tanker, passenger, service-craft shares)   storm  0.010 -0.016  0.036 0.459  339
+CO2, 10 days after                          4 + fleet mix (tanker, passenger, service-craft shares)    port  0.010 -0.015  0.035 0.435  339
+CO2, 10 days after                          4 + fleet mix (tanker, passenger, service-craft shares) two-way  0.010 -0.014  0.034 0.425  339
+CO2, 10 days after                                                                         5 + Gulf   storm  0.004 -0.024  0.031 0.802  339
+CO2, 10 days after                                                                         5 + Gulf    port  0.004 -0.024  0.031 0.801  339
+CO2, 10 days after                                                                         5 + Gulf two-way  0.004 -0.024  0.031 0.801  339
+CO2, 10 days after                                   6 + geography (open-water share, river/inland)   storm -0.004 -0.032  0.025 0.806  339
+CO2, 10 days after                                   6 + geography (open-water share, river/inland)    port -0.004 -0.026  0.019 0.756  339
+CO2, 10 days after                                   6 + geography (open-water share, river/inland) two-way -0.004 -0.024  0.017 0.737  339
+CO2, 10 days after                                                                         7 + year   storm -0.004 -0.032  0.025 0.800  339
+CO2, 10 days after                                                                         7 + year    port -0.004 -0.026  0.019 0.747  339
+CO2, 10 days after                                                                         7 + year two-way -0.004 -0.025  0.017 0.732  339
+CO2, 10 days after 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls   storm -0.023 -0.053  0.008 0.142  339
+CO2, 10 days after 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls    port -0.023 -0.050  0.005 0.108  339
+CO2, 10 days after 8 absolute waiting capacity (log ship-hours/day) instead of share, full controls two-way -0.023 -0.048  0.003 0.079  339
+CO2, 10 days after                                                          9 without Galveston, TX two-way -0.007 -0.027  0.013 0.484  331
+CO2, 10 days after                                         9 without Sabine Pass Port Authority, TX two-way -0.008 -0.030  0.015 0.512  330
+CO2, 10 days after                                           9 without South Louisiana, LA, Port of two-way  0.004 -0.019  0.027 0.736  328
+CO2, 10 days after                                                        9 without New Orleans, LA two-way -0.004 -0.025  0.016 0.686  328
+CO2, 10 days after                                                 9 without Port of Pascagoula, MS two-way -0.003 -0.025  0.019 0.772  331
+CO2, 10 days after                                          9 without Plaquemines Port District, LA two-way -0.003 -0.023  0.018 0.799  329
+CO2, 10 days after                                                   9 without Port of Savannah, GA two-way -0.004 -0.026  0.018 0.712  332
+CO2, 10 days after                                                      9 without New York, NY & NJ two-way -0.004 -0.025  0.018 0.738  333
+CO2, 10 days after                                10 placebo dates (cyclone-free years), full model two-way -0.009 -0.019  0.002 0.096 1458
+x_all_co2                54151.1
+x_all_nox                  825.6
+x_wait_co2               18264.4
+x_wait_nox                 182.5
+x_wait_co2_pos_ports     18430.1
+co2_avoided             135139.6
+nox_avoided               3785.5
+hotel_nox_moved            184.0
+normal_co2_day_sum       70931.0
+n_events                    67.0
+ ports                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 port_list  intervention_port_days  share_all_port_days  share_storm_event_port_days  share_of_excess_waiting_co2  share_of_post_storm_excess_co2  share_of_post_storm_excess_nox  co2_avoided_t  nox_avoided_t
+     1                                                                                                                                                                                                                                                                                                                                                                                                                                                             Plaquemines Port District, LA                      40               0.0003                       0.0034                       0.3574                          0.1217                          0.0726     64413.3158      1815.9768
+     2                                                                                                                                                                                                                                                                                                                                                                                                                                              Plaquemines Port District, LA; Galveston, TX                      60               0.0004                       0.0050                       0.4851                          0.1651                          0.1107     78770.5049      2216.3849
+     3                                                                                                                                                                                                                                                                                                                                                                                                            Plaquemines Port District, LA; Galveston, TX; Lake Charles Harbor District, LA                      80               0.0005                       0.0067                       0.6030                          0.2052                          0.1305     85887.9612      2402.0722
+     5                                                                                                                                                                                                                                                                                                                                           Plaquemines Port District, LA; Galveston, TX; Lake Charles Harbor District, LA; Sabine Pass Port Authority, TX; Port of Greater Baton Rouge, LA                     120               0.0008                       0.0101                       0.7309                          0.2488                          0.1628     95113.6115      2654.7941
+     8                                                                                                                                                                                                                                                                      Plaquemines Port District, LA; Galveston, TX; Lake Charles Harbor District, LA; Sabine Pass Port Authority, TX; Port of Greater Baton Rouge, LA; Port of Pascagoula, MS; South Louisiana, LA, Port of; PortMiami, FL                     200               0.0013                       0.0168                       0.8728                          0.2971                          0.1952    119229.8065      3337.6652
+    19 Plaquemines Port District, LA; Galveston, TX; Lake Charles Harbor District, LA; Sabine Pass Port Authority, TX; Port of Greater Baton Rouge, LA; Port of Pascagoula, MS; South Louisiana, LA, Port of; PortMiami, FL; Corpus Christi, TX; New Orleans, LA; Terrebonne Parish Port, LA; Port Freeport, TX; Orange County Nav District, TX; Port of Palm Beach District, FL; Tampa Port Authority, FL; Calhoun Port Authority, TX; Mobile, AL; Canaveral Port District, FL; Brownsville, TX                     470               0.0031                       0.0395                       1.0000                          0.3403                          0.2230    135661.8869      3800.1791

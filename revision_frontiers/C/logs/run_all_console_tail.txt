@@ -1,0 +1,33 @@
+=== 11_claims_by_group  18:31:47
+=== 12_divergence_placebo_targeting  18:31:52
+=== 13_fig_map  18:32:18
+=== 14_figs_main  18:32:30
+=== 15_figs_robustness_per_call  18:32:50
+=== 16_fig_wind_response  18:32:58
+=== 17_fig_zone_schematic  18:33:04
+=== 18_fig_engine_use  18:33:08
+=== 19_supp_tables  18:33:14
+=== 20_export_results  18:33:21
+events 339 (expect 339), ports 46 (46), cyclones 48 (48)
+   Tropical storm <50 kt: 220 (expect 220) OK
+      Strong TS 50–63 kt: 52 (expect 52) OK
+        Hurricane ≥64 kt: 67 (expect 67) OK
+study-region CO2,  Tropical storm <50 kt, storm window: 0.847 (expect 0.85, i.e. -15%) OK
+study-region CO2,     Strong TS 50–63 kt, storm window: 0.721 (expect 0.72, i.e. -28%) OK
+study-region CO2,       Hurricane ≥64 kt, storm window: 0.470 (expect 0.47, i.e. -53%) OK
+targeting totals:
+           Unnamed: 0          0
+           x_all_co2  54151.096
+           x_all_nox    825.616
+          x_wait_co2  18264.437
+          x_wait_nox    182.531
+x_wait_co2_pos_ports  18430.062
+         co2_avoided 135139.642
+         nox_avoided   3785.509
+     hotel_nox_moved    183.966
+  normal_co2_day_sum  70930.980
+            n_events     67.000
+REPRODUCED
+real	14m39.951s
+user	13m5.272s
+sys	0m11.489s

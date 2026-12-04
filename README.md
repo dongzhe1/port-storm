@@ -13,6 +13,7 @@ portstorm/          the pipeline, python -m portstorm <command>
 analysis/           the analysis: storm panel, figures, tables
 results/pipeline/   every table the pipeline produced for 2015-2023
 results/figures/ tables/ source_data/ numbers/     what analysis/ produced from them
+revision_frontiers/ the revision analyses (analysis/frontiers_*.py), one folder per task, with a README
 run_analysis.sh     results/pipeline -> results/
 run_mock.sh         synthetic data -> pipeline -> analysis
 run_pipeline.sh     the full pipeline on an input folder (used by run_mock.sh and the real run)
@@ -21,7 +22,8 @@ run_pipeline.sh     the full pipeline on an input folder (used by run_mock.sh an
 ## Install
 
 ```bash
-pip install -e .                            # the pipeline; add .[prophet] for the Prophet baseline
+pip install -e .                            # the pipeline; add .[prophet] for the Prophet baseline,
+                                            # .[weather] for the ERA5 download (step 12)
 pip install -r analysis/requirements.txt    # the analysis: matplotlib, statsmodels, scipy, basemap, openpyxl
 ```
 
@@ -46,8 +48,8 @@ checks the sample and headline numbers against the paper and prints `REPRODUCED`
 bash run_mock.sh            # or: bash run_mock.sh <folder>, default demo/
 ```
 
-This generates eleven ports at real Gulf and Atlantic locations, thirteen fake 2021 storms and four
-years (2018-2021) of fake AIS, then runs every pipeline stage (`run_pipeline.sh`) and the whole
+This generates eleven ports at real Gulf and Atlantic locations, thirteen fake 2021 storms, four
+years (2018-2021) of fake AIS and fake ERA5 wind around the storms, then runs every pipeline stage (`run_pipeline.sh`) and the whole
 analysis on them. The numbers mean nothing; the point is that every step runs. Because
 `check_reproduction.py` compares against the real run, it prints `DIFFERENCES FOUND` here, and
 that is expected.
@@ -75,6 +77,14 @@ python -m portstorm archive unpack --src results/pipeline --out data/processed
 | `port_daily_gaps.csv` | port × day | vessel-time the fuel model credited, and left unobserved (gaps beyond its fill rules) |
 | `tiers/emissions_by_zone.csv` | day × port complex × tier × class × scrubber | hours, fuel and CO2 at berth, in the channel, at anchor, in the offshore hold, offshore |
 | `tiers/tier_daily_sulfur.csv` | day × port complex × tier | SO2 by tier |
+| `tiers/me_load_by_zone.csv` | day × port complex × tier × class | tankers and cargo ships at the 87 complexes with a cyclone event: ship-hours, hours and load with the main engine on, generator and boiler fuel as modelled and at sea-mode power (arrival-management model) |
+| `tiers/weather_penalty.csv` | day × port complex × class × GHG4 class | open water on the storm days ± 2 of every event and the same days of every year: main-engine fuel and CO2 without and with the storm weather penalty, hours by penalty status (`weather_penalty_cb.csv`: block coefficients) |
+| `frontiers/frontier_zone_bands.csv` | day × port complex × tier × cell grid × distance band × class | messages, ship-hours and CO2 by distance from the port (bands 0-25, 25-50, 50-100, 100-150, 150-200, 200-300, > 300 km) |
+| `frontiers/frontier_reception.csv` | day × port complex × tier | messages, vessels, credited and unobserved hours and gaps of the ships in the fuel model, all and moving |
+| `frontiers/frontier_raw_ais.csv` | day × port complex × tier × vessel group | the same for every vessel in the raw AIS: ships in the fuel model, tugs, towboats, offshore supply, dredges, fishing, pleasure, other |
+| `frontiers/frontier_other_imo.csv` | year × port complex × tier × IMO | ships of class "other" in the fuel model: GHG4 class, hours, CO2 |
+| `frontiers/frontier_waiting_spells.csv` | waiting spell × window | tankers and cargo ships waiting at seven Lower Mississippi and Sabine-Neches complexes after hurricanes and on the same days of other years: hours, CO2, next berth and port calls |
+| `frontiers/frontier_freeport_delta_vessels.csv` | vessel × tier | every vessel in Port Freeport's study region on 9-10 October 2020 (Delta), with its previous and next call |
 | `elasticity/` | – | cargo and tanker emissions on cargo and tanker traffic: `summary.txt` (elasticity, decomposition, dose-response, placebo), `elasticity_windows.csv` (one row per port × cyclone window), `window_*.csv`, and one folder per fuel and SO2 measure |
 | `elasticity_all_vessels/` | – | the same with every ship in the fuel model on the emission side |
 | `resilience_<measure>/` | port × cyclone | CyPort disruption and recovery metrics, the paper's rule (95% interval) |
@@ -131,6 +141,7 @@ data/
 ├── ibtracs.NA.csv                                                 public
 ├── commercial/sp_global_export.csv                                licensed, you provide
 ├── commercial/scrubber_fleet.xlsx                                 licensed, you provide
+├── era5/era5_wind_<year>_<month>.nc                               public, fetched by the pipeline (Copernicus CDS key)
 ├── fleet_registry.csv                                             built from the two above (step 4)
 └── scrubber_install_dates.csv                                     built from the two above (step 4)
 ```
@@ -160,6 +171,8 @@ least these columns (other columns are ignored):
 | `Draught` | summer draught (m), for the draught correction of main-engine power |
 | `Ship_Status` | `In Service/Commission` marks delivered ships |
 | `Ship_Status_Effective_Date` | build year of delivered ships; for the others it is imputed from their IMO-number block |
+| `Length`, `Length_Overall_LOA`, `Breadth`, `Displacement` | Froude number and displacement volume of the storm weather penalty (`weather penalty`; optional) |
+| `Shiptype_Level_5` | ship type of vessels outside the fuel model (`revision raw-ais`; optional) |
 
 `data/commercial/scrubber_fleet.xlsx`: Clarksons World Fleet Register scrubber listing,
 sheet `Listing (2)` (a CSV export also works; another sheet name goes to `--sheet`), one row per
@@ -192,6 +205,11 @@ called at U.S. ports.
 CO-OPS and Iowa Environmental Mesonet ASOS services during the run, so that stage needs a
 network connection. Responses are cached in `data/work/cache/`.
 
+**ERA5 wind.** The storm weather penalty uses ERA5 hourly 10 m wind from the Copernicus Climate
+Data Store, about 1,700 days in 63 monthly files. `weather download` needs `pip install -e .[weather]`,
+a CDS key in `~/.cdsapirc` and the ERA5 licence accepted on the dataset page ("ERA5 hourly data on
+single levels from 1940 to present"); months already in `data/era5/` are skipped.
+
 ### 2. Run the pipeline
 
 ```bash
@@ -210,9 +228,12 @@ WORKERS=8 bash run_pipeline.sh data         # writes data/processed/, per-day fi
 | 8 | `sulfur` | `port_daily_sulfur*.csv` (GHG4 Eq. 15 with per-ship scrubber dates) |
 | 9 | `elasticity`, `window` | `elasticity/`, `elasticity_all_vessels/` |
 | 10 | `zones --tier-map`, `sulfur` | `tiers/emissions_by_zone.csv`, `tiers/tier_daily_sulfur.csv` |
-| 11 | `covariates` | `storm_covariates.csv` |
+| 11 | `load` | `tiers/me_load_by_zone.csv` |
+| 12 | `weather download`, `weather penalty` | `tiers/weather_penalty.csv` (Kwon 2008 speed loss from ERA5 wind) |
+| 13 | `revision tables`, `revision raw-ais`, `revision vessels` | `frontiers/frontier_*.csv` (revision analyses) |
+| 14 | `covariates` | `storm_covariates.csv` |
 
-Every stage is `python -m portstorm <command> --help`. The per-day stages (1, 5, 6, 7, 10) take
+Every stage is `python -m portstorm <command> --help`. The per-day stages (1, 5, 6, 7, 10-13) take
 roughly 15-20 minutes per year of AIS at 8 workers, with about 4 GB of memory per worker. They
 skip days already written, so an interrupted run resumes where it stopped, and `fuel` takes
 `--start`/`--end` to split the work by year across machines.
@@ -224,11 +245,26 @@ bash run_analysis.sh
 ```
 
 Files in `data/processed/` that are newer than the archives are kept, so this analyses your run
-rather than ours. To store your run in the repository:
+rather than ours. Step 05 uses the revised arrival-management fuel model (v1.1.0: load-dependent
+SFC with the 2% load floor, generator and boiler fuel at sea-mode power on the approach);
+`ARRIVAL_MODEL=v1.0.0` gives the submitted version (main-engine fuel falls by 1 - r²). Step 06 adds
+robustness runs to Fig. S3 and Table S2 (column `run`, `source_data/robust_runs_pooled.csv`): 2020-2021
+not baseline years (with and without their events), events without another cyclone in the reference
+window, the event window or either, the mean seasonal index, and the storm weather penalty. To store your run in the repository:
 
 ```bash
 python -m portstorm archive pack --src data/processed --out results/pipeline
 ```
+
+The revision analyses run after it, from the same tables:
+
+```bash
+HURR_DATA=data/processed HURR_OUT=data/analysis bash analysis/run_frontiers.sh
+```
+
+They write `revision_frontiers/`, one folder per task (A1-A6, B1-B8) with a README of results and
+columns. `panel.py` takes `drop_years` and `overlap_flags` for these runs; the defaults give the
+paper's panel.
 
 ## Main results
 

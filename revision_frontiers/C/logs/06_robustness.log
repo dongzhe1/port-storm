@@ -1,0 +1,137 @@
+scored 1458 pair-years in 15 s  opts={}  placebo=True
+scored 339 pair-years in 9 s  opts={}  placebo=False
+scored 339 pair-years in 10 s  opts={'ref': (60, 11)}  placebo=False
+scored 337 pair-years in 10 s  opts={'ref': (30, 8)}  placebo=False
+scored 339 pair-years in 8 s  opts={'pool': 0}  placebo=False
+scored 339 pair-years in 11 s  opts={'pool': 7}  placebo=False
+scored 339 pair-years in 10 s  opts={'stat': 'mean'}  placebo=False
+scored 396 pair-years in 9 s  opts={'excl_km': 150}  placebo=False
+scored 273 pair-years in 10 s  opts={'excl_km': 400}  placebo=False
+scored 295 pair-years in 10 s  opts={'min_base': 4}  placebo=False
+scored 339 pair-years in 9 s  opts={'normal': 'same_year'}  placebo=False
+scored 339 pair-years in 11 s  opts={}  placebo=False
+scored 307 pair-years in 10 s  opts={'drop_years': (2020, 2021)}  placebo=False
+scored 339 pair-years in 10 s  opts={'stat': 'mean'}  placebo=False
+scored 339 pair-years in 11 s  opts={}  placebo=False
+                                 outcome        intensity  n_real  n_placebo  real_ratio  placebo_ratio  placebo_lo  placebo_hi  placebo_share_outside  real_share_outside
+                 Total CO2, storm window Hurricane ≥64 kt      67        241       0.470          1.015       0.994       1.043                  0.440               0.776
+                 Total CO2, storm window              All     339       1458       0.747          1.008       1.002       1.015                  0.405               0.572
+                 Total CO2, after window Hurricane ≥64 kt      67        241       1.077          0.998       0.987       1.007                  0.440               0.522
+                 Total CO2, after window              All     339       1458       1.058          1.004       1.000       1.009                  0.405               0.451
+        Total vessel-hours, storm window Hurricane ≥64 kt      67        241       0.668          1.012       0.998       1.043                  0.440               0.776
+        Total vessel-hours, storm window              All     339       1458       0.876          1.004       1.000       1.010                  0.405               0.558
+                 Berth CO2, storm window Hurricane ≥64 kt      67        241       0.469          1.031       1.002       1.064                  0.440               0.821
+                 Berth CO2, storm window              All     339       1458       0.820          1.032       1.025       1.040                  0.405               0.528
+    Anchorage vessel-hours, after window Hurricane ≥64 kt      57        216       1.405          1.012       0.995       1.029                  0.444               0.526
+    Anchorage vessel-hours, after window              All     278       1202       1.207          1.016       1.008       1.027                  0.410               0.399
+Offshore-hold vessel-hours, after window Hurricane ≥64 kt      33        133       1.570          1.108       1.051       1.221                  0.429               0.485
+Offshore-hold vessel-hours, after window              All     176        815       1.257          1.083       1.058       1.116                  0.401               0.460
+   Open-water vessel-hours, storm window Hurricane ≥64 kt      52        173       0.482          1.042       0.984       1.146                  0.439               0.808
+   Open-water vessel-hours, storm window              All     271       1116       0.704          1.001       0.987       1.020                  0.407               0.572
+                Port calls, storm window Hurricane ≥64 kt      52        174       0.461          1.012       0.974       1.047                  0.443               0.731
+                Port calls, storm window              All     269       1121       0.699          1.021       1.007       1.034                  0.409               0.543
+                                 outcome        intensity  real_ratio  null_median  null_2_5  null_97_5  p_perm
+                 Total CO2, storm window Hurricane ≥64 kt       0.470        1.016     0.957      1.076   0.000
+                 Total CO2, after window Hurricane ≥64 kt       1.077        1.000     0.940      1.053   0.012
+        Total vessel-hours, storm window Hurricane ≥64 kt       0.668        1.010     0.959      1.075   0.000
+                 Berth CO2, storm window Hurricane ≥64 kt       0.469        1.029     0.932      1.138   0.000
+    Anchorage vessel-hours, after window Hurricane ≥64 kt       1.405        1.007     0.921      1.109   0.000
+Offshore-hold vessel-hours, after window Hurricane ≥64 kt       1.570        1.099     0.848      1.458   0.008
+   Open-water vessel-hours, storm window Hurricane ≥64 kt       0.482        1.041     0.918      1.208   0.000
+                Port calls, storm window Hurricane ≥64 kt       0.461        1.014     0.932      1.100   0.000
+                                 outcome        intensity drop  full   min   max              most_influential  n_units
+                 Total CO2, storm window Hurricane ≥64 kt port 0.470 0.459 0.488                 PortMiami, FL       26
+                 Total CO2, storm window Hurricane ≥64 kt  SID 0.470 0.446 0.531                 2017242N16333       15
+                 Total CO2, after window Hurricane ≥64 kt port 1.077 1.070 1.091 Plaquemines Port District, LA       26
+                 Total CO2, after window Hurricane ≥64 kt  SID 1.077 1.024 1.100                 2017242N16333       15
+        Total vessel-hours, storm window Hurricane ≥64 kt port 0.668 0.653 0.684 Plaquemines Port District, LA       26
+        Total vessel-hours, storm window Hurricane ≥64 kt  SID 0.668 0.636 0.730                 2021239N17281       15
+                 Berth CO2, storm window Hurricane ≥64 kt port 0.469 0.437 0.519            Corpus Christi, TX       26
+                 Berth CO2, storm window Hurricane ≥64 kt  SID 0.469 0.432 0.514                 2017228N14314       15
+    Anchorage vessel-hours, after window Hurricane ≥64 kt port 1.405 1.300 1.444 Plaquemines Port District, LA       22
+    Anchorage vessel-hours, after window Hurricane ≥64 kt  SID 1.405 1.321 1.446                 2021239N17281       15
+Offshore-hold vessel-hours, after window Hurricane ≥64 kt port 1.570 1.456 1.796                 Galveston, TX       14
+Offshore-hold vessel-hours, after window Hurricane ≥64 kt  SID 1.570 1.308 1.874                 2020279N16284       12
+   Open-water vessel-hours, storm window Hurricane ≥64 kt port 0.482 0.454 0.509                 PortMiami, FL       20
+   Open-water vessel-hours, storm window Hurricane ≥64 kt  SID 0.482 0.447 0.536                 2017242N16333       15
+                Port calls, storm window Hurricane ≥64 kt port 0.461 0.438 0.485 Plaquemines Port District, LA       22
+                Port calls, storm window Hurricane ≥64 kt  SID 0.461 0.414 0.510                 2017277N11279       13
+outcome                                             Anchorage vessel-hours, after window  Berth CO2, storm window  Offshore-hold vessel-hours, after window  Open-water vessel-hours, storm window  Port calls, storm window  Total CO2, after window  Total CO2, storm window  Total vessel-hours, storm window
+variant                                                                                                                                                                                                                                                                                                         
+2020–2021 not baseline years                                                        1.38                     0.48                                      1.54                                   0.46                      0.42                     1.07                     0.52                              0.67
+2020–2021 not baseline years, their events dropped                                  1.33                     0.47                                      1.95                                   0.42                      0.20                     1.17                     0.43                              0.73
+default                                                                             1.41                     0.47                                      1.57                                   0.48                      0.46                     1.08                     0.47                              0.67
+exclusion 150 km                                                                    1.40                     0.46                                      1.79                                   0.48                      0.46                     1.08                     0.47                              0.66
+exclusion 400 km                                                                    1.39                     0.49                                      1.53                                   0.46                      0.43                     1.05                     0.53                              0.68
+mean not median                                                                     1.35                     0.45                                      1.09                                   0.46                      0.44                     1.07                     0.47                              0.66
+no day pooling                                                                      1.39                     0.46                                      1.51                                   0.47                      0.45                     1.06                     0.47                              0.66
+pool ±7 days                                                                        1.40                     0.47                                      1.54                                   0.48                      0.46                     1.08                     0.47                              0.67
+reference [-30,-8]                                                                  1.40                     0.46                                      1.63                                   0.47                      0.46                     1.06                     0.46                              0.66
+reference [-60,-11]                                                                 1.41                     0.47                                      1.61                                   0.48                      0.46                     1.08                     0.47                              0.67
+same-year flat (package style)                                                      1.26                     0.43                                      1.33                                   0.45                      0.45                     1.02                     0.44                              0.64
+storm weather penalty                                                               1.41                     0.47                                      1.57                                   0.48                      0.46                     1.08                     0.50                              0.67
+without either overlap                                                              1.52                     0.52                                      2.11                                   0.53                      0.38                     1.01                     0.52                              0.72
+without event-window overlap                                                        1.40                     0.51                                      1.37                                   0.51                      0.45                     1.09                     0.48                              0.72
+without reference-window overlap                                                    1.49                     0.44                                      2.48                                   0.47                      0.42                     0.99                     0.49                              0.63
+≥4 baseline years                                                                   1.38                     0.48                                      1.55                                   0.46                      0.42                     1.07                     0.52                              0.67
+                              outcome                   model    term   coef    se     p   n  n_storms
+              Total CO2, storm window         wind + distance  wind10 -0.107 0.022 0.000 338        48
+              Total CO2, storm window         wind + distance dist100  0.038 0.065 0.558 338        48
+              Total CO2, storm window       + landfall + size  wind10 -0.104 0.023 0.000 338        48
+              Total CO2, storm window       + landfall + size dist100  0.059 0.068 0.388 338        48
+              Total CO2, storm window + surge + rain (subset)  wind10 -0.097 0.020 0.000 292        48
+              Total CO2, storm window + surge + rain (subset) dist100  0.090 0.060 0.135 292        48
+              Total CO2, after window         wind + distance  wind10 -0.005 0.007 0.477 339        48
+              Total CO2, after window         wind + distance dist100  0.004 0.021 0.861 339        48
+              Total CO2, after window       + landfall + size  wind10 -0.004 0.007 0.615 339        48
+              Total CO2, after window       + landfall + size dist100  0.012 0.019 0.532 339        48
+              Total CO2, after window + surge + rain (subset)  wind10 -0.003 0.008 0.663 293        48
+              Total CO2, after window + surge + rain (subset) dist100  0.039 0.021 0.061 293        48
+ Anchorage vessel-hours, after window         wind + distance  wind10  0.034 0.011 0.002 278        48
+ Anchorage vessel-hours, after window         wind + distance dist100 -0.037 0.048 0.440 278        48
+ Anchorage vessel-hours, after window       + landfall + size  wind10  0.036 0.012 0.002 278        48
+ Anchorage vessel-hours, after window       + landfall + size dist100 -0.027 0.050 0.585 278        48
+ Anchorage vessel-hours, after window + surge + rain (subset)  wind10  0.026 0.012 0.028 240        48
+ Anchorage vessel-hours, after window + surge + rain (subset) dist100  0.036 0.048 0.455 240        48
+Open-water vessel-hours, storm window         wind + distance  wind10 -0.114 0.031 0.000 268        48
+Open-water vessel-hours, storm window         wind + distance dist100  0.131 0.081 0.107 268        48
+Open-water vessel-hours, storm window       + landfall + size  wind10 -0.105 0.031 0.001 268        48
+Open-water vessel-hours, storm window       + landfall + size dist100  0.161 0.091 0.076 268        48
+Open-water vessel-hours, storm window + surge + rain (subset)  wind10 -0.083 0.026 0.001 224        48
+Open-water vessel-hours, storm window + surge + rain (subset) dist100  0.175 0.093 0.059 224        48
+                              outcome     wind_bin  n  ratio   lo   hi
+              Total CO2, storm window          <30 84   0.89 0.80 0.99
+              Total CO2, storm window        30–39 74   0.82 0.71 0.94
+              Total CO2, storm window        40–49 81   0.79 0.71 0.87
+              Total CO2, storm window        50–63 33   0.72 0.61 0.78
+              Total CO2, storm window 64–82 (Cat1) 21   0.56 0.41 0.65
+              Total CO2, storm window 83–95 (Cat2) 16   0.60 0.29 0.84
+              Total CO2, storm window  ≥96 (Cat3+) 29   0.41 0.27 0.51
+              Total CO2, after window          <30 84   1.07 1.02 1.13
+              Total CO2, after window        30–39 74   1.04 0.98 1.10
+              Total CO2, after window        40–49 81   1.04 0.99 1.10
+              Total CO2, after window        50–63 33   1.06 1.01 1.11
+              Total CO2, after window 64–82 (Cat1) 22   1.13 1.00 1.23
+              Total CO2, after window 83–95 (Cat2) 16   1.18 1.03 1.29
+              Total CO2, after window  ≥96 (Cat3+) 29   1.02 0.91 1.21
+ Anchorage vessel-hours, after window          <30 66   1.07 0.86 1.20
+ Anchorage vessel-hours, after window        30–39 61   1.17 1.01 1.39
+ Anchorage vessel-hours, after window        40–49 67   1.19 0.99 1.49
+ Anchorage vessel-hours, after window        50–63 27   1.04 0.94 1.20
+ Anchorage vessel-hours, after window 64–82 (Cat1) 20   1.34 1.15 1.97
+ Anchorage vessel-hours, after window 83–95 (Cat2) 13   1.32 1.26 5.18
+ Anchorage vessel-hours, after window  ≥96 (Cat3+) 24   1.53 1.23 1.73
+Open-water vessel-hours, storm window          <30 64   0.86 0.73 0.96
+Open-water vessel-hours, storm window        30–39 62   0.83 0.66 1.02
+Open-water vessel-hours, storm window        40–49 62   0.70 0.62 0.83
+Open-water vessel-hours, storm window        50–63 30   0.63 0.47 0.80
+Open-water vessel-hours, storm window 64–82 (Cat1) 17   0.51 0.38 0.63
+Open-water vessel-hours, storm window 83–95 (Cat2) 10   0.66 0.23 1.06
+Open-water vessel-hours, storm window  ≥96 (Cat3+) 23   0.44 0.25 0.66
+ sample             intensity  pair_years  net_excess_h  net_excess_h_per_pair_year
+   real      Hurricane ≥64 kt          57       35744.0                       627.0
+   real    Strong TS 50–63 kt          43        3077.0                        72.0
+   real Tropical storm <50 kt         190       40447.0                       213.0
+placebo Tropical storm <50 kt         855       34989.0                        41.0
+placebo    Strong TS 50–63 kt         191        7706.0                        40.0
+placebo      Hurricane ≥64 kt         216       10211.0                        47.0

@@ -1,0 +1,95 @@
+analysis/08_divergence_events.py:60: IterationLimitWarning: Maximum number of iterations (1000) reached.
+  fits[(w, z, m)] = smf.quantreg("a ~ size + ld", x).fit(q=q).params
+ window             intensity pollutant  storm  storm_lo  storm_hi  placebo  placebo_lo  placebo_hi  diff  diff_lo  diff_hi  n_events  n_placebo
+  storm            All events       nox  0.982     0.958     1.006    0.990       0.987       0.993 0.992    0.967    1.017       339       1458
+  storm            All events      pm25  0.997     0.981     1.012    0.998       0.996       1.001 0.998    0.983    1.014       339       1458
+  storm Tropical storm <50 kt       nox  0.997     0.975     1.018    0.989       0.984       0.993 1.009    0.985    1.029       220        983
+  storm Tropical storm <50 kt      pm25  1.006     0.992     1.019    0.998       0.995       1.001 1.009    0.994    1.021       220        983
+  storm    Strong TS 50–63 kt       nox  0.963     0.928     1.013    0.992       0.986       0.996 0.971    0.937    1.022        52        234
+  storm    Strong TS 50–63 kt      pm25  0.987     0.967     1.012    0.997       0.993       1.002 0.989    0.969    1.016        52        234
+  storm      Hurricane ≥64 kt       nox  0.984     0.940     1.043    0.995       0.986       1.003 0.989    0.944    1.048        67        241
+  storm      Hurricane ≥64 kt      pm25  1.001     0.973     1.038    1.002       0.997       1.008 0.999    0.971    1.036        67        241
+  after            All events       nox  0.985     0.973     0.996    0.993       0.990       0.996 0.992    0.979    1.004       339       1458
+  after            All events      pm25  0.990     0.970     1.003    1.000       0.998       1.002 0.989    0.969    1.003       339       1458
+  after Tropical storm <50 kt       nox  0.985     0.970     0.999    0.992       0.988       0.996 0.993    0.978    1.008       220        983
+  after Tropical storm <50 kt      pm25  0.995     0.987     1.003    1.000       0.997       1.002 0.996    0.987    1.004       220        983
+  after    Strong TS 50–63 kt       nox  0.999     0.974     1.019    1.000       0.993       1.004 0.999    0.974    1.020        52        234
+  after    Strong TS 50–63 kt      pm25  1.007     0.991     1.020    1.004       1.000       1.007 1.002    0.986    1.017        52        234
+  after      Hurricane ≥64 kt       nox  0.974     0.938     1.000    0.990       0.983       0.997 0.984    0.947    1.011        67        241
+  after      Hurricane ≥64 kt      pm25  0.963     0.883     1.004    0.999       0.995       1.003 0.964    0.884    1.005        67        241
+event30            All events       nox  0.991     0.983     0.998    0.995       0.992       0.999 0.996    0.987    1.004       339       1458
+event30            All events      pm25  0.998     0.991     1.004    1.002       1.000       1.004 0.996    0.989    1.003       339       1458
+event30 Tropical storm <50 kt       nox  0.990     0.980     0.999    0.996       0.991       1.001 0.994    0.983    1.005       220        983
+event30 Tropical storm <50 kt      pm25  0.999     0.993     1.004    1.002       0.999       1.006 0.996    0.990    1.003       220        983
+event30    Strong TS 50–63 kt       nox  1.002     0.982     1.022    0.996       0.992       0.999 1.006    0.985    1.027        52        234
+event30    Strong TS 50–63 kt      pm25  1.008     0.995     1.020    1.001       0.999       1.004 1.006    0.994    1.019        52        234
+event30      Hurricane ≥64 kt       nox  0.986     0.970     1.004    0.993       0.989       0.999 0.993    0.976    1.010        67        241
+event30      Hurricane ≥64 kt      pm25  0.989     0.964     1.006    1.000       0.999       1.003 0.989    0.963    1.006        67        241
+placebo class shares (false-positive check):
+ cls_co2                absolute  ...  relative (damped)
+window  zone                     ...                   
+after   anchorage           NaN  ...              0.003
+        channel             NaN  ...              0.009
+        offshore            NaN  ...              0.009
+        offshore_hold       NaN  ...              0.001
+        port              0.001  ...              0.002
+        total               NaN  ...              0.006
+event30 anchorage           NaN  ...              0.003
+        channel             NaN  ...              0.010
+        offshore            NaN  ...              0.011
+        offshore_hold       NaN  ...              0.001
+        port                NaN  ...              0.003
+        total               NaN  ...              0.012
+storm   anchorage           NaN  ...              0.005
+        channel             NaN  ...              0.008
+        offshore            NaN  ...              0.013
+        offshore_hold       NaN  ...              0.001
+        port                NaN  ...              0.005
+        total               NaN  ...              0.007
+
+[18 rows x 6 columns]
+env  window          zone intensity   n  no response  coupled  relative (amplified)  relative (damped)  absolute  no data
+co2   after     anchorage       all 339          137        8                     5                  0         0      189
+co2   after       channel       all 339          171       15                     7                  4         0      142
+co2   after      offshore       all 339          225       10                     2                  4         0       98
+co2   after offshore_hold       all 339           57        7                     0                  0         0      275
+co2   after          port       all 339          287       32                    12                  1         0        7
+co2   after         total       all 339          300       27                    10                  2         0        0
+co2 event30     anchorage       all 339          143        6                     3                  0         0      187
+co2 event30       channel       all 339          179       11                     2                  1         0      146
+co2 event30      offshore       all 339          225        7                     3                  6         0       98
+co2 event30 offshore_hold       all 339           53        8                     1                  1         0      276
+co2 event30          port       all 339          281       40                     9                  2         0        7
+co2 event30         total       all 339          296       29                     7                  7         0        0
+co2   storm     anchorage       all 339          121       18                     5                  5         0      190
+co2   storm       channel       all 339          123       55                    12                  8         0      141
+co2   storm      offshore       all 339          151       52                    11                 24         1      100
+co2   storm offshore_hold       all 339           53       11                     0                  2         0      273
+co2   storm          port       all 339          240       45                    41                  2         1       10
+co2   storm         total       all 339          223       65                    47                  2         1        1
+env  window  zone             intensity   n  no response  coupled  relative (amplified)  relative (damped)  absolute  no data
+co2   after total                   all 339          300       27                    10                  2         0        0
+co2   after total      Hurricane ≥64 kt  67           51       10                     6                  0         0        0
+co2   after total    Strong TS 50–63 kt  52           48        3                     0                  1         0        0
+co2   after total Tropical storm <50 kt 220          201       14                     4                  1         0        0
+co2 event30 total                   all 339          296       29                     7                  7         0        0
+co2 event30 total      Hurricane ≥64 kt  67           55        9                     1                  2         0        0
+co2 event30 total    Strong TS 50–63 kt  52           47        3                     1                  1         0        0
+co2 event30 total Tropical storm <50 kt 220          194       17                     5                  4         0        0
+co2   storm total                   all 339          223       65                    47                  2         1        1
+co2   storm total      Hurricane ≥64 kt  67           18       22                    24                  2         0        1
+co2   storm total    Strong TS 50–63 kt  52           32       12                     8                  0         0        0
+co2   storm total Tropical storm <50 kt 220          173       31                    15                  0         1        0
+ window             intensity  sum  count
+  after      Hurricane ≥64 kt    0     67
+  after    Strong TS 50–63 kt    0     52
+  after Tropical storm <50 kt    0    220
+event30      Hurricane ≥64 kt    0     67
+event30    Strong TS 50–63 kt    0     52
+event30 Tropical storm <50 kt    0    220
+  storm      Hurricane ≥64 kt    1     67
+  storm    Strong TS 50–63 kt    0     52
+  storm Tropical storm <50 kt    1    220
+  after                   all    0    339
+event30                   all    0    339
+  storm                   all    2    339

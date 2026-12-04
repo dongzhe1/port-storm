@@ -1,0 +1,14 @@
+item,file,v1_0_0,v1_1_0,change_pct,change_pp,unit
+"arrival management, hurricanes, T 72 h / W 24 h: CO2 saved","source_data/jit_scenarios.csv (= Table S3, Fig 5)",1.485e+05,1.351e+05,-9.012,,t
+  95% low,"source_data/jit_scenarios.csv (= Table S3, Fig 5)",5.401e+04,4.943e+04,-8.474,,t
+  95% high,"source_data/jit_scenarios.csv (= Table S3, Fig 5)",2.51e+05,2.285e+05,-8.932,,t
+  net fuel saved,"source_data/jit_scenarios.csv (= Table S3, Fig 5)",4.77e+04,4.34e+04,-9.012,,t
+"arrival management, all 67 hurricane events: NOx avoided",numbers/rev_intervention_totals.csv,4383,3786,-13.64,,t
+"targeting, 5 ports: CO2 avoided",numbers/rev_intervention_concentration.csv,1.041e+05,9.511e+04,-8.658,,t
+"targeting, 5 ports: NOx avoided",numbers/rev_intervention_concentration.csv,3073,2655,-13.61,,t
+"targeting, 19 ports: CO2 avoided",numbers/rev_intervention_concentration.csv,1.491e+05,1.357e+05,-9.013,,t
+"targeting, 19 ports: NOx avoided",numbers/rev_intervention_concentration.csv,4400,3800,-13.64,,t
+"claims_loo C7 days of normal CO2 per hurricane event, leave-one-cyclone-out maximum (IAN left out; every row -9%)",numbers/claims_loo.csv,2.41,2.193,-8.992,,days
+"Table S1 C7 days per hurricane event, All events",tables/supp_table1.csv,2.094,1.905,-9.012,,days
+"Table S1 C7 days per hurricane event, Coastal, anchorage",tables/supp_table1.csv,5.635,5.119,-9.152,,days
+"Table S1 C7 top-3 share, Energy (largest change)",tables/supp_table1.csv,0.4229,0.416,,-0.6846,share

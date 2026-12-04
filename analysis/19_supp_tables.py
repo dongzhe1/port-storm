@@ -44,9 +44,28 @@ t3 = pd.DataFrame(rows)
 t3["o1"] = t3.cls.map({c: i for i, c in enumerate(CORD)}); t3["o2"] = t3.per.map({p: i for i, p in enumerate(PER)})
 t3["o3"] = t3.zone.map({z: i for i, z in enumerate(ZONE)}); t3["o4"] = t3.meas.map({m: i for i, m in enumerate(MEAS)})
 t3 = t3.sort_values(["o1", "o2", "o3", "o4"])
-T3 = pd.DataFrame({"Cyclone class": t3.cls, "Period": t3.per.map(PER), "Zone": t3.zone.map(ZONE), "Measure": t3.meas.map(MEAS),
-                   "Change from normal": t3.ratio - 1, "95% interval, low": t3.lo - 1, "95% interval, high": t3.hi - 1,
-                   "Zone share of normal study-region CO2": t3.share})
+T3 = pd.DataFrame({"Run": "Main analysis", "Cyclone class": t3.cls, "Period": t3.per.map(PER), "Zone": t3.zone.map(ZONE),
+                   "Measure": t3.meas.map(MEAS), "Change from normal": t3.ratio - 1, "95% interval, low": t3.lo - 1,
+                   "95% interval, high": t3.hi - 1, "Zone share of normal study-region CO2": t3.share})
+# robustness runs (step 06): study region over all periods, zones over the three periods of the main rows
+RR = pd.read_csv(os.path.join(OUT, "robust_runs_pooled.csv"))
+RR = RR[(RR.zone == "total") | RR.window.isin(["prep", "storm", "after"])]
+RUNLAB = {"2020–2021 not baseline years": "Normal without 2020–2021",
+          "2020–2021 not baseline years, their events dropped": "Normal without 2020–2021, events of 2020–2021 dropped",
+          "without reference-window overlap": "Events without another cyclone in the reference period",
+          "without event-window overlap": "Events without another cyclone in the event window",
+          "without either overlap": "Events without another cyclone in either", "mean not median": "Mean seasonal index",
+          "storm weather penalty": "Storm weather penalty on open-water main-engine fuel"}
+RR["o0"] = RR.run.map({r: i for i, r in enumerate(RUNLAB)})
+RR["o1"] = RR.cyclone_class.replace({"All": "All storms"}).map(CLS).map({c: i for i, c in enumerate(CORD)})
+RR["o2"] = RR.window.map({p: i for i, p in enumerate(PER)}); RR["o3"] = RR.zone.map({z: i for i, z in enumerate(ZONE)})
+RR["o4"] = RR.measure.map({m: i for i, m in enumerate(MEAS)})
+RR = RR.sort_values(["o0", "o1", "o2", "o3", "o4"])
+T3 = pd.concat([T3, pd.DataFrame({
+    "Run": RR.run.map(RUNLAB), "Cyclone class": RR.cyclone_class.replace({"All": "All storms"}).map(CLS),
+    "Period": RR.window.map(PER), "Zone": RR.zone.map(ZONE), "Measure": RR.measure.map(MEAS),
+    "Change from normal": RR.ratio - 1, "95% interval, low": RR.lo - 1, "95% interval, high": RR.hi - 1,
+    "Zone share of normal study-region CO2": RR.zone_share_of_baseline_co2})], ignore_index=True)
 
 # ---------------- Table 4
 J = pd.read_csv(os.path.join(OUT, "jit_scenarios.csv")); J["W_h"] = J.W_h.astype(str)
@@ -63,7 +82,21 @@ T4 = pd.DataFrame({
     "CO2 avoided, 95% low (t)": J.co2_lo.round(0), "CO2 avoided, 95% high (t)": J.co2_hi.round(0),
     "Generator and boiler fuel moved offshore (t)": J.relocated_hotel_fuel_t.round(0),
     "Fuel cost saved ($)": J.fuel_cost_saved_usd.round(0), "CO2 avoided valued at $51/t ($)": J.scc51_usd.round(0),
-    "CO2 avoided valued at $190/t ($)": J.scc190_usd.round(0)})
+    "CO2 avoided valued at $190/t ($)": J.scc190_usd.round(0)}) if "relocated_hotel_fuel_t" in J else pd.DataFrame({
+    "Waiting counted": J.window.map({"queue": "10 days after reopening", "event30": "Whole event (−2 to +30 days)"}),
+    "Cyclone class": J.intensity.map(CLS), "Events": J.n_pairs, "Approach length (h)": J.T_h,
+    "Wait removed per queued ship (h)": J.W_h.map(lambda w: "all excess waiting" if w == "upper" else int(w)),
+    "Fuel price ($/t)": J.fuel_price, "Net excess waiting (ship-hours)": J.net_excess_wait_h.round(0),
+    "Excess waiting, 95% low": J.wait_h_lo.round(0), "Excess waiting, 95% high": J.wait_h_hi.round(0),
+    "Main-engine fuel saved (t)": J.main_engine_fuel_saved_t.round(0),
+    "Generator fuel added (t)": J.generator_fuel_added_t.round(0), "Boiler fuel added (t)": J.boiler_fuel_added_t.round(0),
+    "Net fuel saved (t)": J.fuel_saved_t.round(0), "CO2 avoided (t)": J.co2_saved_t.round(0),
+    "CO2 avoided, 95% low (t)": J.co2_lo.round(0), "CO2 avoided, 95% high (t)": J.co2_hi.round(0),
+    "Fuel cost saved ($)": J.fuel_cost_saved_usd.round(0), "CO2 avoided valued at $51/t ($)": J.scc51_usd.round(0),
+    "CO2 avoided valued at $190/t ($)": J.scc190_usd.round(0),
+    "Excess fuel burned while waiting in the study region (t)": J.excess_waiting_fuel_t.round(0),
+    "Excess waiting fuel, 95% low (t)": J.excess_waiting_fuel_lo.round(0),
+    "Excess waiting fuel, 95% high (t)": J.excess_waiting_fuel_hi.round(0)})
 
 for n, T in [(2, T2), (3, T3), (4, T4)]:
     T.to_csv(os.path.join(TAB, f"supp_table{n}.csv"), index=False)
@@ -76,12 +109,19 @@ TITLES = {
     3: ("Supplementary Table 3 | Pooled changes by zone, measure, period and cyclone class.",
         "Change from the no-cyclone normal, pooled over events (observed ÷ expected − 1), with 95% intervals from resampling cyclones. "
         "Study-region rows are the values in Fig. 1; zone rows are the values in Fig. 2 and Extended Data Fig. 5, each zone against its own all-ship normal. "
-        "Zone-level values are not available for the whole event."),
+        "Zone-level values are not available for the whole event. Rows after the main analysis repeat the study-region and zone "
+        "results (CO2 and ship-hours) under the robustness runs named in the first column (Methods; Extended Data Fig. 1b)."),
     4: ("Supplementary Table 4 | Recovery arrival-management savings under alternative assumptions.",
         "A queued ship that would sail an approach of T hours and then wait W hours instead sails the same distance in T + W hours (Methods 4.6). "
         "\"All excess waiting\" removes each ship's full excess wait. Intervals come from resampling cyclones. "
         "The central case in the text is 10 days after reopening, hurricanes, T = 72 h, W = 24 h, $650 per tonne."),
 }
+if "relocated_hotel_fuel_t" not in J:
+    TITLES[4] = (TITLES[4][0], TITLES[4][1].replace("hours (Methods 4.6). ", "hours (Methods 4.6). "
+        "Main-engine fuel on the approach follows the GHG4 load curve with the 2% load floor, from the class's normal open-water "
+        "load at the port; the hours moved from waiting to the approach burn generator and boiler fuel at sea-mode power. "
+        "Net fuel saved = main-engine saving − added generator and boiler fuel. The excess fuel burned while waiting inside "
+        "the study region is part of the emission inventory and is listed apart, not as a saving. "))
 FMT = {2: {}, 3: {"Change from normal": "+0.0%;-0.0%;0.0%", "95% interval, low": "+0.0%;-0.0%;0.0%", "95% interval, high": "+0.0%;-0.0%;0.0%",
                   "Zone share of normal study-region CO2": "0.0%"}, 4: {}}
 wb = Workbook(); wb.remove(wb.active)

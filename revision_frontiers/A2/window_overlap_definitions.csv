@@ -1,0 +1,5 @@
+definition,events_flagged,hurricanes_flagged,hurricane_storm_co2_ratio_all,hurricane_storm_co2_ratio_unflagged
+"other events of the port (eye <= 200 km, >= 34 kt), storm window inside (used)",68,15,0.4695103743033432,0.4767238576897208
+"other events of the port, storm window overlapping",70,15,0.4695103743033432,0.4767238576897208
+"other cyclones within 250 km, storm window inside",85,17,0.4695103743033432,0.4830267205006099
+"any other cyclone within 500 km, storm window inside",131,32,0.4695103743033432,0.45045217741247656

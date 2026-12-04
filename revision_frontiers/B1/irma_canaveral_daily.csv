@@ -1,0 +1,1356 @@
+year_role,year,day,date,vessels,zone,n_messages,n_vessels_or_mmsi,hours,unobserved_h_cap24,n_gaps
+event year,2017,09-05,2017-09-05,AIS group: fishing,anchorage,8,1,0.2,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: fishing,channel,95,2,2.73611,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: fishing,offshore,1170,6,73.0267,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: fishing,port,642,2,37.6136,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: model,anchorage,306,3,14.7114,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: model,channel,807,7,16.3775,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: model,offshore,2263,24,102.232,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: model,port,4924,9,159.917,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: other,anchorage,4,1,0.0891667,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: other,channel,1811,4,40.1297,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: other,port,4472,9,186.032,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: pleasure,anchorage,1,1,0.025,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: pleasure,channel,1787,16,135.468,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: pleasure,offshore,822,14,87.2458,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: pleasure,port,438,4,31.7672,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: tug,anchorage,177,1,3.66028,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: tug,channel,1124,5,22.4858,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: tug,offshore,842,5,36.7625,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: tug,port,3054,5,91.4606,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: unknown,anchorage,16,1,0.375,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: unknown,channel,629,6,13.4469,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: unknown,offshore,325,4,53.8928,0.0,0
+event year,2017,09-05,2017-09-05,AIS group: unknown,port,1163,3,37.0922,0.0,0
+event year,2017,09-05,2017-09-05,ships in the fuel model,anchorage,306,3,14.7114,0.0,0
+event year,2017,09-05,2017-09-05,ships in the fuel model,channel,807,7,16.3803,0.0,0
+event year,2017,09-05,2017-09-05,ships in the fuel model,offshore,2263,24,100.157,24.0,1
+event year,2017,09-05,2017-09-05,ships in the fuel model,port,4924,9,159.938,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: fishing,channel,247,3,9.79972,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: fishing,offshore,563,7,51.7719,22.9619,3
+event year,2017,09-06,2017-09-06,AIS group: fishing,port,723,4,53.3161,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: model,anchorage,9,3,0.178333,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: model,channel,808,9,19.4236,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: model,offshore,4724,29,184.139,7.90833,1
+event year,2017,09-06,2017-09-06,AIS group: model,port,4383,7,133.642,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: other,anchorage,16,1,0.313056,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: other,channel,1469,9,33.0761,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: other,offshore,1668,6,51.9892,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: other,port,4641,10,166.777,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: pleasure,channel,996,17,124.809,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: pleasure,offshore,762,13,70.8144,6.43556,1
+event year,2017,09-06,2017-09-06,AIS group: pleasure,port,943,6,60.6439,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: towboat,channel,417,1,8.41583,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: towboat,port,76,1,1.54722,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: tug,anchorage,114,1,2.31333,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: tug,channel,1060,6,21.3892,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: tug,offshore,1094,6,48.7092,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: tug,port,3670,5,101.344,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: unknown,anchorage,4,3,0.0908333,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: unknown,channel,1171,8,54.2192,7.15861,1
+event year,2017,09-06,2017-09-06,AIS group: unknown,offshore,1002,8,68.6797,0.0,0
+event year,2017,09-06,2017-09-06,AIS group: unknown,port,1603,6,57.2656,0.0,0
+event year,2017,09-06,2017-09-06,ships in the fuel model,anchorage,9,3,0.178333,0.0,0
+event year,2017,09-06,2017-09-06,ships in the fuel model,channel,808,9,19.4258,0.0,0
+event year,2017,09-06,2017-09-06,ships in the fuel model,offshore,4724,29,180.279,35.5025,3
+event year,2017,09-06,2017-09-06,ships in the fuel model,port,4383,7,133.65,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: fishing,channel,331,3,11.11,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: fishing,offshore,12,4,13.5619,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: fishing,port,477,2,39.4547,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: model,anchorage,10,4,0.196111,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: model,channel,1291,10,25.6506,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: model,offshore,2678,27,107.722,27.3517,3
+event year,2017,09-07,2017-09-07,AIS group: model,port,932,7,52.3653,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: other,anchorage,8,1,0.155556,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: other,channel,1221,6,31.4208,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: other,offshore,459,3,15.2958,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: other,port,3593,9,134.623,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: pleasure,channel,1188,14,135.908,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: pleasure,offshore,836,12,65.13,16.1472,2
+event year,2017,09-07,2017-09-07,AIS group: pleasure,port,869,6,57.2881,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: towboat,channel,1152,1,23.9989,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: tug,channel,152,4,3.00139,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: tug,offshore,134,1,3.66361,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: tug,port,3748,4,93.2003,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: unknown,channel,710,5,20.0922,0.0,0
+event year,2017,09-07,2017-09-07,AIS group: unknown,offshore,140,5,55.7406,7.55806,1
+event year,2017,09-07,2017-09-07,AIS group: unknown,port,1335,4,38.39,0.0,0
+event year,2017,09-07,2017-09-07,ships in the fuel model,anchorage,10,4,0.196111,0.0,0
+event year,2017,09-07,2017-09-07,ships in the fuel model,channel,1291,10,25.6522,0.0,0
+event year,2017,09-07,2017-09-07,ships in the fuel model,offshore,2678,27,104.664,56.1022,5
+event year,2017,09-07,2017-09-07,ships in the fuel model,port,932,7,52.3653,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: fishing,channel,477,2,30.0608,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: model,channel,145,3,2.76806,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: model,offshore,1190,17,64.7192,42.6089,4
+event year,2017,09-08,2017-09-08,AIS group: other,channel,107,2,2.21667,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: other,offshore,128,1,3.97722,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: other,port,4216,6,134.19,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: pleasure,channel,1058,6,101.068,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: pleasure,offshore,164,3,33.6525,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: pleasure,port,473,1,23.9589,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: towboat,channel,1185,1,23.9994,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: tug,channel,100,4,2.04833,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: tug,port,3866,4,93.7033,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: unknown,channel,114,2,5.38556,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: unknown,offshore,42,2,29.2075,0.0,0
+event year,2017,09-08,2017-09-08,AIS group: unknown,port,1195,2,31.3914,0.0,0
+event year,2017,09-08,2017-09-08,ships in the fuel model,channel,145,3,2.76806,0.0,0
+event year,2017,09-08,2017-09-08,ships in the fuel model,offshore,1190,17,65.15,42.6089,4
+event year,2017,09-09,2017-09-09,AIS group: fishing,channel,456,1,23.9856,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: model,offshore,13,1,4.94833,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: other,channel,15,1,0.292222,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: other,port,3375,5,106.976,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: pleasure,channel,1472,4,95.8717,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: pleasure,offshore,372,4,52.7783,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: pleasure,port,468,1,23.9594,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: towboat,channel,1180,1,23.9994,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: tug,channel,16,1,0.338611,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: tug,port,3954,4,95.6403,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: unknown,channel,14,1,0.279167,0.0,0
+event year,2017,09-09,2017-09-09,AIS group: unknown,port,1156,2,26.6628,0.0,0
+event year,2017,09-09,2017-09-09,ships in the fuel model,offshore,13,1,4.94833,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: fishing,channel,427,1,23.9856,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: other,port,3621,5,119.856,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: pleasure,channel,1168,6,105.773,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: pleasure,offshore,282,2,41.6233,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: pleasure,port,472,1,23.9592,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: towboat,channel,1176,1,23.9989,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: tug,channel,4,1,0.0891667,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: tug,port,3975,4,95.8706,0.0,0
+event year,2017,09-10,2017-09-10,AIS group: unknown,port,1181,2,33.8253,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: fishing,channel,439,1,23.9856,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: other,port,2772,4,89.8561,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: pleasure,channel,1465,6,104.001,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: pleasure,offshore,318,2,34.4567,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: pleasure,port,464,2,28.6014,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: towboat,channel,1150,1,23.9992,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: tug,channel,4,1,0.0808333,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: tug,port,3899,4,95.88,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: unknown,channel,42,1,1.03222,0.0,0
+event year,2017,09-11,2017-09-11,AIS group: unknown,port,1169,3,48.1403,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: fishing,channel,540,2,26.4569,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: fishing,offshore,62,1,2.29806,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: model,channel,94,1,1.87583,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: model,offshore,1292,15,54.0603,10.8583,1
+event year,2017,09-12,2017-09-12,AIS group: model,port,92,1,4.44028,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: other,channel,80,3,2.59139,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: other,offshore,123,1,2.52778,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: other,port,2793,4,74.5722,12.6586,1
+event year,2017,09-12,2017-09-12,AIS group: pleasure,channel,1612,7,105.74,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: pleasure,offshore,588,2,47.9097,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: pleasure,port,458,1,23.9594,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: towboat,channel,1201,1,23.9811,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: tug,channel,170,3,3.32667,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: tug,port,3829,4,91.3539,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: unknown,channel,93,2,2.21083,0.0,0
+event year,2017,09-12,2017-09-12,AIS group: unknown,port,1150,3,40.1564,0.0,0
+event year,2017,09-12,2017-09-12,ships in the fuel model,channel,94,1,1.87583,0.0,0
+event year,2017,09-12,2017-09-12,ships in the fuel model,offshore,1292,15,54.1961,10.8583,1
+event year,2017,09-12,2017-09-12,ships in the fuel model,port,92,1,4.45889,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: fishing,channel,533,2,20.5781,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: fishing,offshore,135,1,3.72972,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: fishing,port,138,1,7.29528,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: model,anchorage,26,2,0.519444,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: model,channel,1053,6,33.9111,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: model,offshore,5263,23,141.502,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: model,port,904,3,46.9989,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: other,channel,72,3,9.20556,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: other,port,3204,6,87.3969,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: pleasure,channel,1491,5,105.206,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: pleasure,offshore,278,4,54.1522,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: pleasure,port,447,1,23.9583,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: towboat,channel,1196,1,23.9992,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: tug,channel,141,3,2.59639,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: tug,offshore,1242,3,27.4389,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: tug,port,3987,4,95.1269,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: unknown,channel,514,4,11.1719,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: unknown,offshore,50,2,5.00833,0.0,0
+event year,2017,09-13,2017-09-13,AIS group: unknown,port,738,3,38.565,0.0,0
+event year,2017,09-13,2017-09-13,ships in the fuel model,anchorage,26,2,0.519444,0.0,0
+event year,2017,09-13,2017-09-13,ships in the fuel model,channel,1053,6,33.9678,0.0,0
+event year,2017,09-13,2017-09-13,ships in the fuel model,offshore,5263,23,141.734,0.0,0
+event year,2017,09-13,2017-09-13,ships in the fuel model,port,904,3,47.0675,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: fishing,channel,99,1,1.93056,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: fishing,offshore,196,2,6.92306,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: fishing,port,227,1,15.3883,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: model,anchorage,17,3,0.329722,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: model,channel,2332,12,73.4886,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: model,offshore,8695,45,235.218,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: model,port,1618,7,67.6542,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: other,channel,503,4,13.3317,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: other,offshore,245,1,6.43139,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: other,port,1977,5,79.12,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: pleasure,anchorage,1,1,0.0172222,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: pleasure,channel,1990,12,125.604,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: pleasure,offshore,752,6,63.9356,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: pleasure,port,563,3,33.4989,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: towboat,channel,1131,1,22.3664,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: towboat,port,27,1,0.527778,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: tug,anchorage,1,1,0.0197222,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: tug,channel,998,6,19.0017,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: tug,offshore,2367,6,52.0869,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: tug,port,3827,4,90.6233,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: unknown,anchorage,2,2,0.0441667,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: unknown,channel,652,6,19.8711,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: unknown,offshore,513,7,27.5525,0.0,0
+event year,2017,09-14,2017-09-14,AIS group: unknown,port,1241,4,40.8536,0.0,0
+event year,2017,09-14,2017-09-14,ships in the fuel model,anchorage,17,3,0.329722,0.0,0
+event year,2017,09-14,2017-09-14,ships in the fuel model,channel,2332,12,73.5089,0.0,0
+event year,2017,09-14,2017-09-14,ships in the fuel model,offshore,8694,45,231.154,6.27222,1
+event year,2017,09-14,2017-09-14,ships in the fuel model,port,1618,7,98.1792,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: fishing,anchorage,4,1,0.0780556,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: fishing,channel,30,1,0.584444,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: fishing,port,627,1,12.2144,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: model,anchorage,47,7,1.93278,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: model,channel,1639,12,41.4842,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: model,offshore,9085,44,228.162,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: model,port,4087,9,132.015,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: other,anchorage,8,1,0.155,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: other,channel,810,5,16.4611,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: other,offshore,475,3,14.7069,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: other,port,1832,5,65.9825,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: pleasure,anchorage,1,1,0.0241667,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: pleasure,channel,2057,13,141.95,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: pleasure,offshore,763,9,71.4322,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: pleasure,port,778,5,53.1319,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: towboat,channel,1219,1,23.9981,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: tug,channel,1232,8,23.7392,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: tug,offshore,1025,6,24.0239,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: tug,port,4256,5,97.9556,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: unknown,anchorage,7,3,0.149722,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: unknown,channel,709,8,23.1156,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: unknown,offshore,537,4,40.9883,0.0,0
+event year,2017,09-15,2017-09-15,AIS group: unknown,port,1331,4,42.095,0.0,0
+event year,2017,09-15,2017-09-15,ships in the fuel model,anchorage,47,7,1.93278,0.0,0
+event year,2017,09-15,2017-09-15,ships in the fuel model,channel,1639,12,41.4847,0.0,0
+event year,2017,09-15,2017-09-15,ships in the fuel model,offshore,9085,44,225.195,0.0,0
+event year,2017,09-15,2017-09-15,ships in the fuel model,port,4087,9,152.728,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: fishing,offshore,246,3,34.04,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: model,anchorage,3,1,0.0541667,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: model,channel,426,3,8.09806,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: model,offshore,5120,37,176.767,20.4803,2
+baseline year,2015,09-05,2015-09-05,AIS group: model,port,874,3,42.1597,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: other,channel,40,3,1.20472,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: other,offshore,167,2,16.6611,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: other,port,3766,5,104.603,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: pleasure,channel,674,4,58.1772,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: pleasure,offshore,627,7,75.575,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: pleasure,port,874,4,60.3364,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: tug,channel,75,2,1.43167,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: tug,offshore,793,5,24.1556,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: tug,port,2408,2,46.5861,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: unknown,anchorage,2,1,0.0580556,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: unknown,channel,147,3,4.19167,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: unknown,offshore,257,4,39.6356,0.0,0
+baseline year,2015,09-05,2015-09-05,AIS group: unknown,port,73,2,8.00694,0.0,0
+baseline year,2015,09-05,2015-09-05,ships in the fuel model,anchorage,3,1,0.0541667,0.0,0
+baseline year,2015,09-05,2015-09-05,ships in the fuel model,channel,426,3,8.09806,0.0,0
+baseline year,2015,09-05,2015-09-05,ships in the fuel model,offshore,5120,37,178.639,44.4803,3
+baseline year,2015,09-05,2015-09-05,ships in the fuel model,port,874,3,42.1597,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: fishing,offshore,20,2,13.9519,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: model,anchorage,4,2,0.0808333,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: model,channel,840,6,16.0678,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: model,offshore,3503,28,145.442,8.855,1
+baseline year,2015,09-06,2015-09-06,AIS group: model,port,795,4,37.6072,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: other,channel,93,1,1.63111,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: other,offshore,25,1,1.2225,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: other,port,3423,5,96.1939,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: pleasure,channel,1089,8,82.4417,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: pleasure,offshore,902,9,73.6697,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: pleasure,port,1031,4,56.5561,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: tug,anchorage,5,1,0.0941667,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: tug,channel,718,3,14.1253,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: tug,offshore,436,4,19.7878,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: tug,port,2809,3,67.175,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: unknown,anchorage,1,1,0.0252778,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: unknown,channel,317,4,11.1611,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: unknown,offshore,352,5,47.2653,0.0,0
+baseline year,2015,09-06,2015-09-06,AIS group: unknown,port,264,2,24.1644,0.0,0
+baseline year,2015,09-06,2015-09-06,ships in the fuel model,anchorage,4,2,0.0808333,0.0,0
+baseline year,2015,09-06,2015-09-06,ships in the fuel model,channel,840,6,16.0678,0.0,0
+baseline year,2015,09-06,2015-09-06,ships in the fuel model,offshore,3503,28,140.482,8.855,1
+baseline year,2015,09-06,2015-09-06,ships in the fuel model,port,795,4,37.6364,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: fishing,offshore,41,2,4.80389,32.5361,2
+baseline year,2015,09-07,2015-09-07,AIS group: model,anchorage,3,2,0.0536111,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: model,channel,498,4,9.3925,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: model,offshore,5134,35,160.236,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: model,port,806,4,40.5133,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: other,channel,405,2,7.93139,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: other,offshore,505,2,19.0292,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: other,offshore_hold,2,1,0.0747222,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: other,port,4167,6,100.867,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: pleasure,anchorage,1,1,0.0244444,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: pleasure,channel,682,7,82.2864,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: pleasure,offshore,308,9,51.975,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: pleasure,port,1074,5,63.3478,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: tug,channel,26,2,0.502778,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: tug,offshore,148,2,10.0836,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: tug,port,2893,3,71.16,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: unknown,channel,331,3,8.71056,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: unknown,offshore,512,3,37.7158,0.0,0
+baseline year,2015,09-07,2015-09-07,AIS group: unknown,port,297,3,24.09,0.0,0
+baseline year,2015,09-07,2015-09-07,ships in the fuel model,anchorage,3,2,0.0536111,0.0,0
+baseline year,2015,09-07,2015-09-07,ships in the fuel model,channel,498,4,9.3925,0.0,0
+baseline year,2015,09-07,2015-09-07,ships in the fuel model,offshore,5133,35,157.253,10.9475,1
+baseline year,2015,09-07,2015-09-07,ships in the fuel model,port,806,4,40.5442,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: fishing,offshore,120,3,43.0761,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: model,anchorage,2,1,0.0363889,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: model,channel,245,3,4.73472,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: model,offshore,4588,27,144.54,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: model,port,1083,2,22.0636,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: other,channel,27,1,0.534444,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: other,port,4073,4,95.4531,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: pleasure,channel,943,7,78.8042,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: pleasure,offshore,424,7,48.6939,6.01028,1
+baseline year,2015,09-08,2015-09-08,AIS group: pleasure,port,855,3,54.4356,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: tug,anchorage,14,2,0.268333,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: tug,channel,380,4,7.39444,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: tug,offshore,1515,4,34.52,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: tug,port,3640,4,81.3725,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: unknown,anchorage,2,1,0.0419444,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: unknown,channel,121,2,3.0475,0.0,0
+baseline year,2015,09-08,2015-09-08,AIS group: unknown,offshore,201,2,30.6825,6.20806,1
+baseline year,2015,09-08,2015-09-08,AIS group: unknown,port,291,2,25.3875,0.0,0
+baseline year,2015,09-08,2015-09-08,ships in the fuel model,anchorage,2,1,0.0363889,0.0,0
+baseline year,2015,09-08,2015-09-08,ships in the fuel model,channel,245,3,4.73472,0.0,0
+baseline year,2015,09-08,2015-09-08,ships in the fuel model,offshore,4588,27,141.774,0.0,0
+baseline year,2015,09-08,2015-09-08,ships in the fuel model,port,1083,2,22.0656,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: fishing,offshore,712,3,60.8214,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: model,anchorage,5,1,0.095,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: model,channel,295,2,5.72028,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: model,offshore,5787,27,154.949,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: model,port,1721,3,47.2222,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: other,channel,33,1,0.656111,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: other,port,4029,4,94.2581,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: pleasure,channel,911,6,58.0097,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: pleasure,offshore,858,10,68.5228,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: pleasure,port,840,3,61.4689,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: tug,channel,420,4,8.10556,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: tug,offshore,1656,6,41.4814,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: tug,port,3613,3,70.3522,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: unknown,channel,357,4,8.46972,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: unknown,offshore,328,4,25.2561,0.0,0
+baseline year,2015,09-09,2015-09-09,AIS group: unknown,port,336,4,26.7756,0.0,0
+baseline year,2015,09-09,2015-09-09,ships in the fuel model,anchorage,5,1,0.095,0.0,0
+baseline year,2015,09-09,2015-09-09,ships in the fuel model,channel,295,2,5.72028,0.0,0
+baseline year,2015,09-09,2015-09-09,ships in the fuel model,offshore,5787,27,151.953,0.0,0
+baseline year,2015,09-09,2015-09-09,ships in the fuel model,port,1721,3,47.2261,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: fishing,offshore,161,2,28.4939,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: model,channel,295,2,5.70806,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: model,offshore,5656,29,180.334,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: model,port,1859,3,57.9042,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: other,offshore,116,1,12.2831,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: other,port,3862,5,99.0386,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: pleasure,anchorage,7,1,0.158056,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: pleasure,channel,714,4,42.5153,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: pleasure,offshore,313,3,14.0703,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: pleasure,port,898,4,57.1881,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: tug,anchorage,7,1,0.130278,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: tug,channel,802,5,15.9186,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: tug,offshore,1816,6,41.2314,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: tug,port,2424,3,47.9394,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: unknown,anchorage,3,1,0.0586111,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: unknown,channel,106,2,2.46444,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: unknown,offshore,194,5,19.7444,0.0,0
+baseline year,2015,09-10,2015-09-10,AIS group: unknown,port,231,2,24.2842,0.0,0
+baseline year,2015,09-10,2015-09-10,ships in the fuel model,channel,295,2,5.70806,0.0,0
+baseline year,2015,09-10,2015-09-10,ships in the fuel model,offshore,5644,29,177.632,0.0,0
+baseline year,2015,09-10,2015-09-10,ships in the fuel model,port,1859,3,57.91,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: fishing,offshore,171,3,30.4719,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: model,channel,1010,7,19.4914,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: model,offshore,7077,32,207.623,9.22417,1
+baseline year,2015,09-11,2015-09-11,AIS group: model,port,1330,5,49.6397,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: other,channel,24,1,0.458611,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: other,port,3994,5,101.886,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: pleasure,channel,1013,7,58.585,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: pleasure,offshore,128,7,32.9594,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: pleasure,port,889,3,48.0683,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: tug,channel,196,3,4.38556,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: tug,offshore,1042,4,33.5319,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: tug,port,2479,2,47.9722,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: unknown,channel,170,2,4.7,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: unknown,offshore,110,2,24.1142,0.0,0
+baseline year,2015,09-11,2015-09-11,AIS group: unknown,port,304,3,24.6806,0.0,0
+baseline year,2015,09-11,2015-09-11,ships in the fuel model,channel,1010,7,19.4914,0.0,0
+baseline year,2015,09-11,2015-09-11,ships in the fuel model,offshore,7075,32,208.274,9.22417,1
+baseline year,2015,09-11,2015-09-11,ships in the fuel model,port,1330,5,49.6397,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: fishing,offshore,124,2,31.4453,15.4619,1
+baseline year,2015,09-12,2015-09-12,AIS group: model,anchorage,1,1,0.0183333,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: model,channel,675,5,13.2792,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: model,offshore,5947,28,165.698,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: model,port,446,2,21.0075,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: other,channel,53,2,1.20194,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: other,offshore,140,2,5.20778,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: other,port,3893,5,101.282,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: pleasure,channel,297,5,21.0681,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: pleasure,offshore,504,7,48.2494,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: pleasure,port,877,2,47.9278,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: tug,anchorage,7,1,0.136667,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: tug,channel,533,4,10.485,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: tug,offshore,1927,7,52.0889,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: tug,port,2698,3,62.1006,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: unknown,channel,81,1,2.42222,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: unknown,offshore,316,3,42.6717,0.0,0
+baseline year,2015,09-12,2015-09-12,AIS group: unknown,port,289,2,24.0092,0.0,0
+baseline year,2015,09-12,2015-09-12,ships in the fuel model,anchorage,1,1,0.0183333,0.0,0
+baseline year,2015,09-12,2015-09-12,ships in the fuel model,channel,675,5,13.2792,0.0,0
+baseline year,2015,09-12,2015-09-12,ships in the fuel model,offshore,5947,28,150.766,46.8183,3
+baseline year,2015,09-12,2015-09-12,ships in the fuel model,port,446,2,21.0075,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: cargo or tanker not in model,channel,160,1,3.15917,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: cargo or tanker not in model,offshore,256,1,6.55861,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: cargo or tanker not in model,port,397,1,7.78056,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: fishing,anchorage,12,1,0.290556,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: fishing,channel,105,1,2.44861,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: fishing,offshore,502,2,37.0033,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: fishing,port,132,1,7.01139,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: model,anchorage,3,2,0.0575,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: model,channel,532,4,10.2992,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: model,offshore,4615,26,135.453,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: model,port,842,3,32.0017,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: other,anchorage,60,1,1.155,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: other,channel,608,2,16.2025,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: other,offshore,45,1,2.76694,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: other,port,3920,5,96.2375,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: pleasure,channel,718,7,51.5594,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: pleasure,offshore,1225,7,70.2144,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: pleasure,port,863,3,53.2858,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: tug,channel,180,5,3.56944,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: tug,offshore,1505,4,40.2683,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: tug,port,2877,3,70.8233,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: unknown,channel,116,2,2.94194,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: unknown,offshore,368,6,52.0372,0.0,0
+baseline year,2015,09-13,2015-09-13,AIS group: unknown,port,334,2,24.1747,0.0,0
+baseline year,2015,09-13,2015-09-13,ships in the fuel model,anchorage,3,2,0.0575,0.0,0
+baseline year,2015,09-13,2015-09-13,ships in the fuel model,channel,532,4,10.2992,0.0,0
+baseline year,2015,09-13,2015-09-13,ships in the fuel model,offshore,4615,26,135.433,0.0,0
+baseline year,2015,09-13,2015-09-13,ships in the fuel model,port,842,3,32.01,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: cargo or tanker not in model,anchorage,12,1,0.23,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: cargo or tanker not in model,channel,59,1,1.12861,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: cargo or tanker not in model,port,1100,1,21.78,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: fishing,channel,89,1,2.23972,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: fishing,offshore,29,2,4.66333,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: fishing,port,363,1,21.2917,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: model,anchorage,1,1,0.0191667,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: model,channel,455,5,8.70944,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: model,offshore,2187,24,135.338,6.06111,1
+baseline year,2015,09-14,2015-09-14,AIS group: model,port,716,3,36.8569,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: other,channel,1,1,0.0194444,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: other,port,4928,5,117.267,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: pleasure,channel,529,5,34.8614,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: pleasure,offshore,580,5,32.3936,13.3753,1
+baseline year,2015,09-14,2015-09-14,AIS group: pleasure,port,882,3,50.1311,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: tug,channel,670,2,21.4303,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: tug,offshore,570,3,31.1808,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: tug,port,2813,3,69.4922,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: unknown,anchorage,2,1,0.0422222,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: unknown,channel,186,3,10.7658,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: unknown,offshore,143,4,17.3556,0.0,0
+baseline year,2015,09-14,2015-09-14,AIS group: unknown,port,298,2,24.0342,0.0,0
+baseline year,2015,09-14,2015-09-14,ships in the fuel model,anchorage,1,1,0.0191667,0.0,0
+baseline year,2015,09-14,2015-09-14,ships in the fuel model,channel,453,5,8.70944,0.0,0
+baseline year,2015,09-14,2015-09-14,ships in the fuel model,offshore,2186,24,129.557,6.06111,1
+baseline year,2015,09-14,2015-09-14,ships in the fuel model,port,716,3,36.8842,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: cargo or tanker not in model,port,1219,1,23.9975,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: fishing,offshore,44,2,11.1522,18.0203,2
+baseline year,2015,09-15,2015-09-15,AIS group: model,channel,150,2,2.92528,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: model,offshore,2716,19,92.3911,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: model,port,75,1,3.25194,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: other,anchorage,10,1,0.191667,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: other,channel,619,3,14.4144,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: other,offshore,144,2,3.18639,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: other,port,3736,6,94.7247,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: pleasure,anchorage,1,1,0.0247222,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: pleasure,channel,1007,10,35.6853,10.1417,1
+baseline year,2015,09-15,2015-09-15,AIS group: pleasure,offshore,474,8,41.1911,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: pleasure,port,999,5,68.0964,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: tug,anchorage,15,2,0.291111,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: tug,channel,871,5,17.3078,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: tug,offshore,742,3,20.075,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: tug,port,2895,4,72.5747,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: unknown,channel,80,3,3.01528,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: unknown,offshore,43,4,14.4392,0.0,0
+baseline year,2015,09-15,2015-09-15,AIS group: unknown,port,279,2,23.8406,0.0,0
+baseline year,2015,09-15,2015-09-15,ships in the fuel model,channel,150,2,2.92528,0.0,0
+baseline year,2015,09-15,2015-09-15,ships in the fuel model,offshore,2716,19,94.7414,0.0,0
+baseline year,2015,09-15,2015-09-15,ships in the fuel model,port,75,1,3.25194,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: fishing,offshore,42,2,32.6547,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: model,anchorage,28,3,0.742222,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: model,channel,842,6,19.8692,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: model,offshore,3592,23,147.154,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: model,port,1772,5,72.6542,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: other,anchorage,13,1,0.330278,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: other,channel,401,2,9.42972,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: other,port,78,2,9.46417,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: pleasure,anchorage,1,1,0.025,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: pleasure,channel,2542,12,148.647,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: pleasure,offshore,1996,11,132.26,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: pleasure,port,1967,5,119.777,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: towboat,channel,432,1,10.4083,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: towboat,offshore,338,1,13.5897,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: towboat,port,1393,2,47.9658,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: tug,channel,920,7,38.4983,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: tug,offshore,841,4,27.3844,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: tug,port,1396,2,45.2475,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: unknown,channel,872,5,21.6875,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: unknown,offshore,1591,7,45.3347,0.0,0
+baseline year,2018,09-05,2018-09-05,AIS group: unknown,port,1243,2,32.4925,0.0,0
+baseline year,2018,09-05,2018-09-05,ships in the fuel model,anchorage,28,3,0.742222,0.0,0
+baseline year,2018,09-05,2018-09-05,ships in the fuel model,channel,842,6,19.8692,0.0,0
+baseline year,2018,09-05,2018-09-05,ships in the fuel model,offshore,3592,23,138.348,0.0,0
+baseline year,2018,09-05,2018-09-05,ships in the fuel model,port,1772,5,79.9139,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: fishing,offshore,146,3,28.1011,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: model,anchorage,11,3,0.29,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: model,channel,324,4,7.81083,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: model,offshore,4132,28,153.074,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: model,port,1538,6,80.8694,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: other,anchorage,24,2,0.508889,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: other,channel,743,4,19.7167,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: other,offshore,70,1,10.6578,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: other,port,108,2,5.88139,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: pleasure,channel,2375,13,140.662,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: pleasure,offshore,1734,12,119.218,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: pleasure,port,2004,8,129.965,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: towboat,channel,27,1,0.556389,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: towboat,offshore,611,1,23.9928,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: towboat,port,1364,2,46.9589,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: tug,channel,1324,6,45.1056,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: tug,offshore,993,4,32.3725,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: tug,port,1304,2,43.7697,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: unknown,anchorage,446,3,23.3067,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: unknown,channel,1070,6,26.3931,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: unknown,offshore,1511,5,48.2217,0.0,0
+baseline year,2018,09-06,2018-09-06,AIS group: unknown,port,1686,4,59.3719,0.0,0
+baseline year,2018,09-06,2018-09-06,ships in the fuel model,anchorage,11,3,0.29,0.0,0
+baseline year,2018,09-06,2018-09-06,ships in the fuel model,channel,324,4,7.81083,0.0,0
+baseline year,2018,09-06,2018-09-06,ships in the fuel model,offshore,4132,28,147.671,6.34722,1
+baseline year,2018,09-06,2018-09-06,ships in the fuel model,port,1538,6,80.9511,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: fishing,offshore,378,3,36.9217,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: model,anchorage,1,1,0.0194444,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: model,channel,673,7,19.9706,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: model,offshore,3959,25,123.718,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: model,port,1778,6,94.955,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: other,anchorage,22,3,0.588889,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: other,channel,564,3,15.2636,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: other,offshore,217,2,10.7139,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: other,port,45,3,3.16444,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: pleasure,anchorage,31,3,0.775278,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: pleasure,channel,2694,17,160.686,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: pleasure,offshore,2110,15,135.731,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: pleasure,port,2532,13,169.657,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: towboat,anchorage,5,1,0.141667,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: towboat,channel,148,2,3.73056,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: towboat,offshore,826,2,28.2953,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: towboat,port,1825,3,58.82,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: tug,channel,907,3,34.4478,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: tug,offshore,1540,5,56.1197,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: tug,port,1409,2,47.9814,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: unknown,anchorage,449,1,23.9928,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: unknown,channel,37,2,0.9825,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: unknown,offshore,1336,6,57.8631,0.0,0
+baseline year,2018,09-07,2018-09-07,AIS group: unknown,port,962,2,27.0858,0.0,0
+baseline year,2018,09-07,2018-09-07,ships in the fuel model,anchorage,1,1,0.0194444,0.0,0
+baseline year,2018,09-07,2018-09-07,ships in the fuel model,channel,673,7,16.9706,0.0,0
+baseline year,2018,09-07,2018-09-07,ships in the fuel model,offshore,3959,25,124.447,6.02778,1
+baseline year,2018,09-07,2018-09-07,ships in the fuel model,port,1778,6,94.9975,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: fishing,offshore,239,2,28.1533,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: model,anchorage,1,1,0.0247222,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: model,channel,630,5,16.9097,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: model,offshore,3129,30,148.259,13.0697,2
+baseline year,2018,09-08,2018-09-08,AIS group: model,port,1928,7,102.366,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: other,anchorage,6,1,0.113889,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: other,channel,577,4,14.7456,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: other,offshore,447,1,13.4675,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: other,port,168,4,29.3328,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: pleasure,anchorage,5,3,0.116944,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: pleasure,channel,3077,20,161.066,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: pleasure,offshore,1846,20,134.526,8.14306,1
+baseline year,2018,09-08,2018-09-08,AIS group: pleasure,port,2579,8,157.682,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: towboat,channel,474,2,12.3319,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: towboat,offshore,925,2,28.1369,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: towboat,port,1565,3,53.2206,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: tug,channel,978,4,37.9175,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: tug,offshore,781,4,26.205,7.48972,1
+baseline year,2018,09-08,2018-09-08,AIS group: tug,port,1284,2,44.2442,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: unknown,anchorage,110,1,5.48056,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: unknown,channel,501,3,12.8189,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: unknown,offshore,743,2,23.9994,0.0,0
+baseline year,2018,09-08,2018-09-08,AIS group: unknown,port,1349,4,46.8394,0.0,0
+baseline year,2018,09-08,2018-09-08,ships in the fuel model,anchorage,1,1,0.0247222,0.0,0
+baseline year,2018,09-08,2018-09-08,ships in the fuel model,channel,629,5,16.8919,0.0,0
+baseline year,2018,09-08,2018-09-08,ships in the fuel model,offshore,3129,30,139.4,44.6361,4
+baseline year,2018,09-08,2018-09-08,ships in the fuel model,port,1928,7,102.441,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: fishing,channel,37,1,1.52472,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: fishing,offshore,281,3,29.5319,10.1758,1
+baseline year,2018,09-09,2018-09-09,AIS group: model,anchorage,3,2,0.0736111,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: model,channel,670,6,19.1425,7.33056,1
+baseline year,2018,09-09,2018-09-09,AIS group: model,offshore,3808,33,181.491,20.2078,3
+baseline year,2018,09-09,2018-09-09,AIS group: model,port,633,6,60.2414,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: other,channel,262,2,9.97,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: other,port,1,1,0.0194444,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: pleasure,anchorage,2,1,0.0413889,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: pleasure,channel,1105,9,79.0911,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: pleasure,offshore,886,11,76.2328,6.14389,1
+baseline year,2018,09-09,2018-09-09,AIS group: pleasure,port,1475,7,104.239,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: towboat,channel,8,1,0.328333,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: towboat,offshore,468,1,15.4506,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: towboat,port,669,2,27.0508,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: tug,anchorage,2,1,0.0375,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: tug,channel,325,2,17.9369,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: tug,offshore,101,3,12.2578,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: tug,port,890,3,43.2497,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: unknown,channel,322,4,14.615,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: unknown,offshore,683,4,36.1131,0.0,0
+baseline year,2018,09-09,2018-09-09,AIS group: unknown,port,788,4,35.9925,0.0,0
+baseline year,2018,09-09,2018-09-09,ships in the fuel model,anchorage,3,2,0.0736111,0.0,0
+baseline year,2018,09-09,2018-09-09,ships in the fuel model,channel,670,6,19.1425,7.33056,1
+baseline year,2018,09-09,2018-09-09,ships in the fuel model,offshore,3808,33,175.52,68.2078,5
+baseline year,2018,09-09,2018-09-09,ships in the fuel model,port,633,6,107.092,37.6017,2
+baseline year,2018,09-10,2018-09-10,AIS group: model,channel,66,5,9.33222,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: model,offshore,2036,25,132.756,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: model,port,135,5,50.2406,7.21722,1
+baseline year,2018,09-10,2018-09-10,AIS group: other,offshore,88,1,3.41111,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: other,port,12,1,1.11278,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: pleasure,channel,1,1,0.726944,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: pleasure,offshore,18,3,5.00778,6.88333,1
+baseline year,2018,09-10,2018-09-10,AIS group: pleasure,port,34,4,13.6825,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: towboat,offshore,105,1,14.6136,6.40583,1
+baseline year,2018,09-10,2018-09-10,AIS group: towboat,port,93,2,15.7658,8.74444,1
+baseline year,2018,09-10,2018-09-10,AIS group: tug,channel,16,2,1.80722,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: tug,offshore,286,3,11.5269,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: tug,port,54,3,14.4053,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: unknown,offshore,413,1,23.8056,0.0,0
+baseline year,2018,09-10,2018-09-10,AIS group: unknown,port,42,2,12.9667,0.0,0
+baseline year,2018,09-10,2018-09-10,ships in the fuel model,channel,66,5,9.33222,0.0,0
+baseline year,2018,09-10,2018-09-10,ships in the fuel model,offshore,2036,25,132.097,18.1469,2
+baseline year,2018,09-10,2018-09-10,ships in the fuel model,port,135,5,49.3514,7.21722,1
+baseline year,2018,09-11,2018-09-11,AIS group: model,channel,104,3,14.4686,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: model,offshore,1792,28,146.391,52.5361,4
+baseline year,2018,09-11,2018-09-11,AIS group: model,port,81,4,47.5606,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: pleasure,offshore,1,1,0.461389,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: towboat,channel,1,1,3.0,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: towboat,offshore,2,1,2.25667,8.25833,1
+baseline year,2018,09-11,2018-09-11,AIS group: towboat,port,8,2,24.0958,14.3978,1
+baseline year,2018,09-11,2018-09-11,AIS group: tug,channel,41,2,1.35306,13.0872,2
+baseline year,2018,09-11,2018-09-11,AIS group: tug,offshore,37,2,4.92667,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: unknown,channel,6,1,7.31417,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: unknown,offshore,449,2,30.8033,0.0,0
+baseline year,2018,09-11,2018-09-11,AIS group: unknown,port,1,1,3.0,0.0,0
+baseline year,2018,09-11,2018-09-11,ships in the fuel model,channel,104,3,14.4686,0.0,0
+baseline year,2018,09-11,2018-09-11,ships in the fuel model,offshore,1792,28,140.449,81.9089,6
+baseline year,2018,09-11,2018-09-11,ships in the fuel model,port,81,4,54.7186,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: fishing,channel,64,2,1.94278,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: fishing,offshore,150,1,5.30361,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: fishing,port,18,1,0.956667,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: model,anchorage,5,1,0.183333,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: model,channel,134,6,13.0467,9.12222,1
+baseline year,2018,09-12,2018-09-12,AIS group: model,offshore,4081,41,281.129,37.2092,5
+baseline year,2018,09-12,2018-09-12,AIS group: model,port,1038,8,105.293,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: other,channel,149,4,10.6694,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: other,offshore,487,10,41.8931,35.3272,4
+baseline year,2018,09-12,2018-09-12,AIS group: other,port,333,3,11.4211,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: pleasure,channel,372,6,28.2983,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: pleasure,offshore,507,7,54.09,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: pleasure,port,599,6,38.3683,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: towboat,offshore,242,1,7.0925,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: towboat,port,451,2,46.1522,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: tug,channel,29,3,4.72278,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: tug,offshore,347,4,22.7467,6.65778,1
+baseline year,2018,09-12,2018-09-12,AIS group: tug,port,518,3,51.3189,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: unknown,channel,20,1,0.625556,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: unknown,offshore,502,2,27.6494,0.0,0
+baseline year,2018,09-12,2018-09-12,AIS group: unknown,port,478,2,23.3694,0.0,0
+baseline year,2018,09-12,2018-09-12,ships in the fuel model,anchorage,5,1,0.183333,0.0,0
+baseline year,2018,09-12,2018-09-12,ships in the fuel model,channel,134,6,13.0478,9.12222,1
+baseline year,2018,09-12,2018-09-12,ships in the fuel model,offshore,4081,41,273.086,52.2569,7
+baseline year,2018,09-12,2018-09-12,ships in the fuel model,port,1038,8,105.376,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: fishing,anchorage,1,1,0.025,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: fishing,channel,91,1,3.14194,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: fishing,offshore,281,3,47.4728,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: model,anchorage,19,3,0.568056,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: model,channel,419,8,11.8875,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: model,offshore,8658,42,340.319,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: model,port,2965,7,151.704,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: other,anchorage,1,1,0.0472222,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: other,channel,416,5,34.4231,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: other,offshore,237,2,7.37139,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: other,port,1882,4,69.9528,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: pleasure,channel,1330,7,79.9819,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: pleasure,offshore,1583,11,127.022,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: pleasure,port,2035,6,122.711,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: towboat,offshore,502,1,16.9083,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: towboat,port,1235,2,47.9825,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: tug,channel,85,1,3.08722,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: tug,offshore,296,2,15.8433,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: tug,port,1765,3,71.9572,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: unknown,anchorage,5,1,0.116667,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: unknown,channel,179,2,4.95306,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: unknown,offshore,1544,6,70.2953,0.0,0
+baseline year,2018,09-13,2018-09-13,AIS group: unknown,port,1412,2,41.1489,0.0,0
+baseline year,2018,09-13,2018-09-13,ships in the fuel model,anchorage,19,3,0.568056,0.0,0
+baseline year,2018,09-13,2018-09-13,ships in the fuel model,channel,419,8,11.8881,0.0,0
+baseline year,2018,09-13,2018-09-13,ships in the fuel model,offshore,8656,42,335.401,0.0,0
+baseline year,2018,09-13,2018-09-13,ships in the fuel model,port,2965,7,151.785,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: fishing,channel,47,1,2.215,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: fishing,offshore,374,2,44.9181,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: fishing,port,3,1,0.0755556,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: model,anchorage,4,3,0.132778,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: model,channel,499,7,14.0614,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: model,offshore,6589,34,244.327,8.32833,1
+baseline year,2018,09-14,2018-09-14,AIS group: model,port,2724,8,133.986,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: other,anchorage,17,1,0.491389,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: other,channel,515,5,37.6958,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: other,offshore,596,6,26.3583,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: other,port,2146,7,78.1492,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: pleasure,channel,1304,6,76.7619,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: pleasure,offshore,2249,10,169.636,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: pleasure,port,2408,7,145.549,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: towboat,port,1201,2,47.9822,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: tug,channel,93,3,3.06694,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: tug,offshore,439,2,12.5975,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: tug,port,1660,3,69.3131,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: unknown,anchorage,5,1,0.236111,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: unknown,channel,241,2,7.09639,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: unknown,offshore,1914,7,69.4197,0.0,0
+baseline year,2018,09-14,2018-09-14,AIS group: unknown,port,1369,3,42.7142,0.0,0
+baseline year,2018,09-14,2018-09-14,ships in the fuel model,anchorage,4,3,0.132778,0.0,0
+baseline year,2018,09-14,2018-09-14,ships in the fuel model,channel,499,7,14.0614,0.0,0
+baseline year,2018,09-14,2018-09-14,ships in the fuel model,offshore,6589,34,235.387,8.32833,1
+baseline year,2018,09-14,2018-09-14,ships in the fuel model,port,2724,8,134.16,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: fishing,channel,245,1,14.2031,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: fishing,offshore,205,2,12.6839,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: model,channel,273,3,7.86472,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: model,offshore,4335,33,147.15,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: model,port,2799,7,140.944,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: other,anchorage,5,1,0.108333,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: other,channel,463,6,31.3008,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: other,offshore,285,4,14.6172,6.88306,1
+baseline year,2018,09-15,2018-09-15,AIS group: other,port,2140,9,101.956,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: pleasure,channel,1845,8,102.925,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: pleasure,offshore,2395,11,173.249,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: pleasure,port,2507,9,153.915,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: towboat,channel,22,1,0.563611,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: towboat,port,1200,2,47.2633,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: tug,anchorage,7,1,0.190833,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: tug,channel,123,3,2.86861,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: tug,offshore,94,1,2.29972,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: tug,port,2087,4,90.2067,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: unknown,anchorage,7,1,0.153056,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: unknown,channel,689,2,29.7664,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: unknown,offshore,1153,4,47.3375,0.0,0
+baseline year,2018,09-15,2018-09-15,AIS group: unknown,port,1665,4,54.3558,0.0,0
+baseline year,2018,09-15,2018-09-15,ships in the fuel model,channel,273,3,7.86472,0.0,0
+baseline year,2018,09-15,2018-09-15,ships in the fuel model,offshore,4335,33,150.879,24.0,1
+baseline year,2018,09-15,2018-09-15,ships in the fuel model,port,2799,7,141.085,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: fishing,channel,359,1,8.525,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: fishing,offshore,3855,10,175.648,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: fishing,port,446,1,23.9697,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: model,anchorage,480,3,23.8375,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: model,channel,1998,11,53.1222,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: model,offshore,6952,33,162.397,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: model,port,4763,8,120.597,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: other,anchorage,15,2,0.288611,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: other,channel,1325,7,26.9292,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: other,offshore,520,2,9.93778,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: other,port,540,4,35.9453,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: pleasure,channel,5849,24,355.379,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: pleasure,offshore,5258,33,506.415,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: pleasure,port,1528,6,98.0675,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: towboat,channel,39,1,0.696111,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: towboat,offshore,1169,1,24.0,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: towboat,port,3116,3,62.8306,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: tug,channel,450,2,10.9203,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: tug,offshore,1020,2,29.6883,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: tug,port,2881,3,70.9564,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: unknown,channel,3,1,3.15278,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: unknown,offshore,40,1,3.10833,0.0,0
+baseline year,2021,09-05,2021-09-05,AIS group: unknown,port,1247,1,23.9736,0.0,0
+baseline year,2021,09-05,2021-09-05,ships in the fuel model,anchorage,480,3,23.8844,0.0,0
+baseline year,2021,09-05,2021-09-05,ships in the fuel model,channel,1997,11,53.1539,0.0,0
+baseline year,2021,09-05,2021-09-05,ships in the fuel model,offshore,6950,33,159.436,0.0,0
+baseline year,2021,09-05,2021-09-05,ships in the fuel model,port,4763,8,120.621,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: fishing,anchorage,6,1,0.230833,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: fishing,channel,179,2,6.12528,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: fishing,offshore,3070,13,230.384,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: fishing,port,311,1,17.3997,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: model,anchorage,478,2,23.9725,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: model,channel,830,5,30.9047,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: model,offshore,8103,30,191.451,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: model,port,5159,7,144.238,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: other,anchorage,16,1,0.285556,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: other,channel,763,6,31.0975,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: other,offshore,1780,3,43.9556,6.22194,1
+baseline year,2021,09-06,2021-09-06,AIS group: other,port,492,5,39.6042,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: pleasure,channel,6408,30,370.099,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: pleasure,offshore,6074,37,553.191,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: pleasure,port,1632,14,129.694,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: towboat,offshore,1303,2,27.3983,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: towboat,port,2483,2,47.9892,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: tug,channel,347,1,6.72194,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: tug,offshore,1696,5,47.7997,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: tug,port,2935,3,71.9569,0.0,0
+baseline year,2021,09-06,2021-09-06,AIS group: unknown,port,1243,1,23.9961,0.0,0
+baseline year,2021,09-06,2021-09-06,ships in the fuel model,anchorage,478,2,24.0194,0.0,0
+baseline year,2021,09-06,2021-09-06,ships in the fuel model,channel,830,5,30.94,0.0,0
+baseline year,2021,09-06,2021-09-06,ships in the fuel model,offshore,8102,30,188.463,0.0,0
+baseline year,2021,09-06,2021-09-06,ships in the fuel model,port,5159,7,144.314,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: fishing,offshore,3123,13,248.799,15.1561,2
+baseline year,2021,09-07,2021-09-07,AIS group: model,anchorage,445,5,16.5378,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: model,channel,1126,8,39.1258,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: model,offshore,6132,31,171.247,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: model,port,4447,7,120.502,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: other,channel,190,3,4.55111,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: other,offshore,224,2,4.25472,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: other,port,486,5,36.3769,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: pleasure,anchorage,5,2,0.116111,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: pleasure,channel,5086,22,332.627,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: pleasure,offshore,5400,28,450.625,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: pleasure,port,1351,11,112.268,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: towboat,anchorage,8,1,0.155278,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: towboat,channel,563,4,11.0603,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: towboat,offshore,1747,3,38.8919,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: towboat,port,2348,3,56.5067,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: tug,channel,492,2,9.48361,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: tug,offshore,2027,4,46.1997,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: tug,port,2726,3,71.9133,0.0,0
+baseline year,2021,09-07,2021-09-07,AIS group: unknown,port,1157,1,23.9956,0.0,0
+baseline year,2021,09-07,2021-09-07,ships in the fuel model,anchorage,445,5,16.5378,0.0,0
+baseline year,2021,09-07,2021-09-07,ships in the fuel model,channel,1126,8,39.7589,0.0,0
+baseline year,2021,09-07,2021-09-07,ships in the fuel model,offshore,6132,31,167.454,6.44472,1
+baseline year,2021,09-07,2021-09-07,ships in the fuel model,port,4447,7,121.716,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: fishing,anchorage,2,1,0.0497222,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: fishing,channel,142,1,3.38306,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: fishing,offshore,3825,15,266.57,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: fishing,port,45,1,2.23389,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: model,anchorage,150,4,3.08833,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: model,channel,1321,9,26.3761,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: model,offshore,9097,41,225.516,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: model,port,4075,7,139.111,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: other,anchorage,2,1,0.0355556,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: other,channel,185,2,4.14889,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: other,offshore,241,1,4.42306,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: other,port,557,7,47.8022,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: pleasure,anchorage,104,3,3.41333,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: pleasure,channel,5862,27,344.283,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: pleasure,offshore,5659,30,440.058,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: pleasure,port,1345,7,105.224,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: towboat,channel,74,3,1.47,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: towboat,offshore,1869,3,40.0089,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: towboat,port,2434,4,61.6806,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: tug,channel,92,3,1.77833,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: tug,offshore,1887,4,38.3753,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: tug,port,2749,3,69.7014,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: unknown,channel,242,1,4.29306,0.0,0
+baseline year,2021,09-08,2021-09-08,AIS group: unknown,port,969,1,19.0364,0.0,0
+baseline year,2021,09-08,2021-09-08,ships in the fuel model,anchorage,150,4,3.09806,0.0,0
+baseline year,2021,09-08,2021-09-08,ships in the fuel model,channel,1321,9,26.3794,0.0,0
+baseline year,2021,09-08,2021-09-08,ships in the fuel model,offshore,9096,41,220.673,24.0,1
+baseline year,2021,09-08,2021-09-08,ships in the fuel model,port,4075,7,139.208,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: fishing,channel,962,3,39.1097,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: fishing,offshore,1720,14,173.726,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: fishing,port,275,1,23.9589,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: model,anchorage,370,3,29.2511,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: model,channel,1222,9,33.9619,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: model,offshore,5116,31,180.683,17.475,1
+baseline year,2021,09-09,2021-09-09,AIS group: model,port,2930,9,177.766,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: other,anchorage,3,1,0.0475,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: other,channel,263,2,5.94778,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: other,offshore,13,1,0.238056,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: other,port,560,3,44.9203,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: pleasure,anchorage,5,2,0.103056,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: pleasure,channel,3620,24,339.187,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: pleasure,offshore,3236,23,407.048,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: pleasure,port,1124,9,111.756,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: towboat,channel,144,2,7.44333,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: towboat,offshore,854,3,39.8806,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: towboat,port,1994,3,55.0897,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: tug,channel,656,5,36.7542,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: tug,offshore,1673,6,63.3758,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: tug,port,976,2,44.3631,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: unknown,channel,42,2,1.97222,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: unknown,offshore,313,2,13.4392,0.0,0
+baseline year,2021,09-09,2021-09-09,AIS group: unknown,port,572,1,13.1158,0.0,0
+baseline year,2021,09-09,2021-09-09,ships in the fuel model,anchorage,370,3,29.3114,0.0,0
+baseline year,2021,09-09,2021-09-09,ships in the fuel model,channel,1222,9,33.9619,0.0,0
+baseline year,2021,09-09,2021-09-09,ships in the fuel model,offshore,5116,31,178.462,17.475,1
+baseline year,2021,09-09,2021-09-09,ships in the fuel model,port,2930,9,177.846,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: fishing,channel,1173,2,23.5725,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: fishing,offshore,960,11,122.261,23.4908,2
+baseline year,2021,09-10,2021-09-10,AIS group: fishing,port,739,2,38.7492,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: model,anchorage,421,1,21.7047,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: model,channel,715,8,13.6197,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: model,offshore,5618,28,157.912,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: model,port,4591,9,155.605,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: other,anchorage,16,2,0.304167,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: other,channel,195,4,4.37778,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: other,port,2254,9,86.4217,10.8931,1
+baseline year,2021,09-10,2021-09-10,AIS group: pleasure,channel,5972,24,361.69,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: pleasure,offshore,4558,22,405.118,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: pleasure,port,2320,10,166.082,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: towboat,channel,5,1,0.0780556,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: towboat,offshore,1604,2,34.5092,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: towboat,port,2492,2,47.9164,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: tug,channel,282,2,5.48056,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: tug,offshore,1101,4,35.7894,0.0,0
+baseline year,2021,09-10,2021-09-10,AIS group: tug,port,1674,2,47.6517,0.0,0
+baseline year,2021,09-10,2021-09-10,ships in the fuel model,anchorage,421,1,21.7047,0.0,0
+baseline year,2021,09-10,2021-09-10,ships in the fuel model,channel,715,8,13.6197,0.0,0
+baseline year,2021,09-10,2021-09-10,ships in the fuel model,offshore,5618,28,157.902,6.37,1
+baseline year,2021,09-10,2021-09-10,ships in the fuel model,port,4591,9,155.726,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: fishing,channel,264,2,9.85,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: fishing,offshore,3222,10,207.318,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: fishing,port,992,3,52.6425,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: model,anchorage,36,1,0.695556,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: model,channel,1272,6,25.375,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: model,offshore,5197,29,177.796,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: model,port,4166,8,141.209,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: offshore supply,anchorage,1,1,0.0183333,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: offshore supply,channel,198,1,4.14,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: offshore supply,offshore,99,1,5.72,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: other,channel,250,4,8.43611,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: other,offshore,50,1,7.47528,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: other,port,2239,8,89.1356,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: pleasure,channel,5836,23,349.609,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: pleasure,offshore,4484,22,383.367,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: pleasure,port,1741,9,137.28,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: towboat,channel,554,4,11.9264,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: towboat,offshore,1842,4,39.2697,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: towboat,port,2522,3,49.6775,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: tug,anchorage,12,1,0.225,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: tug,channel,1194,5,23.9169,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: tug,offshore,1256,6,40.2622,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: tug,port,1513,4,39.4492,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: unknown,channel,2,1,0.0383333,0.0,0
+baseline year,2021,09-11,2021-09-11,AIS group: unknown,port,171,1,6.48917,0.0,0
+baseline year,2021,09-11,2021-09-11,ships in the fuel model,anchorage,36,1,0.695556,0.0,0
+baseline year,2021,09-11,2021-09-11,ships in the fuel model,channel,1272,6,25.3772,0.0,0
+baseline year,2021,09-11,2021-09-11,ships in the fuel model,offshore,5197,29,173.721,0.0,0
+baseline year,2021,09-11,2021-09-11,ships in the fuel model,port,4166,8,141.24,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: fishing,offshore,1820,9,140.38,14.6061,1
+baseline year,2021,09-12,2021-09-12,AIS group: fishing,port,1358,3,71.8919,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: model,anchorage,217,2,11.1358,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: model,channel,1946,8,37.6089,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: model,offshore,5815,26,172.771,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: model,port,3767,6,126.188,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: other,channel,110,3,2.37722,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: other,port,2039,7,82.7956,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: pleasure,anchorage,3,1,0.0536111,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: pleasure,channel,5604,22,320.606,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: pleasure,offshore,4858,25,377.999,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: pleasure,port,1853,9,140.16,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: towboat,channel,1081,4,33.5239,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: towboat,offshore,1321,3,29.5286,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: towboat,port,3883,4,75.9333,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: tug,anchorage,3,1,0.0583333,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: tug,channel,2423,8,52.6394,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: tug,offshore,2679,8,83.5664,0.0,0
+baseline year,2021,09-12,2021-09-12,AIS group: tug,port,2364,3,49.3703,0.0,0
+baseline year,2021,09-12,2021-09-12,ships in the fuel model,anchorage,217,2,11.1889,0.0,0
+baseline year,2021,09-12,2021-09-12,ships in the fuel model,channel,1945,8,37.7194,0.0,0
+baseline year,2021,09-12,2021-09-12,ships in the fuel model,offshore,5815,26,170.851,24.0,1
+baseline year,2021,09-12,2021-09-12,ships in the fuel model,port,3767,6,126.296,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: fishing,channel,239,3,5.40444,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: fishing,offshore,1584,9,105.603,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: fishing,port,1337,4,74.8633,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: model,anchorage,472,6,24.6361,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: model,channel,2201,10,47.6656,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: model,offshore,4954,33,147.447,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: model,port,2308,6,84.5761,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: other,anchorage,3,1,0.0905556,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: other,channel,306,3,7.23333,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: other,offshore,1008,2,30.9369,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: other,port,847,5,54.2325,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: pleasure,anchorage,3,1,0.0602778,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: pleasure,channel,6012,31,363.558,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: pleasure,offshore,5147,32,423.633,12.3625,1
+baseline year,2021,09-13,2021-09-13,AIS group: pleasure,port,2592,14,185.733,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: towboat,channel,62,2,1.14306,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: towboat,offshore,1930,3,43.3758,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: towboat,port,3416,3,70.3875,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: tug,channel,304,2,12.6761,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: tug,offshore,959,6,35.3086,0.0,0
+baseline year,2021,09-13,2021-09-13,AIS group: tug,port,2701,3,70.4583,0.0,0
+baseline year,2021,09-13,2021-09-13,ships in the fuel model,anchorage,472,6,24.8072,0.0,0
+baseline year,2021,09-13,2021-09-13,ships in the fuel model,channel,2201,10,45.0944,16.7489,1
+baseline year,2021,09-13,2021-09-13,ships in the fuel model,offshore,4954,33,142.091,24.7433,2
+baseline year,2021,09-13,2021-09-13,ships in the fuel model,port,2308,6,84.8808,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: fishing,channel,163,4,6.85889,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: fishing,offshore,714,4,55.3953,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: fishing,port,1768,6,96.1811,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: model,anchorage,487,4,24.1422,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: model,channel,2220,8,42.9864,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: model,offshore,4313,25,135.242,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: model,port,2663,6,99.6894,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: other,anchorage,8,1,0.164444,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: other,channel,343,5,10.1433,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: other,offshore,601,3,30.0494,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: other,port,929,6,57.8475,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: pleasure,anchorage,13,3,0.305,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: pleasure,channel,5876,23,314.588,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: pleasure,offshore,4657,32,397.193,19.3622,2
+baseline year,2021,09-14,2021-09-14,AIS group: pleasure,port,2467,15,180.67,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: towboat,channel,77,2,1.36167,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: towboat,offshore,1784,2,37.6053,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: towboat,port,3584,3,69.6892,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: tug,channel,129,3,2.50778,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: tug,offshore,1662,5,48.3711,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: tug,port,2817,3,69.9283,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: unknown,anchorage,2,2,6.0,0.0,0
+baseline year,2021,09-14,2021-09-14,AIS group: unknown,channel,4,1,3.06083,0.0,0
+baseline year,2021,09-14,2021-09-14,ships in the fuel model,anchorage,487,4,24.1633,0.0,0
+baseline year,2021,09-14,2021-09-14,ships in the fuel model,channel,2220,8,42.9892,0.0,0
+baseline year,2021,09-14,2021-09-14,ships in the fuel model,offshore,4313,25,133.734,0.0,0
+baseline year,2021,09-14,2021-09-14,ships in the fuel model,port,2663,6,96.7778,24.0,1
+baseline year,2021,09-15,2021-09-15,AIS group: fishing,channel,392,5,10.3606,8.84194,1
+baseline year,2021,09-15,2021-09-15,AIS group: fishing,offshore,650,5,44.2939,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: fishing,port,1961,6,101.955,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: model,anchorage,475,3,22.5781,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: model,channel,2287,11,50.8122,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: model,offshore,5453,29,158.009,14.6356,2
+baseline year,2021,09-15,2021-09-15,AIS group: model,port,3298,8,121.717,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: other,anchorage,37,2,0.748333,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: other,channel,1011,4,20.5611,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: other,port,731,8,50.6086,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: pleasure,channel,5097,20,298.576,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: pleasure,offshore,3605,21,340.131,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: pleasure,port,1897,7,114.158,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: towboat,channel,816,4,16.0225,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: towboat,offshore,2332,4,50.4544,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: towboat,port,3070,4,62.5139,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: tug,anchorage,19,2,0.339722,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: tug,channel,1152,7,22.8428,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: tug,offshore,2776,8,59.0003,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: tug,port,2917,4,63.8725,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: unknown,channel,151,1,7.63,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: unknown,offshore,155,1,3.03028,0.0,0
+baseline year,2021,09-15,2021-09-15,AIS group: unknown,port,7,1,3.11083,0.0,0
+baseline year,2021,09-15,2021-09-15,ships in the fuel model,anchorage,475,3,22.6075,0.0,0
+baseline year,2021,09-15,2021-09-15,ships in the fuel model,channel,2287,11,50.8436,0.0,0
+baseline year,2021,09-15,2021-09-15,ships in the fuel model,offshore,5453,29,161.823,14.6356,2
+baseline year,2021,09-15,2021-09-15,ships in the fuel model,port,3298,8,121.814,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: dredge,channel,14,2,0.326111,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: dredge,port,416,2,24.9117,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: fishing,channel,785,2,47.9614,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: fishing,offshore,40,1,1.725,7.08306,1
+baseline year,2023,09-05,2023-09-05,AIS group: model,anchorage,545,4,10.505,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: model,channel,3090,15,98.1239,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: model,offshore,7357,38,164.041,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: model,port,2456,8,90.7392,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: other,anchorage,3,1,0.0616667,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: other,channel,2262,11,46.6992,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: other,offshore,208,3,11.6294,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: other,port,3554,12,113.201,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: pleasure,anchorage,7,3,0.128333,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: pleasure,channel,11437,43,709.044,12.5089,1
+baseline year,2023,09-05,2023-09-05,AIS group: pleasure,offshore,3630,24,308.79,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: pleasure,port,6218,23,438.447,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: towboat,channel,298,4,5.74167,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: towboat,offshore,159,1,5.48056,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: towboat,port,5136,5,116.039,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: tug,anchorage,196,3,3.84583,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: tug,channel,1437,6,27.3828,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: tug,offshore,1328,6,41.6461,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: tug,port,2804,4,55.0786,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: unknown,channel,129,1,2.50556,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: unknown,offshore,1,1,3.0,0.0,0
+baseline year,2023,09-05,2023-09-05,AIS group: unknown,port,55,2,13.9119,0.0,0
+baseline year,2023,09-05,2023-09-05,ships in the fuel model,anchorage,543,3,10.4636,0.0,0
+baseline year,2023,09-05,2023-09-05,ships in the fuel model,channel,2940,15,96.7494,0.0,0
+baseline year,2023,09-05,2023-09-05,ships in the fuel model,offshore,7292,38,164.148,0.0,0
+baseline year,2023,09-05,2023-09-05,ships in the fuel model,port,2456,8,103.769,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: dredge,port,885,2,47.9772,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: fishing,channel,817,2,47.9608,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: model,anchorage,226,5,4.29389,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: model,channel,3638,13,101.916,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: model,offshore,10529,50,254.464,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: model,port,1972,8,62.3964,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: other,anchorage,32,5,0.597778,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: other,channel,3284,16,71.9486,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: other,offshore,738,7,34.9692,8.91833,1
+baseline year,2023,09-06,2023-09-06,AIS group: other,port,2997,12,100.052,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: pleasure,anchorage,13,3,0.331944,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: pleasure,channel,11660,49,720.993,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: pleasure,offshore,3609,30,329.375,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: pleasure,port,6384,25,441.419,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: towboat,anchorage,21,2,0.406389,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: towboat,channel,359,5,6.8525,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: towboat,offshore,333,2,11.6694,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: towboat,port,5419,6,119.668,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: tug,anchorage,302,1,5.77528,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: tug,channel,501,3,9.43972,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: tug,offshore,457,4,26.2203,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: tug,port,3604,4,70.2272,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: unknown,channel,25,1,0.483333,0.0,0
+baseline year,2023,09-06,2023-09-06,AIS group: unknown,port,16,2,6.27056,0.0,0
+baseline year,2023,09-06,2023-09-06,ships in the fuel model,anchorage,226,5,4.29389,0.0,0
+baseline year,2023,09-06,2023-09-06,ships in the fuel model,channel,3216,13,80.6211,0.0,0
+baseline year,2023,09-06,2023-09-06,ships in the fuel model,offshore,10527,50,251.472,0.0,0
+baseline year,2023,09-06,2023-09-06,ships in the fuel model,port,1972,8,71.6361,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: dredge,channel,487,2,24.2367,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: dredge,port,424,2,22.9414,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: fishing,channel,782,2,47.9611,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: model,anchorage,334,4,8.88806,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: model,channel,1950,12,37.3331,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: model,offshore,8788,37,224.163,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: model,port,4094,8,122.636,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: other,anchorage,31,2,0.598333,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: other,channel,2224,9,45.1342,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: other,offshore,169,4,22.7592,7.49278,1
+baseline year,2023,09-07,2023-09-07,AIS group: other,port,3471,11,100.049,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: pleasure,anchorage,1,1,0.0183333,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: pleasure,channel,10420,37,659.819,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: pleasure,offshore,4312,27,360.034,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: pleasure,port,5831,19,427.664,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: towboat,channel,216,3,4.14972,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: towboat,offshore,253,1,4.975,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: towboat,port,6045,5,117.895,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: tug,anchorage,144,2,2.77083,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: tug,channel,1919,5,37.7828,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: tug,offshore,1306,3,25.8361,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: tug,port,3402,5,66.5936,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: unknown,channel,374,2,7.30389,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: unknown,offshore,605,2,13.3992,0.0,0
+baseline year,2023,09-07,2023-09-07,AIS group: unknown,port,9,2,9.05583,0.0,0
+baseline year,2023,09-07,2023-09-07,ships in the fuel model,anchorage,334,4,8.89611,0.0,0
+baseline year,2023,09-07,2023-09-07,ships in the fuel model,channel,1874,12,39.4453,0.0,0
+baseline year,2023,09-07,2023-09-07,ships in the fuel model,offshore,8669,37,222.638,0.0,0
+baseline year,2023,09-07,2023-09-07,ships in the fuel model,port,4094,8,122.782,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: dredge,channel,940,2,47.9042,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: fishing,anchorage,4,1,0.0883333,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: fishing,channel,739,2,39.8644,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: fishing,offshore,3,1,4.14,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: fishing,port,110,1,6.81528,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: model,anchorage,258,7,4.93139,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: model,channel,2535,10,63.0286,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: model,offshore,5221,28,161.629,6.52833,1
+baseline year,2023,09-08,2023-09-08,AIS group: model,port,4273,10,146.027,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: other,anchorage,12,1,0.233056,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: other,channel,2298,8,46.0606,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: other,offshore,74,2,14.3231,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: other,port,5271,11,127.183,10.7169,1
+baseline year,2023,09-08,2023-09-08,AIS group: pleasure,channel,10825,39,642.114,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: pleasure,offshore,5237,25,387.369,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: pleasure,port,6661,20,435.994,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: towboat,channel,67,2,1.18194,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: towboat,port,5448,5,107.938,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: tug,anchorage,234,1,4.51361,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: tug,channel,2156,5,41.4264,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: tug,offshore,1515,2,28.1753,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: tug,port,2493,3,48.8058,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: unknown,channel,387,2,7.45167,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: unknown,offshore,321,2,9.21028,0.0,0
+baseline year,2023,09-08,2023-09-08,AIS group: unknown,port,70,1,11.2228,0.0,0
+baseline year,2023,09-08,2023-09-08,ships in the fuel model,anchorage,258,7,4.93306,0.0,0
+baseline year,2023,09-08,2023-09-08,ships in the fuel model,channel,2534,10,63.0711,0.0,0
+baseline year,2023,09-08,2023-09-08,ships in the fuel model,offshore,5219,28,158.671,19.6689,2
+baseline year,2023,09-08,2023-09-08,ships in the fuel model,port,4273,10,146.115,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: dredge,channel,780,2,47.9747,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: fishing,channel,422,2,27.7933,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: fishing,port,295,1,19.8,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: model,anchorage,160,4,3.66833,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: model,channel,1541,10,33.3172,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: model,offshore,5731,42,220.205,33.3903,3
+baseline year,2023,09-09,2023-09-09,AIS group: model,port,1920,5,75.3981,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: other,anchorage,8,4,0.155,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: other,channel,2455,10,59.7356,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: other,offshore,259,3,17.4325,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: other,port,4688,11,141.263,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: pleasure,anchorage,7,2,0.155556,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: pleasure,channel,9238,40,648.856,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: pleasure,offshore,3822,30,347.246,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: pleasure,port,5344,21,413.63,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: towboat,channel,65,4,2.54972,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: towboat,port,4345,5,99.5739,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: tug,anchorage,143,1,3.12361,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: tug,channel,1716,4,38.495,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: tug,offshore,218,2,4.3225,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: tug,port,2113,3,47.4586,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: unknown,channel,119,1,4.80139,0.0,0
+baseline year,2023,09-09,2023-09-09,AIS group: unknown,port,30,2,15.3969,0.0,0
+baseline year,2023,09-09,2023-09-09,ships in the fuel model,anchorage,160,4,3.66833,0.0,0
+baseline year,2023,09-09,2023-09-09,ships in the fuel model,channel,1541,10,33.3172,0.0,0
+baseline year,2023,09-09,2023-09-09,ships in the fuel model,offshore,5730,42,208.261,65.7347,5
+baseline year,2023,09-09,2023-09-09,ships in the fuel model,port,1920,5,75.4403,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: dredge,channel,773,2,47.9261,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: fishing,anchorage,3,1,0.0669444,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: fishing,channel,527,2,30.1519,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: fishing,offshore,229,1,9.45194,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: fishing,port,98,1,7.91556,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: model,anchorage,147,2,2.80528,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: model,channel,1877,11,41.4525,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: model,offshore,7877,47,276.119,16.5983,2
+baseline year,2023,09-10,2023-09-10,AIS group: model,port,2141,8,75.7656,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: other,anchorage,35,2,0.685,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: other,channel,2237,11,58.3772,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: other,offshore,178,2,14.895,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: other,port,3920,11,121.788,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: pleasure,anchorage,11,2,0.482778,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: pleasure,channel,10487,45,718.242,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: pleasure,offshore,4099,27,332.146,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: pleasure,port,5057,21,396.681,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: towboat,channel,238,4,6.83278,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: towboat,offshore,802,1,17.1975,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: towboat,port,4257,5,98.5439,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: tug,anchorage,232,2,9.98833,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: tug,channel,2206,5,47.9731,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: tug,offshore,458,2,18.7375,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: tug,port,2218,4,56.4911,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: unknown,channel,156,1,3.00778,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: unknown,offshore,154,2,13.9447,0.0,0
+baseline year,2023,09-10,2023-09-10,AIS group: unknown,port,61,1,1.375,0.0,0
+baseline year,2023,09-10,2023-09-10,ships in the fuel model,anchorage,147,2,2.80528,0.0,0
+baseline year,2023,09-10,2023-09-10,ships in the fuel model,channel,1877,11,41.4544,0.0,0
+baseline year,2023,09-10,2023-09-10,ships in the fuel model,offshore,7877,47,276.905,16.5983,2
+baseline year,2023,09-10,2023-09-10,ships in the fuel model,port,2141,8,75.7844,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: dredge,channel,835,2,47.9803,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: fishing,anchorage,7,1,0.158056,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: fishing,channel,607,2,29.4911,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: fishing,offshore,204,3,13.9972,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: fishing,port,175,1,11.9414,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: model,anchorage,276,6,6.13861,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: model,channel,2159,13,43.0064,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: model,offshore,7872,45,233.455,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: model,port,3595,9,120.926,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: other,anchorage,12,4,0.249722,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: other,channel,2358,13,50.4014,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: other,offshore,462,6,38.3431,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: other,port,4887,15,144.714,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: pleasure,anchorage,4,2,0.0741667,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: pleasure,channel,10990,49,690.169,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: pleasure,offshore,4266,35,358.516,6.02,1
+baseline year,2023,09-11,2023-09-11,AIS group: pleasure,port,5507,27,429.251,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: towboat,anchorage,7,1,0.15,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: towboat,channel,241,4,5.74083,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: towboat,offshore,402,3,9.79667,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: towboat,port,5457,6,111.373,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: tug,anchorage,670,2,28.4281,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: tug,channel,2181,5,43.9769,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: tug,offshore,1662,3,33.6925,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: tug,port,2375,3,47.8833,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: unknown,channel,1069,2,24.1933,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: unknown,offshore,169,1,3.29722,0.0,0
+baseline year,2023,09-11,2023-09-11,AIS group: unknown,port,40,2,7.2825,0.0,0
+baseline year,2023,09-11,2023-09-11,ships in the fuel model,anchorage,271,5,5.98028,0.0,0
+baseline year,2023,09-11,2023-09-11,ships in the fuel model,channel,1924,13,39.8225,0.0,0
+baseline year,2023,09-11,2023-09-11,ships in the fuel model,offshore,7549,45,231.714,12.0803,1
+baseline year,2023,09-11,2023-09-11,ships in the fuel model,port,3595,9,130.603,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: cargo or tanker not in model,channel,104,1,2.25361,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: cargo or tanker not in model,offshore,358,1,7.16333,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: dredge,channel,452,2,21.2206,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: dredge,port,88,1,5.78111,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: fishing,anchorage,5,1,0.115833,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: fishing,channel,681,2,31.9269,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: fishing,offshore,192,1,5.49222,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: fishing,port,148,1,9.24861,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: model,anchorage,192,4,3.69083,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: model,channel,1319,7,35.7378,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: model,offshore,4088,30,140.146,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: model,port,3314,8,97.2083,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: other,anchorage,8,3,0.166111,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: other,channel,2482,14,50.0931,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: other,offshore,405,7,37.5119,16.3253,1
+baseline year,2023,09-12,2023-09-12,AIS group: other,port,5765,16,181.645,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: pleasure,channel,10387,38,669.359,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: pleasure,offshore,2809,20,269.495,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: pleasure,port,6499,20,421.351,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: towboat,channel,1588,4,34.7969,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: towboat,offshore,299,2,6.07278,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: towboat,port,6570,8,128.516,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: tug,anchorage,652,2,27.5603,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: tug,channel,1198,5,23.1436,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: tug,offshore,462,2,12.7158,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: tug,port,2638,4,51.5431,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: unknown,channel,919,2,21.7564,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: unknown,offshore,243,1,4.77444,0.0,0
+baseline year,2023,09-12,2023-09-12,AIS group: unknown,port,57,3,4.125,0.0,0
+baseline year,2023,09-12,2023-09-12,ships in the fuel model,anchorage,191,4,3.69083,0.0,0
+baseline year,2023,09-12,2023-09-12,ships in the fuel model,channel,941,7,18.8369,0.0,0
+baseline year,2023,09-12,2023-09-12,ships in the fuel model,offshore,4088,30,141.086,0.0,0
+baseline year,2023,09-12,2023-09-12,ships in the fuel model,port,3314,8,113.761,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: cargo or tanker not in model,channel,557,1,12.4664,11.5244,1
+baseline year,2023,09-13,2023-09-13,AIS group: dredge,channel,6,1,0.125278,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: dredge,port,127,2,6.97444,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: fishing,channel,821,2,47.9564,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: model,anchorage,149,2,2.87694,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: model,channel,1035,6,19.7525,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: model,offshore,5629,31,168.85,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: model,port,2399,7,77.3711,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: other,anchorage,12,1,0.244444,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: other,channel,2055,11,41.4406,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: other,offshore,526,5,30.8397,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: other,port,5043,13,141.505,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: pleasure,anchorage,3,1,0.0583333,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: pleasure,channel,10560,40,648.043,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: pleasure,offshore,3235,20,261.895,12.4667,1
+baseline year,2023,09-13,2023-09-13,AIS group: pleasure,port,6186,20,384.966,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: towboat,channel,2157,6,60.2794,6.83694,1
+baseline year,2023,09-13,2023-09-13,AIS group: towboat,offshore,71,1,1.39972,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: towboat,port,7167,7,141.124,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: tug,anchorage,748,2,29.4922,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: tug,channel,1456,6,31.0994,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: tug,offshore,1034,3,23.4419,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: tug,port,2583,4,50.4825,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: unknown,channel,32,2,3.60667,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: unknown,offshore,862,1,20.8533,0.0,0
+baseline year,2023,09-13,2023-09-13,AIS group: unknown,port,16,2,3.28861,0.0,0
+baseline year,2023,09-13,2023-09-13,ships in the fuel model,anchorage,149,2,2.87694,0.0,0
+baseline year,2023,09-13,2023-09-13,ships in the fuel model,channel,1035,6,19.7525,0.0,0
+baseline year,2023,09-13,2023-09-13,ships in the fuel model,offshore,5629,31,168.871,0.0,0
+baseline year,2023,09-13,2023-09-13,ships in the fuel model,port,2399,7,77.4397,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: cargo or tanker not in model,channel,116,1,4.24667,11.2783,1
+baseline year,2023,09-14,2023-09-14,AIS group: cargo or tanker not in model,offshore,313,1,7.10833,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: dredge,channel,5,1,0.132778,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: dredge,port,431,2,25.2967,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: fishing,channel,769,3,48.6875,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: fishing,offshore,55,1,2.47889,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: model,anchorage,6,2,0.460833,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: model,channel,1276,8,28.1714,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: model,offshore,6940,34,242.373,6.83056,1
+baseline year,2023,09-14,2023-09-14,AIS group: model,port,3823,7,139.276,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: other,anchorage,22,1,0.427778,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: other,channel,1933,10,42.0439,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: other,offshore,554,5,40.9128,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: other,port,6181,14,166.773,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: pleasure,channel,9340,34,619.559,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: pleasure,offshore,2870,22,292.668,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: pleasure,port,5740,21,401.098,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: towboat,channel,565,3,27.3175,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: towboat,offshore,249,1,5.5075,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: towboat,port,6596,6,142.409,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: tug,anchorage,620,2,28.3083,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: tug,channel,674,4,13.4603,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: tug,offshore,337,2,7.70417,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: tug,port,2811,4,59.1758,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: unknown,channel,82,1,1.63639,0.0,0
+baseline year,2023,09-14,2023-09-14,AIS group: unknown,port,52,2,16.8631,0.0,0
+baseline year,2023,09-14,2023-09-14,ships in the fuel model,anchorage,6,2,0.460833,0.0,0
+baseline year,2023,09-14,2023-09-14,ships in the fuel model,channel,1276,8,28.1719,0.0,0
+baseline year,2023,09-14,2023-09-14,ships in the fuel model,offshore,6940,34,239.914,22.0364,2
+baseline year,2023,09-14,2023-09-14,ships in the fuel model,port,3823,7,139.383,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: dredge,channel,1,1,0.0247222,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: dredge,port,7,1,0.225,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: fishing,channel,781,2,47.9553,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: fishing,offshore,236,3,41.2133,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: model,anchorage,437,4,16.1606,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: model,channel,1930,10,37.6458,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: model,offshore,5650,35,173.504,30.9919,3
+baseline year,2023,09-15,2023-09-15,AIS group: model,port,3761,10,153.056,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: other,anchorage,13,1,0.283333,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: other,channel,2035,8,46.1025,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: other,offshore,59,2,15.5406,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: other,port,5720,16,174.899,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: pleasure,anchorage,1,1,0.0180556,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: pleasure,channel,9182,33,574.575,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: pleasure,offshore,4015,19,295.176,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: pleasure,port,6312,22,421.205,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: towboat,channel,450,3,24.695,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: towboat,port,6798,6,138.715,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: tug,anchorage,492,2,19.0156,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: tug,channel,673,3,13.6128,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: tug,offshore,301,2,6.78694,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: tug,port,2643,5,56.3306,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: unknown,channel,136,1,4.94111,0.0,0
+baseline year,2023,09-15,2023-09-15,AIS group: unknown,port,490,2,12.4697,0.0,0
+baseline year,2023,09-15,2023-09-15,ships in the fuel model,anchorage,437,4,16.1647,0.0,0
+baseline year,2023,09-15,2023-09-15,ships in the fuel model,channel,1930,10,37.6458,0.0,0
+baseline year,2023,09-15,2023-09-15,ships in the fuel model,offshore,5650,35,165.463,60.0231,5
+baseline year,2023,09-15,2023-09-15,ships in the fuel model,port,3761,10,153.179,0.0,0

@@ -20,6 +20,9 @@ Method (default options, DEFAULT below)
             tier sulfur (SO2 to air, to wash water), distinct vessels in cell;
             port polygon: port calls, vessels present (from port_daily_calls.csv).
   Scored    complexes emitting >= 50 t CO2/day in the reference window.
+Options added for the revision (defaults reproduce v1.0.0): drop_years (years never used as baseline years);
+overlap_flags() marks events with another cyclone in the event-year reference window or full event window;
+weather_penalty_z() gives the zone series with the storm weather penalty on open-water main-engine fuel.
 """
 import os, pickle, time
 import numpy as np, pandas as pd
@@ -35,7 +38,7 @@ IDX = pd.date_range("2015-01-01", "2023-12-31")
 MEAS = ["hours", "co2_t", "me_fuel_t", "ae_fuel_t", "boiler_fuel_t"]
 TIERS = ["port", "channel", "anchorage", "offshore_hold", "offshore"]
 DEFAULT = dict(max_dist=200, min_wind=34, min_co2=50, min_base=3, excl_km=250,
-               ref=(45, 11), pool=3, stat="median", pre=60, post=45, normal="seasonal")
+               ref=(45, 11), pool=3, stat="median", pre=60, post=45, normal="seasonal", drop_years=())
 # Study sample: Gulf and Atlantic port areas. Caribbean and Great Lakes ports are excluded (10 events in the full panel,
 # all tropical storms or remnants, too few to estimate anything for these regions).
 EXCLUDE_PORTS = {
@@ -108,11 +111,11 @@ def md_shift(ts, y):
         return None
 
 
-def baseline_years(D, port, lo_d, hi_d, Y, excl_km):
+def baseline_years(D, port, lo_d, hi_d, Y, excl_km, drop_years=()):
     other = D["ex"][(D["ex"].port == port) & (D["ex"].min_dist_km <= excl_km)]
     base = []
     for y in range(2015, 2024):
-        if y == Y:
+        if y == Y or y in drop_years:
             continue
         a, b = md_shift(lo_d, y), md_shift(hi_d, y)
         if a is None or b is None:
@@ -193,7 +196,7 @@ def run(D, opts=None, cols=None, daily_cols=None, placebo=False, verbose=True):
             frames[c] = complex_frame(c, D)
         F = frames[c]
         lo_d, hi_d = e.start - pd.Timedelta(days=o["pre"]), e.end + pd.Timedelta(days=o["post"])
-        base = baseline_years(D, c, lo_d, hi_d, Y, o["excl_km"])
+        base = baseline_years(D, c, lo_d, hi_d, Y, o["excl_km"], o["drop_years"])
         ref_a, ref_b = e.start - pd.Timedelta(days=o["ref"][0]), e.start - pd.Timedelta(days=o["ref"][1])
         if "all|total|co2_t" not in F or F["all|total|co2_t"][ref_a:ref_b].mean() < o["min_co2"] or len(base) < o["min_base"]:
             continue
@@ -222,6 +225,54 @@ def run(D, opts=None, cols=None, daily_cols=None, placebo=False, verbose=True):
         n = R[["SID", "port", "placebo_year"]].drop_duplicates().shape[0] if len(R) else 0
         print(f"scored {n} pair-years in {time.time() - t0:.0f} s  opts={opts or {}}  placebo={placebo}")
     return R, (pd.concat(daily, ignore_index=True) if daily else None)
+
+
+def overlap_flags(D, opts=None, near_km=250, window_other="event", window_rule="inside"):
+    """Event-year checks, one row per event (not applied in the default run; frontiers_A2.py uses them).
+    ref_overlap     another cyclone with its eye within near_km of the port (storm_exposure.min_dist_km) whose exposure
+                    period overlaps the event-year reference window, days ref[0] to ref[1] before the storm window.
+    window_overlap  another cyclone's storm window (exposure period in whole days) inside the full event window, day -2
+                    to day 30 after the storm window. window_other: "event" counts cyclones that are events of this port
+                    (eye within max_dist, >= min_wind), "near" those within near_km, "any" every exposure (500 km);
+                    window_rule: "inside" (whole storm window inside), "start" (starting inside) or "overlap"."""
+    o = DEFAULT | (opts or {})
+    ex = D["ex"].copy()
+    ex["s"], ex["e"] = ex.exposure_start.dt.normalize(), ex.exposure_end.dt.normalize()
+    near = ex[ex.min_dist_km <= near_km]
+    pool = {"event": ex[(ex.min_dist_km <= o["max_dist"]) & (ex.wind_max_in_window_kt >= o["min_wind"])],
+            "near": near, "any": ex}[window_other]
+    rows = []
+    for _, e in events(D, o).iterrows():
+        ra, rb = e.start - pd.Timedelta(days=o["ref"][0]), e.start - pd.Timedelta(days=o["ref"][1])
+        n = near[(near.port == e.port) & (near.SID != e.SID)]
+        a = n[(n.s <= rb) & (n.e >= ra)]
+        wa, wb = e.start - pd.Timedelta(days=2), e.end + pd.Timedelta(days=30)
+        q = pool[(pool.port == e.port) & (pool.SID != e.SID)]
+        b = q[{"inside": (q.s >= wa) & (q.e <= wb), "start": (q.s >= wa) & (q.s <= wb),
+               "overlap": (q.s <= wb) & (q.e >= wa)}[window_rule]]
+        rows.append(dict(SID=e.SID, port=e.port, ref_overlap=len(a) > 0, ref_overlap_cyclones=" ".join(a["name"].str.title()),
+                         window_overlap=len(b) > 0, window_overlap_cyclones=" ".join(b["name"].str.title())))
+    return pd.DataFrame(rows)
+
+
+def weather_penalty_z(D, path=None):
+    """D["z"] plus the storm weather penalty on open-water main-engine fuel and CO2 (tiers/weather_penalty.csv,
+    `portstorm weather penalty`: Kwon 2008 with ERA5 wind, storm window +- 2 days of every event, same days in every
+    year), added as extra open-water rows that complex_frame sums with the others. Other days are unchanged."""
+    w = pd.read_csv(path or os.path.join(TIER, "weather_penalty.csv"), parse_dates=["date"])
+    d = (w.assign(co2_t=w.co2_storm_t - w.co2_t, me_fuel_t=w.me_fuel_storm_t - w.me_fuel_t)
+          .groupby(["date", "complex", "vclass"], as_index=False)[["co2_t", "me_fuel_t"]].sum())
+    z = D["z"]
+    d = d[d.complex.isin(z.complex.unique())].assign(tier="offshore")
+    for m in MEAS:
+        if m not in d:
+            d[m] = 0.0
+    for c in ("complex", "tier", "vclass"):
+        if isinstance(z[c].dtype, pd.CategoricalDtype):
+            missing = set(d[c]) - set(z[c].cat.categories)
+            assert not missing, f"weather penalty {c} not in the zone panel: {missing}"
+            d[c] = pd.Categorical(d[c], categories=z[c].cat.categories)
+    return pd.concat([z, d[z.columns]], ignore_index=True)
 
 
 def boot_ratio(df, num, den, n=1000, seed=1, by="SID"):

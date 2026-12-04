@@ -38,8 +38,8 @@ dd = st.groupby(["SID", "port", "outside"]).d.sum().unstack(fill_value=0)
 B["d_out"] = dd[True]; B["d_all"] = dd[True] + dd[False]
 ef = EF.set_index(["SID", "port"])
 B["o_calls"] = ef.obs_calls; B["e_calls"] = ef.exp_calls; B["o_co2c"] = ef.obs_all_total_co2; B["e_co2c"] = ef.exp_all_total_co2
-PER_H = 72 * (1 - (72 / 96) ** 2) / 24                        # t main fuel saved per (waiting h x t/h), T=72, W=24
-j = J.assign(s=J.net_excess_wait_h * J.f_main_t_per_h * PER_H * 3.114).groupby(["SID", "port"]).s.sum()
+# net fuel saved in the central case of step 05 (T = 72 h, W = 24 h)
+j = J.assign(s=(J.central_me_fuel_saved_t - J.central_ae_fuel_added_t - J.central_boiler_fuel_added_t) * 3.114).groupby(["SID", "port"]).s.sum()
 B["jit_co2"] = j
 B = B.reset_index()
 kd = pd.read_csv(os.path.join(OUT, "panel_pairs.csv")).set_index(["SID", "port"]).k_days

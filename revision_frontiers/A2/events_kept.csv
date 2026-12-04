@@ -1,0 +1,5 @@
+run,Tropical storm <50 kt,Strong TS 50–63 kt,Hurricane ≥64 kt,total
+all events,220,52,67,339
+without (a) reference-window overlap,172,41,30,243
+without (b) event-window overlap,169,50,52,271
+without (a) or (b),141,41,17,199

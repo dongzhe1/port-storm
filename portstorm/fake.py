@@ -4,8 +4,9 @@ Writes, in the layout run_pipeline.sh reads: eleven ports at real Gulf and Atlan
 (usace_principal_ports.geojson), thirteen 2021 storms in IBTrACS layout (ibtracs.NA.csv), four years
 (2018-2021) of two-hourly AIS for cargo ships, tankers, cruise ships and tugs (ais/<year>/), a
 vessel export in the S&P Global layout (commercial/sp_global_export.csv), a scrubber listing in
-the Clarksons layout (commercial/scrubber_fleet.csv), and storm covariates in the layout
-`portstorm covariates` writes. Storms cut arrivals, lengthen waits
+the Clarksons layout (commercial/scrubber_fleet.csv), storm covariates in the layout
+`portstorm covariates` writes, and hourly 10 m wind in the ERA5 layout around the storms (era5/, a 1 deg grid: a
+light easterly plus a vortex at each storm's position). Storms cut arrivals, lengthen waits
 (offshore when the storm is close, and for ten days after) and shorten stays in proportion to how
 close and strong they are; tugs ignore them. 2018-2020 are storm-free baseline years.
 
@@ -108,6 +109,43 @@ def covariates(tracks: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def era5_wind(tracks: pd.DataFrame, rng: np.random.Generator, out: Path) -> int:
+    """hourly u10, v10 on a 1 deg grid over the ports, from 4 days before to 10 days after each storm's start, on the
+    same days of every year; one netCDF file per month as `portstorm weather download` writes"""
+    import xarray as xr
+    lat, lon = np.arange(36.0, 21.0, -1.0), np.arange(-100.0, -76.0, 1.0)
+    days = set()
+    for t0 in tracks.groupby("SID").ISO_TIME.min():
+        for y in range(int(START[:4]), int(END[:4]) + 1):
+            for d in pd.date_range(t0.normalize() - pd.Timedelta(days=4), t0.normalize() + pd.Timedelta(days=10)):
+                days.add(d.replace(year=y))
+    hours = pd.DatetimeIndex(sorted(h for d in days for h in pd.date_range(d, periods=24, freq="h")))
+    tr = [(g.ISO_TIME.to_numpy(), g.LAT.to_numpy(), g.LON.to_numpy(), 0.514 * g.USA_WIND.to_numpy())
+          for _, g in tracks.groupby("SID")]
+    LA, LO = np.meshgrid(lat, lon, indexing="ij")
+    n = 0
+    for (y, m), hh in pd.Series(hours, index=hours).groupby([hours.year, hours.month]):
+        u = np.full((len(hh), len(lat), len(lon)), -5.0, np.float32) + rng.normal(0, 1.5, (len(hh), 1, 1)).astype(np.float32)
+        v = np.full_like(u, 1.0) + rng.normal(0, 1.5, (len(hh), 1, 1)).astype(np.float32)
+        for i, h in enumerate(hh):
+            for t, glat, glon, gw in tr:
+                if not (t[0] <= h.to_datetime64() <= t[-1]):
+                    continue
+                j = int(np.abs(t - h.to_datetime64()).argmin())
+                la, lo, w = glat[j], glon[j], gw[j]
+                r = km(la, lo, LA, LO)
+                vt = np.where(r < 40, w * r / 40, w * (40 / np.maximum(r, 1)) ** 0.6)
+                ang = np.arctan2(LA - la, (LO - lo) * np.cos(np.radians(la)))
+                u[i] += (-vt * np.sin(ang)).astype(np.float32)    # counter-clockwise
+                v[i] += (vt * np.cos(ang)).astype(np.float32)
+        ds = xr.Dataset({"u10": (("valid_time", "latitude", "longitude"), u),
+                         "v10": (("valid_time", "latitude", "longitude"), v)},
+                        coords={"valid_time": hh.to_numpy(), "latitude": lat, "longitude": lon})
+        ds.to_netcdf(out / f"era5_wind_{y}_{m:02d}.nc")
+        n += 1
+    return n
+
+
 def ports_geojson() -> dict:
     feats = [{"type": "Feature", "properties": {"PORTNAME": n, "TYPE": "Coastal"},
               "geometry": {"type": "Polygon", "coordinates": [[
@@ -196,6 +234,8 @@ def main() -> int:
     com.mkdir(exist_ok=True)
     pd.DataFrame({"IMO_Number": fleet["imo"], "Stat_Code_5": fleet["code"], "Shiptype_Level_5": fleet["type"],
                   "DWT": fleet["dwt"], "GT": fleet["gt"], "Draught": fleet["draught"],
+                  "Length": (5.5 * fleet["dwt"] ** (1 / 3)).round(1), "Breadth": (5.5 * fleet["dwt"] ** (1 / 3) / 6.5).round(1),
+                  "Displacement": (1.3 * fleet["dwt"]).round(0),
                   "Ship_Status": "In Service/Commission",
                   "Ship_Status_Effective_Date": fleet["built"].astype(str) + "-07-01"}).to_csv(
         com / "sp_global_export.csv", index=False)
@@ -220,7 +260,9 @@ def main() -> int:
         folder = args.out / "ais" / day[:4]
         folder.mkdir(parents=True, exist_ok=True)
         g[AIS_COLS].to_csv(folder / f"AIS_{day.replace('-', '_')}.csv", index=False)
-    print(f"{len(ais):,} AIS messages, {len(fleet)} ships, {len(STORMS)} storms -> {args.out}")
+    (args.out / "era5").mkdir(exist_ok=True)
+    months = era5_wind(tracks, rng, args.out / "era5")
+    print(f"{len(ais):,} AIS messages, {len(fleet)} ships, {len(STORMS)} storms, {months} months of wind -> {args.out}")
     return 0
 
 

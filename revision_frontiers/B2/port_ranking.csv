@@ -1,0 +1,54 @@
+port,excess_paper_t,rank_paper,excess_berth_t,rank_berth,excess_call_t,rank_call,in_paper_top5
+"Galveston, TX",2353.15,2,2440.49,1,2512.26,2,True
+"Lake Charles Harbor District, LA",2172.21,3,2390.3,2,2384.4,4,True
+"New Orleans, LA",320.677,10,2137.21,3,2482.72,3,False
+"South Louisiana, LA, Port of",804.248,7,1918.36,4,848.046,7,False
+"Plaquemines Port District, LA",6587.65,1,1892.67,5,3323.75,1,True
+no berth within 14 days,,,1279.15,,,,False
+"Orange County Nav District, TX",243.047,13,1050.78,6,306.96,10,False
+"Port of Pascagoula, MS",1024.66,6,1013.16,7,1010.73,5,False
+"PortMiami, FL",787.16,8,762.631,8,761.123,8,False
+"Port of Greater Baton Rouge, LA",1075.06,5,531.527,9,133.827,19,True
+"Corpus Christi, TX",593.233,9,521.413,10,526.617,9,False
+"Houston Port Authority, TX",0,,417.919,11,164.577,15,False
+"Beaumont, TX",0,20,350.498,12,947.86,6,False
+"Sabine Pass Port Authority, TX",1282.43,4,317.753,13,-10.1118,38,True
+"Port Freeport, TX",274.172,12,271.306,14,244.786,12,False
+"Terrebonne Parish Port, LA",280.599,11,257.567,15,280.599,11,False
+"Port of Palm Beach District, FL",191.78,14,191.78,16,191.78,13,False
+"Texas City, TX",0,25,169.626,17,164.287,16,False
+"Tampa Port Authority, FL",189.678,15,169.605,18,169.189,14,False
+"Calhoun Port Authority, TX",160.598,16,161.191,19,162.968,17,False
+"Port Arthur, TX",0,22,128.003,20,139.268,18,False
+"Mobile, AL",46.7385,17,96.2851,21,22.8134,21,False
+"Canaveral Port District, FL",39.8558,18,41.353,22,41.6701,20,False
+"Port Everglades, FL",0,23,8.02626,23,-16.5857,40,False
+"Conneaut, OH",0,,3.14725,24,,,False
+"Brownsville, TX",3.11743,19,2.92577,25,12.6615,22,False
+"Marine City, MI",0,,2.53854,26,,,False
+"San Juan, PR",0,,1.80683,27,1.34247,23,False
+"Boston, MA",0,,1.27371,28,-0.241424,29,False
+"Port of Providence, RI",0,,1.03724,29,,,False
+"Guayama, PR",0,,0.957837,30,,,False
+"Baltimore, MD",0,,0.321652,31,0.144426,25,False
+"Albany Port District, NY",0,,0.111831,32,,,False
+"Port of Gulfport, MS",0,,0.0861159,33,-0.494628,30,False
+"Port of Iberia District, LA",0,24,0,34,0,27,False
+"Guaynabo, PR",0,,-0.056297,35,0.136635,26,False
+"Paducah-McCracken Riverport, KY",0,,-0.155779,36,,,False
+"Guntersville, AL",0,,-0.22919,37,,,False
+"Wilmington, NC",0,,-0.889378,38,-0.76247,31,False
+"Searsport, ME",0,,-1.84731,39,,,False
+"Port of Savannah, GA",0,,-3.44598,40,-4.31423,34,False
+"Wilmington, DE",0,,-4.69503,41,-0.213922,28,False
+"Virgin Islands - St. Croix, VI",0,,-4.7117,42,-1.34193,32,False
+"Jacksonville, FL",0,,-8.54895,43,-13.849,39,False
+"Morehead City, NC",0,,-9.31317,44,-8.97722,36,False
+"New York, NY & NJ",0,,-11.3361,45,0.338307,24,False
+"Port of Charleston, SC",0,,-13.0691,46,-10.0026,37,False
+"Panama City Port Authority, FL",0,,-16.1308,47,-2.15217,33,False
+"Manatee County Port, FL",0,21,-18.4355,48,-18.047,41,False
+"Virginia, VA, Port of",0,,-20.1825,49,-4.49725,35,False
+"South Jersey Port Corp, NJ",0,,-23.1751,50,-22.2804,42,False
+"Greater Lafourche Port, LA",-165.624,26,-132.163,51,-165.844,43,False
+no new call within 14 days,,,,,1709.29,,False

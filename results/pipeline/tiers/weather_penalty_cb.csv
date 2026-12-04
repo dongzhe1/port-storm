@@ -1,0 +1,20 @@
+ghg4_class,block_coefficient
+Oil tanker,0.85
+Chemical tanker,0.8
+Other liquids tankers,0.8
+Liquefied gas tanker,0.75
+Bulk carrier,0.8
+General cargo,0.7
+Refrigerated bulk,0.6
+Container,0.6
+Vehicle,0.6
+Ro-Ro,0.6
+Ferry-RoPax,0.6
+Ferry-pax only,0.55
+Cruise,0.65
+Yacht,0.55
+Service - tug,0.55
+Offshore,0.7
+Service - other,0.65
+Miscellaneous - fishing,0.6
+Miscellaneous - other,0.7

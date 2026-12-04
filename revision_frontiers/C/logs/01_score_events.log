@@ -1,0 +1,7 @@
+scored 339 pair-years in 19 s  opts={}  placebo=False
+pairs: 339 ports: 46 storms: 48
+intensity
+Tropical storm <50 kt    0.847
+Strong TS 50–63 kt       0.721
+Hurricane ≥64 kt         0.470
+dtype: float64

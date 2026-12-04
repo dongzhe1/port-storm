@@ -1,0 +1,11 @@
+imo,mmsi,ghg4_class,vclass,hours,co2_t,zones,main_zone,previous_call_port,previous_call_departure,next_call_port,next_call_arrival
+9250971,256075000,Container,cargo,5.61667,107.584,offshore 107.6 t,offshore,"Port of Savannah, GA",2020-08-09 12:55:26,"Houston Port Authority, TX",2020-10-10 19:31:23
+9286243,636092927,Container,cargo,6.84861,80.0896,offshore 80.1 t,offshore,"PortMiami, FL",2020-08-08 17:36:08,"Houston Port Authority, TX",2020-10-11 23:04:47
+9383431,372802000,Vehicle,cargo,44.383853,71.70348,offshore 36.6 t; port 32.0 t; channel 3.1 t,offshore,"Port Freeport, TX",2020-10-10 15:23:17,"Port of Brunswick, GA",2020-10-13 14:24:28
+9651101,538005045,Vehicle,cargo,47.181687,71.54701,offshore 35.8 t; port 32.6 t; channel 3.2 t,offshore,"Port Freeport, TX",2020-10-10 16:13:27,"Jacksonville, FL",2020-10-14 08:03:44
+9484716,403588000,Oil tanker,tanker,9.50583,65.3597,offshore 65.4 t,offshore,,,,
+9397080,235109536,Liquefied gas tanker,tanker,47.372519999999994,65.03533,anchorage 47.8 t; port 13.5 t; channel 3.7 t,anchorage,"Galveston, TX",2020-10-06 09:50:18,"Port Freeport, TX",2020-10-10 16:52:13
+9669873,257145000,Chemical tanker,tanker,40.447752200000004,61.265932,offshore 34.2 t; port 18.4 t; anchorage 5.9 t; channel 2.6 t; offshore_hold 0.1 t,offshore,"Houston Port Authority, TX",2020-10-08 20:33:52,"Port Freeport, TX",2020-10-10 13:44:40
+9670066,351699000,Bulk carrier,cargo,7.01917,60.4994,offshore 60.5 t,offshore,,,"Corpus Christi, TX",2020-10-12 17:41:27
+9472737,357460000,Chemical tanker,tanker,14.200033000000001,53.673201999999996,offshore 53.1 t; channel 0.6 t,offshore,"Houston Port Authority, TX",2020-10-01 02:30:13,"Houston Port Authority, TX",2020-10-10 22:31:55
+9594846,566644000,Oil tanker,tanker,13.9166778,52.880445,offshore 52.7 t; channel 0.2 t,offshore,"Corpus Christi, TX",2020-09-23 23:50:47,"Houston Port Authority, TX",2020-10-10 17:09:52

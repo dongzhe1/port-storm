@@ -1,0 +1,217 @@
+T_h,W_h,speed_floor,model,port_left_out,n_pairs,co2_saved_t
+24,24,0.6,v1.0.0,none,67,72423.55707433629
+24,24,0.6,v1.0.0,"Beaumont, TX",65,72423.55707433629
+24,24,0.6,v1.0.0,"Brownsville, TX",65,72389.07048142974
+24,24,0.6,v1.0.0,"Calhoun Port Authority, TX",65,71929.4429439222
+24,24,0.6,v1.0.0,"Canaveral Port District, FL",64,72213.09796271368
+24,24,0.6,v1.0.0,"Corpus Christi, TX",65,70312.67392173693
+24,24,0.6,v1.0.0,"Galveston, TX",65,64708.62534353063
+24,24,0.6,v1.0.0,"Greater Lafourche Port, LA",64,72704.3505809037
+24,24,0.6,v1.0.0,"Lake Charles Harbor District, LA",65,68926.05225265982
+24,24,0.6,v1.0.0,"Manatee County Port, FL",65,72423.55707433629
+24,24,0.6,v1.0.0,"Mobile, AL",65,72290.93955382642
+24,24,0.6,v1.0.0,"New Orleans, LA",63,69846.76141677077
+24,24,0.6,v1.0.0,"Orange County Nav District, TX",65,71947.23139845401
+24,24,0.6,v1.0.0,"Plaquemines Port District, LA",63,37724.55965111076
+24,24,0.6,v1.0.0,"Port Arthur, TX",65,72423.55707433629
+24,24,0.6,v1.0.0,"Port Everglades, FL",63,72423.55707433629
+24,24,0.6,v1.0.0,"Port Freeport, TX",66,71763.829229381
+24,24,0.6,v1.0.0,"Port of Greater Baton Rouge, LA",65,69872.208623047
+24,24,0.6,v1.0.0,"Port of Iberia District, LA",62,72423.55707433629
+24,24,0.6,v1.0.0,"Port of Palm Beach District, FL",62,71165.07599502857
+24,24,0.6,v1.0.0,"Port of Pascagoula, MS",65,68470.30393489363
+24,24,0.6,v1.0.0,"PortMiami, FL",64,68668.70413345759
+24,24,0.6,v1.0.0,"Sabine Pass Port Authority, TX",65,70110.74890851104
+24,24,0.6,v1.0.0,"South Louisiana, LA, Port of",64,67043.51490878961
+24,24,0.6,v1.0.0,"Tampa Port Authority, FL",66,71689.38441790311
+24,24,0.6,v1.0.0,"Terrebonne Parish Port, LA",64,72271.00875431947
+24,24,0.6,v1.0.0,"Texas City, TX",65,72423.55707433629
+24,24,0.6,"revised, main engine only",none,67,65331.89418920411
+24,24,0.6,"revised, main engine only","Beaumont, TX",65,65331.89418920411
+24,24,0.6,"revised, main engine only","Brownsville, TX",65,65300.839682852704
+24,24,0.6,"revised, main engine only","Calhoun Port Authority, TX",65,64886.68980697822
+24,24,0.6,"revised, main engine only","Canaveral Port District, FL",64,65141.36224668845
+24,24,0.6,"revised, main engine only","Corpus Christi, TX",65,63428.96561919255
+24,24,0.6,"revised, main engine only","Galveston, TX",65,58374.45348680715
+24,24,0.6,"revised, main engine only","Greater Lafourche Port, LA",64,65584.77954439676
+24,24,0.6,"revised, main engine only","Lake Charles Harbor District, LA",65,62179.93761846512
+24,24,0.6,"revised, main engine only","Manatee County Port, FL",65,65331.89418920411
+24,24,0.6,"revised, main engine only","Mobile, AL",65,65212.396281849564
+24,24,0.6,"revised, main engine only","New Orleans, LA",63,63002.996345866515
+24,24,0.6,"revised, main engine only","Orange County Nav District, TX",65,64902.53137675978
+24,24,0.6,"revised, main engine only","Plaquemines Port District, LA",63,34069.26194774665
+24,24,0.6,"revised, main engine only","Port Arthur, TX",65,65331.89418920411
+24,24,0.6,"revised, main engine only","Port Everglades, FL",63,65331.89418920411
+24,24,0.6,"revised, main engine only","Port Freeport, TX",66,64737.6002130132
+24,24,0.6,"revised, main engine only","Port of Greater Baton Rouge, LA",65,63022.48423707371
+24,24,0.6,"revised, main engine only","Port of Iberia District, LA",62,65331.89418920412
+24,24,0.6,"revised, main engine only","Port of Palm Beach District, FL",62,64197.29936159936
+24,24,0.6,"revised, main engine only","Port of Pascagoula, MS",65,61749.68509024852
+24,24,0.6,"revised, main engine only","PortMiami, FL",64,61948.761394841975
+24,24,0.6,"revised, main engine only","Sabine Pass Port Authority, TX",65,63233.208816067076
+24,24,0.6,"revised, main engine only","South Louisiana, LA, Port of",64,60469.43772217421
+24,24,0.6,"revised, main engine only","Tampa Port Authority, FL",66,64668.93938127776
+24,24,0.6,"revised, main engine only","Terrebonne Parish Port, LA",64,65194.359420978915
+24,24,0.6,"revised, main engine only","Texas City, TX",65,65331.89418920411
+24,24,0.6,revised,none,67,69968.93490485995
+24,24,0.6,revised,"Beaumont, TX",65,69968.93490485995
+24,24,0.6,revised,"Brownsville, TX",65,69937.57778725454
+24,24,0.6,revised,"Calhoun Port Authority, TX",65,69486.71788907879
+24,24,0.6,revised,"Canaveral Port District, FL",64,69770.62064423265
+24,24,0.6,revised,"Corpus Christi, TX",65,67981.74600289139
+24,24,0.6,revised,"Galveston, TX",65,62509.24397806047
+24,24,0.6,revised,"Greater Lafourche Port, LA",64,70239.17056403295
+24,24,0.6,revised,"Lake Charles Harbor District, LA",65,66219.53020928938
+24,24,0.6,revised,"Manatee County Port, FL",65,69968.93490485995
+24,24,0.6,revised,"Mobile, AL",65,69837.36688073652
+24,24,0.6,revised,"New Orleans, LA",63,67549.10075016187
+24,24,0.6,revised,"Orange County Nav District, TX",65,69522.48983804559
+24,24,0.6,revised,"Plaquemines Port District, LA",63,36765.81770018206
+24,24,0.6,revised,"Port Arthur, TX",65,69968.93490485995
+24,24,0.6,revised,"Port Everglades, FL",63,69968.93490485995
+24,24,0.6,revised,"Port Freeport, TX",66,69332.85359816816
+24,24,0.6,revised,"Port of Greater Baton Rouge, LA",65,67392.56018158463
+24,24,0.6,revised,"Port of Iberia District, LA",62,69968.93490485995
+24,24,0.6,revised,"Port of Palm Beach District, FL",62,68797.15046567416
+24,24,0.6,revised,"Port of Pascagoula, MS",65,66149.18258624223
+24,24,0.6,revised,"PortMiami, FL",64,66413.77342269274
+24,24,0.6,revised,"Sabine Pass Port Authority, TX",65,67709.96908587875
+24,24,0.6,revised,"South Louisiana, LA, Port of",64,64847.75717583877
+24,24,0.6,revised,"Tampa Port Authority, FL",66,69274.40014359399
+24,24,0.6,revised,"Terrebonne Parish Port, LA",64,69672.7342886996
+24,24,0.6,revised,"Texas City, TX",65,69968.93490485995
+24,24,0.6,"revised, economizer bound",none,67,64781.90167538139
+24,24,0.6,"revised, economizer bound","Beaumont, TX",65,64781.90167538139
+24,24,0.6,"revised, economizer bound","Brownsville, TX",65,64751.26185729597
+24,24,0.6,"revised, economizer bound","Calhoun Port Authority, TX",65,64347.348072284585
+24,24,0.6,"revised, economizer bound","Canaveral Port District, FL",64,64594.86379797625
+24,24,0.6,"revised, economizer bound","Corpus Christi, TX",65,62900.89188527506
+24,24,0.6,"revised, economizer bound","Galveston, TX",65,57944.63527418416
+24,24,0.6,"revised, economizer bound","Greater Lafourche Port, LA",64,65033.47050253764
+24,24,0.6,"revised, economizer bound","Lake Charles Harbor District, LA",65,61621.546271525636
+24,24,0.6,"revised, economizer bound","Manatee County Port, FL",65,64781.90167538139
+24,24,0.6,"revised, economizer bound","Mobile, AL",65,64665.36044028971
+24,24,0.6,"revised, economizer bound","New Orleans, LA",63,62457.41307051486
+24,24,0.6,"revised, economizer bound","Orange County Nav District, TX",65,64354.5010208928
+24,24,0.6,"revised, economizer bound","Plaquemines Port District, LA",63,33756.18178387982
+24,24,0.6,"revised, economizer bound","Port Arthur, TX",65,64781.90167538139
+24,24,0.6,"revised, economizer bound","Port Everglades, FL",63,64781.90167538139
+24,24,0.6,"revised, economizer bound","Port Freeport, TX",66,64196.8386302957
+24,24,0.6,"revised, economizer bound","Port of Greater Baton Rouge, LA",65,62519.66296792855
+24,24,0.6,"revised, economizer bound","Port of Iberia District, LA",62,64781.90167538139
+24,24,0.6,"revised, economizer bound","Port of Palm Beach District, FL",62,63648.4092046926
+24,24,0.6,"revised, economizer bound","Port of Pascagoula, MS",65,61228.28322904115
+24,24,0.6,"revised, economizer bound","PortMiami, FL",64,61423.83601499849
+24,24,0.6,"revised, economizer bound","Sabine Pass Port Authority, TX",65,62725.8294090354
+24,24,0.6,"revised, economizer bound","South Louisiana, LA, Port of",64,59928.244376248345
+24,24,0.6,"revised, economizer bound","Tampa Port Authority, FL",66,64132.94384397622
+24,24,0.6,"revised, economizer bound","Terrebonne Parish Port, LA",64,64624.61017937343
+24,24,0.6,"revised, economizer bound","Texas City, TX",65,64781.90167538139
+72,24,0.6,v1.0.0,none,67,148524.87290635376
+72,24,0.6,v1.0.0,"Beaumont, TX",65,148524.87290635376
+72,24,0.6,v1.0.0,"Brownsville, TX",65,148454.14844824458
+72,24,0.6,v1.0.0,"Calhoun Port Authority, TX",65,147511.55291234044
+72,24,0.6,v1.0.0,"Canaveral Port District, FL",64,148093.26730634642
+72,24,0.6,v1.0.0,"Corpus Christi, TX",65,144195.9133160621
+72,24,0.6,v1.0.0,"Galveston, TX",65,132703.23556778743
+72,24,0.6,v1.0.0,"Greater Lafourche Port, LA",64,149100.71896474395
+72,24,0.6,v1.0.0,"Lake Charles Harbor District, LA",65,141352.25559627506
+72,24,0.6,v1.0.0,"Manatee County Port, FL",65,148524.87290635376
+72,24,0.6,v1.0.0,"Mobile, AL",65,148252.9033818706
+72,24,0.6,v1.0.0,"New Orleans, LA",63,143240.42868673694
+72,24,0.6,v1.0.0,"Orange County Nav District, TX",65,147548.0331413608
+72,24,0.6,v1.0.0,"Plaquemines Port District, LA",63,77364.81959700445
+72,24,0.6,v1.0.0,"Port Arthur, TX",65,148524.87290635376
+72,24,0.6,v1.0.0,"Port Everglades, FL",63,148524.87290635376
+72,24,0.6,v1.0.0,"Port Freeport, TX",66,147171.91541181653
+72,24,0.6,v1.0.0,"Port of Greater Baton Rouge, LA",65,143292.6153402331
+72,24,0.6,v1.0.0,"Port of Iberia District, LA",62,148524.87290635376
+72,24,0.6,v1.0.0,"Port of Palm Beach District, FL",62,145944.00350542966
+72,24,0.6,v1.0.0,"Port of Pascagoula, MS",65,140417.6154914811
+72,24,0.6,v1.0.0,"PortMiami, FL",64,140824.49089869234
+72,24,0.6,v1.0.0,"Sabine Pass Port Authority, TX",65,143781.80928503242
+72,24,0.6,v1.0.0,"South Louisiana, LA, Port of",64,137491.5833090412
+72,24,0.6,v1.0.0,"Tampa Port Authority, FL",66,147019.2453882779
+72,24,0.6,v1.0.0,"Terrebonne Parish Port, LA",64,148212.0296719442
+72,24,0.6,v1.0.0,"Texas City, TX",65,148524.87290635376
+72,24,0.6,"revised, main engine only",none,67,128184.08140589052
+72,24,0.6,"revised, main engine only","Beaumont, TX",65,128184.08140589052
+72,24,0.6,"revised, main engine only","Brownsville, TX",65,128123.14680617047
+72,24,0.6,"revised, main engine only","Calhoun Port Authority, TX",65,127305.53743955634
+72,24,0.6,"revised, main engine only","Canaveral Port District, FL",64,127809.85698352705
+72,24,0.6,"revised, main engine only","Corpus Christi, TX",65,124423.4617050565
+72,24,0.6,"revised, main engine only","Galveston, TX",65,114580.26764503888
+72,24,0.6,"revised, main engine only","Greater Lafourche Port, LA",64,128680.30032771168
+72,24,0.6,"revised, main engine only","Lake Charles Harbor District, LA",65,121962.79732149612
+72,24,0.6,"revised, main engine only","Manatee County Port, FL",65,128184.08140589052
+72,24,0.6,"revised, main engine only","Mobile, AL",65,127950.22332308872
+72,24,0.6,"revised, main engine only","New Orleans, LA",63,123655.88579585229
+72,24,0.6,"revised, main engine only","Orange County Nav District, TX",65,127334.67451307658
+72,24,0.6,"revised, main engine only","Plaquemines Port District, LA",63,66681.49305913395
+72,24,0.6,"revised, main engine only","Port Arthur, TX",65,128184.08140589052
+72,24,0.6,"revised, main engine only","Port Everglades, FL",63,128184.08140589052
+72,24,0.6,"revised, main engine only","Port Freeport, TX",66,127016.39302228036
+72,24,0.6,"revised, main engine only","Port of Greater Baton Rouge, LA",65,123684.21191106386
+72,24,0.6,"revised, main engine only","Port of Iberia District, LA",62,128184.08140589052
+72,24,0.6,"revised, main engine only","Port of Palm Beach District, FL",62,125965.62766090225
+72,24,0.6,"revised, main engine only","Port of Pascagoula, MS",65,121192.16435648725
+72,24,0.6,"revised, main engine only","PortMiami, FL",64,121516.62598299737
+72,24,0.6,"revised, main engine only","Sabine Pass Port Authority, TX",65,124099.16839651189
+72,24,0.6,"revised, main engine only","South Louisiana, LA, Port of",64,118729.69866888812
+72,24,0.6,"revised, main engine only","Tampa Port Authority, FL",66,126873.56093584481
+72,24,0.6,"revised, main engine only","Terrebonne Parish Port, LA",64,127912.45085723542
+72,24,0.6,"revised, main engine only","Texas City, TX",65,128184.08140589052
+72,24,0.6,revised,none,67,135139.64247937428
+72,24,0.6,revised,"Beaumont, TX",65,135139.64247937428
+72,24,0.6,revised,"Brownsville, TX",65,135078.25396277325
+72,24,0.6,revised,"Calhoun Port Authority, TX",65,134205.5795627072
+72,24,0.6,revised,"Canaveral Port District, FL",64,134753.74457984333
+72,24,0.6,revised,"Corpus Christi, TX",65,131252.63228060477
+72,24,0.6,revised,"Galveston, TX",65,120782.45338191885
+72,24,0.6,revised,"Greater Lafourche Port, LA",64,135661.88685716596
+72,24,0.6,revised,"Lake Charles Harbor District, LA",65,128022.18620773253
+72,24,0.6,revised,"Manatee County Port, FL",65,135139.64247937428
+72,24,0.6,revised,"Mobile, AL",65,134887.67922141915
+72,24,0.6,revised,"New Orleans, LA",63,130475.0424022953
+72,24,0.6,revised,"Orange County Nav District, TX",65,134264.61220500525
+72,24,0.6,revised,"Plaquemines Port District, LA",63,70726.32668778708
+72,24,0.6,revised,"Port Arthur, TX",65,135139.64247937428
+72,24,0.6,revised,"Port Everglades, FL",63,135139.64247937428
+72,24,0.6,revised,"Port Freeport, TX",66,133909.2731000128
+72,24,0.6,revised,"Port of Greater Baton Rouge, LA",65,130239.32582783022
+72,24,0.6,revised,"Port of Iberia District, LA",62,135139.64247937428
+72,24,0.6,revised,"Port of Palm Beach District, FL",62,132865.40431701444
+72,24,0.6,revised,"Port of Pascagoula, MS",65,127791.41060047779
+72,24,0.6,revised,"PortMiami, FL",64,128214.1440247735
+72,24,0.6,revised,"Sabine Pass Port Authority, TX",65,130814.3088012294
+72,24,0.6,revised,"South Louisiana, LA, Port of",64,125297.17784938496
+72,24,0.6,revised,"Tampa Port Authority, FL",66,133781.75207931915
+72,24,0.6,revised,"Terrebonne Parish Port, LA",64,134630.01315881644
+72,24,0.6,revised,"Texas City, TX",65,135139.64247937428
+72,24,0.6,"revised, economizer bound",none,67,127359.09263515641
+72,24,0.6,"revised, economizer bound","Beaumont, TX",65,127359.09263515641
+72,24,0.6,"revised, economizer bound","Brownsville, TX",65,127298.78006783535
+72,24,0.6,"revised, economizer bound","Calhoun Port Authority, TX",65,126496.52483751584
+72,24,0.6,"revised, economizer bound","Canaveral Port District, FL",64,126990.10931045873
+72,24,0.6,"revised, economizer bound","Corpus Christi, TX",65,123631.35110418023
+72,24,0.6,"revised, economizer bound","Galveston, TX",65,113935.54032610434
+72,24,0.6,"revised, economizer bound","Greater Lafourche Port, LA",64,127853.33676492299
+72,24,0.6,"revised, economizer bound","Lake Charles Harbor District, LA",65,121125.21030108689
+72,24,0.6,"revised, economizer bound","Manatee County Port, FL",65,127359.09263515641
+72,24,0.6,"revised, economizer bound","Mobile, AL",65,127129.66956074891
+72,24,0.6,"revised, economizer bound","New Orleans, LA",63,122837.51088282476
+72,24,0.6,"revised, economizer bound","Orange County Nav District, TX",65,126512.62897927605
+72,24,0.6,"revised, economizer bound","Plaquemines Port District, LA",63,66211.8728133337
+72,24,0.6,"revised, economizer bound","Port Arthur, TX",65,127359.09263515641
+72,24,0.6,"revised, economizer bound","Port Everglades, FL",63,127359.09263515641
+72,24,0.6,"revised, economizer bound","Port Freeport, TX",66,126205.25064820409
+72,24,0.6,"revised, economizer bound","Port of Greater Baton Rouge, LA",65,122929.9800073461
+72,24,0.6,"revised, economizer bound","Port of Iberia District, LA",62,127359.09263515638
+72,24,0.6,"revised, economizer bound","Port of Palm Beach District, FL",62,125142.29242554207
+72,24,0.6,"revised, economizer bound","Port of Pascagoula, MS",65,120410.06156467619
+72,24,0.6,"revised, economizer bound","PortMiami, FL",64,120729.2379132321
+72,24,0.6,"revised, economizer bound","Sabine Pass Port Authority, TX",65,123338.09928596434
+72,24,0.6,"revised, economizer bound","South Louisiana, LA, Port of",64,117917.90864999933
+72,24,0.6,"revised, economizer bound","Tampa Port Authority, FL",66,126069.56762989247
+72,24,0.6,"revised, economizer bound","Terrebonne Parish Port, LA",64,127057.82699482713
+72,24,0.6,"revised, economizer bound","Texas City, TX",65,127359.09263515641

@@ -1,0 +1,4 @@
+run,Tropical storm <50 kt,Strong TS 50–63 kt,Hurricane ≥64 kt,total
+default,220,52,67,339
+A: baselines without 2020-2021,205,48,54,307
+"B: A, and events of 2020-2021 dropped",90,22,13,125

@@ -3,16 +3,20 @@
     scored against the remaining baseline years; permutation test with 2,000 draws of one placebo year per event.
  b) Leave one port or one cyclone out.
  c) Nine alternative normals (reference window, pooling width, median or mean, exclusion radius, minimum number of
-    baseline years, flat same-year normal).
+    baseline years, flat same-year normal), and the revision checks: 2020-2021 never baseline years (and their
+    events dropped); events without another cyclone in the event-year reference window or full event window
+    (panel.overlap_flags); the storm weather penalty on open-water main-engine fuel (panel.weather_penalty_z).
+    robust_runs_pooled.csv has the revision checks and the mean seasonal index in the layout of Supplementary Table 3.
  d) Dose-response: event-level ln(observed / normal) on wind at closest approach, distance, landfall, surge and rain,
     with cyclone-clustered standard errors, plus 10-knot wind bins.
-Writes robust_placebo.csv, robust_permutation.csv, robust_loo.csv, robust_normals.csv, robust_dose_response.csv,
-robust_dose_bins.csv, robust_jit_placebo.csv, placebo_results.csv.gz.
+Writes robust_placebo.csv, robust_permutation.csv, robust_loo.csv, robust_normals.csv, robust_runs_pooled.csv,
+robust_dose_response.csv, robust_dose_bins.csv, robust_jit_placebo.csv, placebo_results.csv.gz.
 """
 import os
 import numpy as np, pandas as pd
 import statsmodels.formula.api as smf
-from panel import load, run, OUT, boot_ratio
+from panel import load, run, OUT, boot_ratio, overlap_flags, weather_penalty_z
+import frontiers
 
 D = load()
 R = pd.read_csv(os.path.join(OUT, "panel_results.csv.gz"))
@@ -94,7 +98,26 @@ for name, opt in VARIANTS.items():
                 continue
             lo, hi = boot_ratio(d, "obs", "expected")
             nr.append(dict(variant=name, outcome=key[0], intensity=g, n=len(d), ratio=d.obs.sum() / d.expected.sum(), lo=lo, hi=hi))
-pd.DataFrame(nr).to_csv(os.path.join(OUT, "robust_normals.csv"), index=False)
+# revision checks (R1-1, R1-3): rows of robust_normals.csv and the Supplementary Table 3 layout
+R0, W0 = frontiers.cached_run("default", D=D, cache=False)
+RA, WA = frontiers.cached_run("drop_2020_2021", opts=dict(drop_years=(2020, 2021)), D=D, cache=False)
+RM, WM = frontiers.cached_run("mean", opts=dict(stat="mean"), D=D, cache=False)
+RW, WW = frontiers.cached_run("weather_penalty", D=dict(D, z=weather_penalty_z(D)), cache=False)
+FL = overlap_flags(D)
+keep = lambda d, m: d.merge(FL.loc[m, ["SID", "port"]], on=["SID", "port"])
+y2021 = lambda d: d[~d.season.isin([2020, 2021])]
+REV = [("2020–2021 not baseline years", RA, WA, True),
+       ("2020–2021 not baseline years, their events dropped", y2021(RA), y2021(WA), True),
+       ("without reference-window overlap", keep(R0, ~FL.ref_overlap), keep(W0, ~FL.ref_overlap), True),
+       ("without event-window overlap", keep(R0, ~FL.window_overlap), keep(W0, ~FL.window_overlap), True),
+       ("without either overlap", keep(R0, ~FL.ref_overlap & ~FL.window_overlap), keep(W0, ~FL.ref_overlap & ~FL.window_overlap), True),
+       ("mean not median", RM, WM, False),
+       ("storm weather penalty", RW, WW, True)]
+nr = pd.DataFrame(nr)
+nr = pd.concat([nr] + [frontiers.normals_rows(r, n) for n, r, _, new in REV if new], ignore_index=True)
+nr.to_csv(os.path.join(OUT, "robust_normals.csv"), index=False)
+pd.concat([frontiers.pooled_table(w, zones=frontiers.ZONES, label=n) for n, _, w, _ in REV]).to_csv(
+    os.path.join(OUT, "robust_runs_pooled.csv"), index=False)
 
 # ---------------------------------------------------------------- d) dose-response
 dr, bins = [], []

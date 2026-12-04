@@ -1,0 +1,91 @@
+basis,window,measure,zone,share
+"all port-days 2015-2023, 46 study ports",,co2,anchorage,0.055157672397497276
+"all port-days 2015-2023, 46 study ports",,co2,channel,0.10444269470392828
+"all port-days 2015-2023, 46 study ports",,co2,offshore,0.5815663439852686
+"all port-days 2015-2023, 46 study ports",,co2,offshore_hold,0.01534282691781694
+"all port-days 2015-2023, 46 study ports",,co2,port,0.24349046199548904
+"all port-days 2015-2023, 46 study ports",,ship_hours,anchorage,0.1215024050236296
+"all port-days 2015-2023, 46 study ports",,ship_hours,channel,0.07560201772523689
+"all port-days 2015-2023, 46 study ports",,ship_hours,offshore,0.2418078304839846
+"all port-days 2015-2023, 46 study ports",,ship_hours,offshore_hold,0.021809080169821454
+"all port-days 2015-2023, 46 study ports",,ship_hours,port,0.5392786665973275
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),co2,anchorage,0.05423080562131979
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),co2,channel,0.10624668003379531
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),co2,offshore,0.592370811463871
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),co2,offshore_hold,0.012923882631740281
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),co2,port,0.2342278202492735
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),ship_hours,anchorage,0.1223485834383887
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),ship_hours,channel,0.07534535180684486
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),ship_hours,offshore,0.24184704536100224
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),ship_hours,offshore_hold,0.01921821891269074
+"expected (baseline), 339 events",prep + storm + after (Table S2 shares),ship_hours,port,0.5412408004810734
+"expected (baseline), 339 events",storm,co2,anchorage,0.05624371046561504
+"expected (baseline), 339 events",storm,co2,channel,0.10554117344256718
+"expected (baseline), 339 events",storm,co2,offshore,0.5834113069608853
+"expected (baseline), 339 events",storm,co2,offshore_hold,0.01341574128895744
+"expected (baseline), 339 events",storm,co2,port,0.2413880678419751
+"expected (baseline), 339 events",storm,ship_hours,anchorage,0.12967767238329975
+"expected (baseline), 339 events",storm,ship_hours,channel,0.07675293091095993
+"expected (baseline), 339 events",storm,ship_hours,offshore,0.24001660706545744
+"expected (baseline), 339 events",storm,ship_hours,offshore_hold,0.019974116733847535
+"expected (baseline), 339 events",storm,ship_hours,port,0.5335786729064352
+"expected (baseline), 339 events",after,co2,anchorage,0.05359908108176599
+"expected (baseline), 339 events",after,co2,channel,0.10659329314439908
+"expected (baseline), 339 events",after,co2,offshore,0.5949829693132425
+"expected (baseline), 339 events",after,co2,offshore_hold,0.012736474791581683
+"expected (baseline), 339 events",after,co2,port,0.23208818166901085
+"expected (baseline), 339 events",after,ship_hours,anchorage,0.12028951520518734
+"expected (baseline), 339 events",after,ship_hours,channel,0.07488449928714278
+"expected (baseline), 339 events",after,ship_hours,offshore,0.24228626208468426
+"expected (baseline), 339 events",after,ship_hours,offshore_hold,0.018932120748591186
+"expected (baseline), 339 events",after,ship_hours,port,0.5436076026743945
+"expected (baseline), 339 events",event30,co2,anchorage,0.05331564740883674
+"expected (baseline), 339 events",event30,co2,channel,0.10697622233488153
+"expected (baseline), 339 events",event30,co2,offshore,0.5933281429435667
+"expected (baseline), 339 events",event30,co2,offshore_hold,0.0127572390827796
+"expected (baseline), 339 events",event30,co2,port,0.2336227482299355
+"expected (baseline), 339 events",event30,ship_hours,anchorage,0.12173991057533994
+"expected (baseline), 339 events",event30,ship_hours,channel,0.07504016681549897
+"expected (baseline), 339 events",event30,ship_hours,offshore,0.23918510898320677
+"expected (baseline), 339 events",event30,ship_hours,offshore_hold,0.018179632123691176
+"expected (baseline), 339 events",event30,ship_hours,port,0.5458551815022631
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),co2,anchorage,0.05555303097170385
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),co2,channel,0.12061295360597998
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),co2,offshore,0.6321240701444721
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),co2,offshore_hold,0.007374538391921308
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),co2,port,0.18433540688592273
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),ship_hours,anchorage,0.12952600188934352
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),ship_hours,channel,0.07767326546566801
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),ship_hours,offshore,0.24761165176925848
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),ship_hours,offshore_hold,0.010211163561846473
+"expected (baseline), 67 hurricane events",prep + storm + after (Table S2 shares),ship_hours,port,0.5349779173138836
+"expected (baseline), 67 hurricane events",storm,co2,anchorage,0.05247965018017959
+"expected (baseline), 67 hurricane events",storm,co2,channel,0.12056762217225385
+"expected (baseline), 67 hurricane events",storm,co2,offshore,0.6396775363320594
+"expected (baseline), 67 hurricane events",storm,co2,offshore_hold,0.006031890066626989
+"expected (baseline), 67 hurricane events",storm,co2,port,0.18124330124888036
+"expected (baseline), 67 hurricane events",storm,ship_hours,anchorage,0.12781422532898545
+"expected (baseline), 67 hurricane events",storm,ship_hours,channel,0.08050645752826625
+"expected (baseline), 67 hurricane events",storm,ship_hours,offshore,0.25261840181394407
+"expected (baseline), 67 hurricane events",storm,ship_hours,offshore_hold,0.00934844748751043
+"expected (baseline), 67 hurricane events",storm,ship_hours,port,0.5297124678412938
+"expected (baseline), 67 hurricane events",after,co2,anchorage,0.05602028862992422
+"expected (baseline), 67 hurricane events",after,co2,channel,0.12040965227838234
+"expected (baseline), 67 hurricane events",after,co2,offshore,0.6305437201129869
+"expected (baseline), 67 hurricane events",after,co2,offshore_hold,0.007552271132853429
+"expected (baseline), 67 hurricane events",after,co2,port,0.1854740678458531
+"expected (baseline), 67 hurricane events",after,ship_hours,anchorage,0.12927291727164084
+"expected (baseline), 67 hurricane events",after,ship_hours,channel,0.07664712409624642
+"expected (baseline), 67 hurricane events",after,ship_hours,offshore,0.24616119440712894
+"expected (baseline), 67 hurricane events",after,ship_hours,offshore_hold,0.010174632103326706
+"expected (baseline), 67 hurricane events",after,ship_hours,port,0.5377441321216571
+"expected (baseline), 67 hurricane events",event30,co2,anchorage,0.056198515264719424
+"expected (baseline), 67 hurricane events",event30,co2,channel,0.120591681709364
+"expected (baseline), 67 hurricane events",event30,co2,offshore,0.6277001023913401
+"expected (baseline), 67 hurricane events",event30,co2,offshore_hold,0.008028319138945538
+"expected (baseline), 67 hurricane events",event30,co2,port,0.18748138149563093
+"expected (baseline), 67 hurricane events",event30,ship_hours,anchorage,0.12967386258623897
+"expected (baseline), 67 hurricane events",event30,ship_hours,channel,0.07551695020535613
+"expected (baseline), 67 hurricane events",event30,ship_hours,offshore,0.23897001775542898
+"expected (baseline), 67 hurricane events",event30,ship_hours,offshore_hold,0.010385849870077245
+"expected (baseline), 67 hurricane events",event30,ship_hours,port,0.5454533195828986

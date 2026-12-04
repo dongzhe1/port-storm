@@ -1,0 +1,137 @@
+imo,mmsi,ghg4_class,vclass,hours,co2_t,zones,main_zone,previous_call_port,previous_call_departure,next_call_port,next_call_arrival
+9250971,256075000,Container,cargo,5.61667,107.584,offshore 107.6 t,offshore,"Port of Savannah, GA",2020-08-09 12:55:26,"Houston Port Authority, TX",2020-10-10 19:31:23
+9286243,636092927,Container,cargo,6.84861,80.0896,offshore 80.1 t,offshore,"PortMiami, FL",2020-08-08 17:36:08,"Houston Port Authority, TX",2020-10-11 23:04:47
+9383431,372802000,Vehicle,cargo,44.383853,71.70348,offshore 36.6 t; port 32.0 t; channel 3.1 t,offshore,"Port Freeport, TX",2020-10-10 15:23:17,"Port of Brunswick, GA",2020-10-13 14:24:28
+9651101,538005045,Vehicle,cargo,47.181687,71.54701,offshore 35.8 t; port 32.6 t; channel 3.2 t,offshore,"Port Freeport, TX",2020-10-10 16:13:27,"Jacksonville, FL",2020-10-14 08:03:44
+9484716,403588000,Oil tanker,tanker,9.50583,65.3597,offshore 65.4 t,offshore,,,,
+9397080,235109536,Liquefied gas tanker,tanker,47.372519999999994,65.03533,anchorage 47.8 t; port 13.5 t; channel 3.7 t,anchorage,"Galveston, TX",2020-10-06 09:50:18,"Port Freeport, TX",2020-10-10 16:52:13
+9669873,257145000,Chemical tanker,tanker,40.447752200000004,61.265932,offshore 34.2 t; port 18.4 t; anchorage 5.9 t; channel 2.6 t; offshore_hold 0.1 t,offshore,"Houston Port Authority, TX",2020-10-08 20:33:52,"Port Freeport, TX",2020-10-10 13:44:40
+9670066,351699000,Bulk carrier,cargo,7.01917,60.4994,offshore 60.5 t,offshore,,,"Corpus Christi, TX",2020-10-12 17:41:27
+9472737,357460000,Chemical tanker,tanker,14.200033000000001,53.673201999999996,offshore 53.1 t; channel 0.6 t,offshore,"Houston Port Authority, TX",2020-10-01 02:30:13,"Houston Port Authority, TX",2020-10-10 22:31:55
+9594846,566644000,Oil tanker,tanker,13.9166778,52.880445,offshore 52.7 t; channel 0.2 t,offshore,"Corpus Christi, TX",2020-09-23 23:50:47,"Houston Port Authority, TX",2020-10-10 17:09:52
+9414058,319963000,Chemical tanker,tanker,37.788866999999996,50.24493,offshore 38.2 t; anchorage 10.8 t; channel 1.2 t,offshore,"Houston Port Authority, TX",2020-10-08 14:21:36,"Port Freeport, TX",2020-10-15 16:13:21
+9391983,319014200,Chemical tanker,tanker,38.286699999999996,50.08506,port 42.8 t; offshore 4.1 t; channel 3.2 t,port,"Houston Port Authority, TX",2020-09-25 03:30:18,"Port Freeport, TX",2020-10-09 01:08:24
+9451410,353456000,Chemical tanker,tanker,46.71555,47.52875,port 19.7 t; anchorage 18.1 t; channel 8.0 t; offshore 1.9 t,port,"Galveston, TX",2020-10-07 21:17:06,"Port Freeport, TX",2020-10-10 13:13:21
+9218674,563754000,Container,cargo,8.09194,45.0857,offshore 45.1 t,offshore,"PortMiami, FL",2020-10-02 01:19:41,"Houston Port Authority, TX",2020-10-11 07:51:21
+9414084,319017500,Chemical tanker,tanker,10.7067,44.57211,offshore 44.4 t; offshore_hold 0.2 t,offshore,"Houston Port Authority, TX",2020-10-08 18:41:17,"Houston Port Authority, TX",2020-10-11 14:14:31
+9484728,403638000,Oil tanker,tanker,26.1533558,44.244236,offshore 43.9 t; channel 0.2 t; port 0.1 t,offshore,,,,
+9320752,235101303,Liquefied gas tanker,tanker,5.40361,42.7103,offshore 42.7 t,offshore,"Port Freeport, TX",2020-07-31 16:36:41,"Port Freeport, TX",2020-10-18 01:35:44
+9313486,308109000,Oil tanker,tanker,7.83056,40.8958,offshore 40.9 t,offshore,"Port of Long Beach, CA",2020-08-29 06:33:30,"Texas City, TX",2020-10-11 00:26:59
+9722807,311000390,Liquefied gas tanker,tanker,5.06194,39.936,offshore 39.9 t,offshore,"Houston Port Authority, TX",2020-04-29 15:49:16,,
+9221839,636014645,Container,cargo,3.40194,39.2546,offshore 39.3 t,offshore,"Plaquemines Port District, LA",2020-08-17 23:34:54,"Houston Port Authority, TX",2020-10-11 01:22:22
+9737371,249987000,Oil tanker,tanker,6.46139,38.5859,offshore 38.6 t,offshore,"Houston Port Authority, TX",2020-05-28 13:18:25,"Port Freeport, TX",2020-10-12 14:46:46
+9576789,566572000,Chemical tanker,tanker,9.479726000000001,37.657119,offshore 37.2 t; channel 0.5 t,offshore,"Beaumont, TX",2020-10-08 17:28:41,"Beaumont, TX",2020-10-11 02:19:43
+9480203,218847000,Container,cargo,9.15556,36.8943,offshore 36.9 t,offshore,"Houston Port Authority, TX",2020-08-20 14:09:49,"Houston Port Authority, TX",2020-10-12 13:13:48
+9177569,636011289,Liquefied gas tanker,tanker,5.6375,36.0124,offshore 36.0 t,offshore,"Houston Port Authority, TX",2020-10-08 06:39:26,,
+9637117,636015875,Chemical tanker,tanker,10.7272667,35.031951,offshore 34.7 t; offshore_hold 0.3 t,offshore,"Beaumont, TX",2020-10-08 13:07:09,"Beaumont, TX",2020-10-13 01:19:39
+9688350,538005426,Chemical tanker,tanker,11.0697,34.9236,offshore 34.9 t,offshore,"Texas City, TX",2020-10-08 06:09:35,"Houston Port Authority, TX",2020-10-11 17:08:16
+9437933,247304600,Ro-Ro,cargo,13.714732999999999,33.439001,offshore 27.2 t; channel 3.8 t; port 1.6 t; anchorage 0.8 t,offshore,"New York, NY & NJ",2020-09-04 05:45:54,"Port Freeport, TX",2020-10-10 22:07:57
+9518907,538004199,Oil tanker,tanker,7.24194,33.2154,offshore 33.2 t,offshore,"Beaumont, TX",2020-09-25 13:23:55,"Port Arthur, TX",2020-10-13 21:17:26
+8902424,370360000,Bulk carrier,cargo,2.86667,33.1216,offshore 33.1 t,offshore,"Houston Port Authority, TX",2020-10-10 14:22:33,,
+9692155,219605000,Chemical tanker,tanker,12.068889,32.818924,offshore 32.3 t; anchorage 0.2 t; channel 0.2 t,offshore,"Houston Port Authority, TX",2020-10-07 17:49:15,,
+9555307,354628000,Oil tanker,tanker,7.42389,31.8461,offshore 31.8 t,offshore,"New Haven, CT",2020-10-03 19:13:37,"Galveston, TX",2020-10-10 20:38:37
+9726592,538006769,Oil tanker,tanker,15.777821999999999,31.734536,offshore 31.5 t; offshore_hold 0.2 t,offshore,"Beaumont, TX",2020-10-08 19:10:02,"Beaumont, TX",2020-10-12 21:15:21
+9594822,566453000,Oil tanker,tanker,5.43667,31.6107,offshore 31.6 t,offshore,"Houston Port Authority, TX",2020-09-25 18:26:17,"Houston Port Authority, TX",2020-10-12 20:19:13
+9405899,353576000,Chemical tanker,tanker,11.7683,31.5762,offshore 31.6 t,offshore,"Galveston, TX",2020-10-03 13:04:46,"Port of Pascagoula, MS",2020-10-22 00:00:08
+9683350,357258000,Chemical tanker,tanker,17.2022333,31.5043453,offshore 31.4 t; offshore_hold 0.1 t,offshore,"Port of Pascagoula, MS",2020-09-23 20:27:24,"Galveston, TX",2020-10-17 12:47:45
+9692375,538006666,Chemical tanker,tanker,11.994444399999999,31.272146999999997,offshore 31.0 t; channel 0.3 t,offshore,"Plaquemines Port District, LA",2020-08-08 09:03:49,"Houston Port Authority, TX",2020-10-11 11:59:05
+9417335,311000223,Oil tanker,tanker,24.521431,30.286479,offshore 24.6 t; channel 3.7 t; anchorage 1.2 t; port 0.7 t,offshore,"Mobile, AL",2020-09-25 18:55:24,,
+9309588,636012465,Chemical tanker,tanker,6.15528,29.6931,offshore 29.7 t,offshore,"Houston Port Authority, TX",2020-09-28 15:31:26,"Houston Port Authority, TX",2020-10-11 06:36:56
+9225342,636011454,Liquefied gas tanker,tanker,10.0503,29.5239,offshore 29.5 t,offshore,"Beaumont, TX",2020-10-08 04:10:19,"Beaumont, TX",2020-10-11 22:17:36
+9611955,355147000,Liquefied gas tanker,tanker,4.4825,29.3191,offshore 29.3 t,offshore,"Galveston, TX",2020-10-06 19:19:49,"Beaumont, TX",2020-10-11 22:33:47
+9177806,205543000,Liquefied gas tanker,tanker,8.72778,28.6678,offshore 28.7 t,offshore,"Houston Port Authority, TX",2020-03-30 20:15:31,"Houston Port Authority, TX",2020-10-13 10:56:19
+9752292,538006976,Liquefied gas tanker,tanker,3.555,28.0988,offshore 28.1 t,offshore,"Houston Port Authority, TX",2020-10-10 13:39:43,,
+9313498,309198000,Oil tanker,tanker,14.322256000000001,27.531681000000003,offshore 27.3 t; offshore_hold 0.2 t,offshore,"Corpus Christi, TX",2020-09-27 14:03:38,"Beaumont, TX",2020-10-17 18:05:27
+9359454,538005256,Liquefied gas tanker,tanker,5.02833,26.7529,offshore 26.8 t,offshore,"Houston Port Authority, TX",2020-07-21 13:20:34,"Houston Port Authority, TX",2020-10-10 22:06:57
+9396488,538003027,Chemical tanker,tanker,8.775838,26.448064,offshore 26.0 t; offshore_hold 0.4 t,offshore,"Port Arthur, TX",2020-10-08 19:45:22,"Port Arthur, TX",2020-10-11 20:25:50
+9470911,563097500,Chemical tanker,tanker,5.39333,26.2264,offshore 26.2 t,offshore,"New York, NY & NJ",2020-09-29 23:27:13,"Houston Port Authority, TX",2020-10-12 06:53:52
+9786231,374220000,Chemical tanker,tanker,16.4592,25.7885,offshore 25.8 t,offshore,,,,
+9484089,311000466,Oil tanker,tanker,7.33333,25.6363,offshore 25.6 t,offshore,"Texas City, TX",2020-10-02 01:44:17,"Port Freeport, TX",2020-10-20 23:36:15
+9558268,566977000,Bulk carrier,cargo,6.59833,25.6039,offshore 25.6 t,offshore,"Corpus Christi, TX",2020-07-17 17:49:26,"Houston Port Authority, TX",2020-10-11 19:26:29
+9334557,538004214,Oil tanker,tanker,4.93306,25.5099,offshore 25.5 t,offshore,"Houston Port Authority, TX",2020-10-05 08:20:09,"Houston Port Authority, TX",2020-10-14 13:56:01
+9413327,235100007,Liquefied gas tanker,tanker,6.88,25.3588,offshore 25.4 t,offshore,"Lake Charles Harbor District, LA",2020-05-15 10:53:28,,
+9275036,636016851,Container,cargo,8.98722,24.2661,offshore 24.3 t,offshore,"San Juan, PR",2020-09-23 05:02:37,"Houston Port Authority, TX",2020-10-12 13:59:59
+9351543,636015972,Chemical tanker,tanker,14.797489,24.056299000000003,offshore 23.6 t; channel 0.4 t,offshore,"Houston Port Authority, TX",2020-10-08 17:09:20,"Texas City, TX",2020-10-11 01:26:56
+9790220,563027500,Liquefied gas tanker,tanker,3.4075,23.4747,offshore 23.5 t,offshore,,,,
+9465992,564958000,Chemical tanker,tanker,10.8314,23.2327,offshore 23.2 t,offshore,"Honolulu, O'ahu, HI",2017-08-16 20:54:17,"Houston Port Authority, TX",2020-10-12 23:27:26
+9359595,538006825,Chemical tanker,tanker,10.538577799999999,23.029810100000002,offshore 23.0 t; channel 0.1 t,offshore,"Houston Port Authority, TX",2020-10-08 11:09:23,"Houston Port Authority, TX",2020-10-10 17:49:13
+9398723,235076272,Oil tanker,tanker,5.38361,22.8591,offshore 22.9 t,offshore,"Houston Port Authority, TX",2020-04-13 13:44:39,"Beaumont, TX",2020-10-12 20:37:40
+9347255,636016649,Container,cargo,3.179171,22.534270000000003,offshore 19.2 t; channel 3.3 t,offshore,"Port Freeport, TX",2020-10-09 00:00:04,,
+9312860,311476000,Oil tanker,tanker,4.50417,22.1078,offshore 22.1 t,offshore,"Plaquemines Port District, LA",2020-09-28 17:30:46,"Beaumont, TX",2020-10-13 23:22:56
+9376660,319994000,Chemical tanker,tanker,11.1188556,22.0467594,offshore 22.0 t; channel 0.1 t,offshore,"Houston Port Authority, TX",2020-10-07 10:33:37,"Houston Port Authority, TX",2020-10-12 16:00:15
+9178202,319445000,Chemical tanker,tanker,4.443333,21.99372,offshore 20.8 t; channel 1.2 t,offshore,"Houston Port Authority, TX",2020-10-08 19:29:02,,
+9337341,538002844,Oil tanker,tanker,5.24111,21.9443,offshore 21.9 t,offshore,"Houston Port Authority, TX",2020-10-07 21:51:20,"Beaumont, TX",2020-10-15 22:49:22
+9252955,538002648,Oil tanker,tanker,11.4969,21.8606,offshore 21.9 t,offshore,"Houston Port Authority, TX",2020-10-06 04:03:46,"Houston Port Authority, TX",2020-10-12 04:02:21
+9563706,305717000,General cargo,cargo,6.95667,21.5916,offshore 21.6 t,offshore,"Houston Port Authority, TX",2020-09-29 19:42:51,"Houston Port Authority, TX",2020-10-14 00:25:28
+9461697,219398000,Chemical tanker,tanker,5.21472,20.9582,offshore 21.0 t,offshore,"Beaumont, TX",2020-09-05 20:42:13,"Houston Port Authority, TX",2020-10-16 03:35:39
+9251585,636017917,Oil tanker,tanker,6.8413900000000005,20.856072,offshore 20.6 t; offshore_hold 0.2 t,offshore,,,"Galveston, TX",2020-10-22 03:49:43
+8219334,215035000,Bulk carrier,cargo,8.81667,20.7606,offshore 20.8 t,offshore,"Plaquemines Port District, LA",2020-09-22 04:34:24,"Houston Port Authority, TX",2020-10-13 09:18:13
+9627966,258703000,Liquefied gas tanker,tanker,6.86111,20.2816,offshore 20.3 t,offshore,"Lake Charles Harbor District, LA",2020-03-19 00:43:44,,
+9287340,209156000,General cargo,cargo,5.61444,20.0725,offshore 20.1 t,offshore,"Lake Charles Harbor District, LA",2020-10-08 00:55:26,"Lake Charles Harbor District, LA",2020-10-21 15:22:30
+9682394,538005910,Chemical tanker,tanker,4.53639,20.051153,offshore 19.8 t; channel 0.3 t,offshore,"Houston Port Authority, TX",2020-10-08 13:14:34,"Texas City, TX",2020-10-11 02:28:35
+9704805,338158000,Chemical tanker,tanker,4.26917,19.8022,offshore 19.8 t,offshore,"Canaveral Port District, FL",2020-10-04 12:53:37,"Port Arthur, TX",2020-10-10 22:44:28
+9350862,256182000,Chemical tanker,tanker,4.523614,19.397103,offshore 15.8 t; channel 3.1 t; port 0.4 t,offshore,"Port Freeport, TX",2020-10-09 00:41:07,,
+9339985,538002845,Oil tanker,tanker,4.328889,18.942096,offshore 18.2 t; offshore_hold 0.7 t,offshore,"Corpus Christi, TX",2020-09-30 14:31:32,"Galveston, TX",2020-10-10 18:02:18
+9324497,403548000,Oil tanker,tanker,4.87778,18.9203,offshore 18.9 t,offshore,"Houston Port Authority, TX",2020-10-08 21:38:48,,
+9342217,566931000,Oil tanker,tanker,20.4039,18.550344,offshore 18.3 t; offshore_hold 0.2 t,offshore,"Houston Port Authority, TX",2020-08-09 22:21:04,,
+9725897,249832000,Bulk carrier,cargo,4.93167,18.1612,offshore 18.2 t,offshore,,,,
+9408554,538003470,Oil tanker,tanker,16.804978,17.520339,offshore 17.0 t; offshore_hold 0.5 t,offshore,"Galveston, TX",2020-09-12 14:06:55,,
+9743928,636017711,Liquefied gas tanker,tanker,2.21667,17.4722,offshore 17.5 t,offshore,"Houston Port Authority, TX",2020-07-10 12:33:08,,
+9375575,311037700,Chemical tanker,tanker,14.5271778,17.408336,offshore 17.3 t; offshore_hold 0.1 t,offshore,"New Haven, CT",2020-09-01 04:54:18,"Houston Port Authority, TX",2020-10-13 17:16:17
+9508471,305865000,General cargo,cargo,21.9480778,17.2070759,offshore 17.2 t; channel 0.0 t,offshore,"Houston Port Authority, TX",2020-10-06 13:17:19,"Port Arthur, TX",2020-10-10 22:56:37
+9553414,351106000,Chemical tanker,tanker,8.78417,17.0103,offshore 17.0 t,offshore,"Houston Port Authority, TX",2020-10-03 22:59:48,,
+9596997,538004026,Oil tanker,tanker,5.591111,16.378981,offshore 15.6 t; offshore_hold 0.8 t,offshore,"Houston Port Authority, TX",2020-09-28 14:08:16,"Beaumont, TX",2020-10-16 21:23:25
+9387695,257375000,Chemical tanker,tanker,6.877782,15.948155,offshore 15.4 t; channel 0.6 t,offshore,"Houston Port Authority, TX",2020-10-08 15:01:18,"Houston Port Authority, TX",2020-10-13 20:34:14
+9324277,636013234,Liquefied gas tanker,tanker,3.73861,15.4089,offshore 15.4 t,offshore,"Lake Charles Harbor District, LA",2020-05-28 23:52:25,,
+9430131,235070716,General cargo,cargo,4.97806,15.3626,offshore 15.4 t,offshore,"Port of Palm Beach District, FL",2020-09-26 09:14:33,"Houston Port Authority, TX",2020-10-11 03:24:21
+9352133,232020054,Chemical tanker,tanker,5.61694,14.658,offshore 14.7 t,offshore,"Houston Port Authority, TX",2020-10-10 10:35:42,"Houston Port Authority, TX",2020-10-15 08:38:31
+9327449,636016406,Chemical tanker,tanker,11.290866699999999,14.3964597,offshore 14.3 t; offshore_hold 0.1 t,offshore,"Houston Port Authority, TX",2020-10-06 13:55:52,,
+9282924,566198000,Chemical tanker,tanker,5.77222,14.1343,offshore 14.1 t,offshore,"Galveston, TX",2020-09-01 08:36:46,,
+9407201,356903000,Chemical tanker,tanker,13.853078,13.955994,offshore 13.4 t; offshore_hold 0.6 t,offshore,"Houston Port Authority, TX",2020-10-08 03:37:51,"Houston Port Authority, TX",2020-10-10 23:03:38
+9391995,319017600,Chemical tanker,tanker,4.38722,13.3566,offshore 13.4 t,offshore,"Houston Port Authority, TX",2020-10-08 12:27:31,"Texas City, TX",2020-10-18 00:34:09
+9330020,636017332,Chemical tanker,tanker,4.86056,12.9507,offshore 13.0 t,offshore,"Beaumont, TX",2020-10-07 21:05:48,"Beaumont, TX",2020-10-11 00:08:36
+9624938,538004979,Liquefied gas tanker,tanker,0.873333,12.717336,offshore 12.4 t; offshore_hold 0.3 t,offshore,"Port Freeport, TX",2020-10-08 21:34:36,,
+9636462,351754000,Bulk carrier,cargo,2.8500033,12.558387000000002,offshore 12.3 t; channel 0.3 t,offshore,"Galveston, TX",2020-10-08 18:36:48,,
+9553397,372197000,Chemical tanker,tanker,4.68389,12.1677762,offshore 12.1 t; offshore_hold 0.0 t,offshore,"Houston Port Authority, TX",2020-09-05 09:35:28,"Houston Port Authority, TX",2020-10-18 11:19:39
+9681144,538005902,Chemical tanker,tanker,2.43611,12.0471,offshore 12.0 t,offshore,"Houston Port Authority, TX",2020-10-07 12:23:34,,
+9542350,246876000,General cargo,cargo,7.1025,11.6495,offshore 11.6 t,offshore,"Jacksonville, FL",2020-08-13 22:59:09,"Houston Port Authority, TX",2020-10-12 01:01:19
+9477529,477746800,Chemical tanker,tanker,8.08083,11.6087,offshore 11.6 t,offshore,"Plaquemines Port District, LA",2020-10-06 18:47:31,"Houston Port Authority, TX",2020-10-12 02:51:02
+9316141,338492000,Vehicle,cargo,2.69306,10.8217,offshore 10.8 t,offshore,"Galveston, TX",2020-08-08 04:58:28,"Galveston, TX",2020-10-10 15:34:36
+8604979,372487000,Bulk carrier,cargo,11.80889,10.21081,offshore 8.3 t; anchorage 1.9 t,offshore,"Port Freeport, TX",2020-05-11 12:26:06,"Port Freeport, TX",2020-10-18 13:29:19
+9697909,636016740,Chemical tanker,tanker,7.7413929999999995,10.13176,channel 8.4 t; offshore 1.7 t,channel,"Houston Port Authority, TX",2020-10-08 07:49:31,"Houston Port Authority, TX",2020-10-10 20:06:56
+9199323,319194000,Chemical tanker,tanker,4.75833,9.96626,offshore 10.0 t,offshore,"Galveston, TX",2020-09-29 21:14:29,"Houston Port Authority, TX",2020-10-11 04:33:37
+9553660,219558000,Liquefied gas tanker,tanker,7.34056,9.78115,offshore 9.8 t,offshore,"Houston Port Authority, TX",2020-10-01 03:02:28,"Houston Port Authority, TX",2020-10-11 07:23:55
+9199373,366902000,Offshore,other,43.5205733,9.633390799999999,port 8.1 t; channel 1.5 t; offshore 0.0 t; anchorage 0.0 t,port,,,,
+9202766,366898000,Offshore,other,42.9141689,9.5938273,port 8.0 t; channel 1.5 t; offshore 0.1 t; anchorage 0.0 t,port,,,,
+8912194,353402000,Liquefied gas tanker,tanker,6.9725,9.2407,offshore 9.2 t,offshore,"Plaquemines Port District, LA",2020-06-18 13:37:52,"Texas City, TX",2020-10-10 20:20:47
+9271200,367124980,Offshore,other,48.0033,9.1108,port 9.1 t,port,,,,
+9199311,319121000,Chemical tanker,tanker,9.82194,8.857372999999999,offshore 8.7 t; channel 0.2 t,offshore,"Houston Port Authority, TX",2020-10-06 22:41:29,"Houston Port Authority, TX",2020-10-11 14:32:23
+9207900,369093000,Offshore,other,37.976123300000005,8.7200004,port 6.9 t; offshore 1.0 t; channel 0.8 t; anchorage 0.0 t,port,,,,
+9545211,636016176,Liquefied gas tanker,tanker,5.98556,8.54765,offshore 8.5 t,offshore,"Houston Port Authority, TX",2020-10-10 10:55:35,,
+9626534,403532001,Ro-Ro,cargo,3.405,8.3937,offshore 8.4 t,offshore,"Baltimore, MD",2020-06-06 02:05:31,"Houston Port Authority, TX",2020-10-11 13:24:44
+9269269,636091265,Liquefied gas tanker,tanker,5.70833,8.15525,offshore 8.2 t,offshore,"Galveston, TX",2020-09-28 15:51:59,"Galveston, TX",2020-10-15 04:27:47
+9577678,338002000,Offshore,other,12.542221900000001,7.9709353,offshore 4.4 t; channel 3.3 t; anchorage 0.3 t; offshore_hold 0.0 t,offshore,,,,
+9568835,367506560,Offshore,other,10.169440000000002,7.93672,offshore 6.7 t; channel 1.2 t,offshore,,,,
+9479840,373885000,Chemical tanker,tanker,7.966388,7.704737,offshore 7.4 t; offshore_hold 0.3 t,offshore,"Houston Port Authority, TX",2020-08-30 17:48:59,"Houston Port Authority, TX",2020-10-12 18:37:53
+9191096,366750490,Offshore,other,32.646703,7.6225885,port 5.7 t; offshore 1.2 t; channel 0.4 t; anchorage 0.3 t; offshore_hold 0.1 t,port,,,,
+9558555,368230000,Offshore,other,39.0542,7.41229,port 7.4 t,port,,,,
+9511167,636015004,Chemical tanker,tanker,6.38917,7.37282,offshore 7.4 t,offshore,"Baltimore, MD",2020-09-29 19:50:59,"Houston Port Authority, TX",2020-10-11 07:35:29
+9624914,538004980,Liquefied gas tanker,tanker,1.16139,7.21272,offshore 7.2 t,offshore,"Lake Charles Harbor District, LA",2020-02-19 17:26:15,"Lake Charles Harbor District, LA",2020-10-20 16:10:43
+9685621,257427000,Bulk carrier,cargo,10.691944,6.923252,offshore 6.7 t; channel 0.2 t,offshore,"Houston Port Authority, TX",2020-10-01 01:25:19,"Texas City, TX",2020-10-10 18:25:28
+9312846,311177000,Oil tanker,tanker,7.46389,6.7847,offshore 6.8 t,offshore,"Houston Port Authority, TX",2020-09-28 18:38:03,"Houston Port Authority, TX",2020-10-12 07:16:16
+9752357,367653220,Offshore,other,5.35583,6.1014,offshore 6.1 t,offshore,,,,
+9711286,319073100,Bulk carrier,cargo,1.10861,4.93693,offshore 4.9 t,offshore,"Grays Harbor Port District, WA",2019-05-24 12:21:40,"Houston Port Authority, TX",2020-10-11 18:44:13
+9643520,367530350,Offshore,other,6.28889,4.55571,offshore 4.6 t,offshore,,,,
+9551636,303517000,Offshore,other,5.072504400000001,4.2870129,offshore 4.3 t; offshore_hold 0.0 t,offshore,,,,
+9447249,367690000,Service - tug,other,5.62778,3.90544,offshore 3.9 t,offshore,,,,
+9585065,367388340,Service - tug,other,47.35476,3.373544,port 2.7 t; channel 0.7 t,port,,,,
+9660968,367596750,Service - tug,other,43.47083000000001,3.279669,port 2.4 t; channel 0.9 t,port,,,,
+9794202,367735750,Service - tug,other,44.16026,3.197975,port 2.5 t; channel 0.7 t,port,,,,
+9411305,636014623,Chemical tanker,tanker,3.45194,2.96746,offshore 3.0 t,offshore,"Boston, MA",2020-09-28 13:35:46,"Houston Port Authority, TX",2020-10-11 00:55:45
+9575113,368145530,Offshore,other,7.34167,2.87268,channel 1.8 t; offshore 1.1 t,channel,,,,
+9624885,338047000,Offshore,other,2.139442,2.820558,offshore 2.6 t; offshore_hold 0.3 t,offshore,,,,
+9643518,369385000,Offshore,other,2.9302799999999998,2.69495,channel 1.5 t; offshore 1.2 t,channel,,,,
+9416109,538004885,Chemical tanker,tanker,4.89556,2.64688,offshore 1.6 t; offshore_hold 1.1 t,offshore,"Port of Charleston, SC",2020-10-03 06:30:23,"Galveston, TX",2020-10-10 18:22:40
+9369423,366341000,Service - tug,other,2.50278,1.72003,offshore 1.7 t,offshore,,,,
+9371672,636091782,Liquefied gas tanker,tanker,3.43889,1.05411,offshore 1.1 t,offshore,"Calhoun Port Authority, TX",2020-08-31 23:12:31,"Houston Port Authority, TX",2020-10-10 15:20:43
+8651324,367481540,Service - tug,other,1.2808329999999999,0.49306700000000003,offshore 0.4 t; channel 0.1 t,offshore,,,,

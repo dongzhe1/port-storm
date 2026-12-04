@@ -1,0 +1,263 @@
+== (1) winners/losers
+  window    measure   n  sig_up  sig_down  expected_up_by_chance  expected_down_by_chance  share_point_above_1
+  storm        CO2 339       2        98                    7.7                      9.5                0.251
+  storm        NOx 339       3       105                    6.3                     10.9                0.209
+  storm ship-hours 339       4        73                    5.6                     11.6                0.357
+  after        CO2 339      18        12                    7.7                      9.5                0.643
+  after        NOx 339      11         9                    6.7                     10.2                0.649
+  after ship-hours 339      14         6                    6.7                     10.5                0.617
+event30        CO2 339      11        12                    8.6                      8.6                0.563
+event30        NOx 339       8        12                    7.0                     10.2                0.575
+event30 ship-hours 339      20         6                    7.9                      9.3                0.575
+whole event: net CO2 change +0.83% of normal; top 10 of 191 events with a point increase carry 28% of all increases
+significant whole-event CO2 changes:
+     storm  season                           port             intensity  min_dist_km  k_days    lh    lc    ln port_type             layout  dir
+   HARVEY    2017                Brownsville, TX      Hurricane ≥64 kt        151.2       7  0.71  0.41  0.24     Mixed         Open coast   up
+   HARVEY    2017                  Galveston, TX Tropical storm <50 kt        103.0       7  0.32  0.18  0.05    Energy Coastal, anchorage   up
+   HARVEY    2017 Sabine Pass Port Authority, TX Tropical storm <50 kt         60.3       7  0.28  0.30  0.12    Energy Coastal, anchorage   up
+     IRMA    2017                  PortMiami, FL      Hurricane ≥64 kt        120.5       3  0.00  0.11  0.10     Mixed         Open coast   up
+     BETA    2020                   Beaumont, TX Tropical storm <50 kt         17.1       6  0.53  0.53  0.42    Energy     River / inland   up
+    HENRI    2021              New York, NY & NJ Tropical storm <50 kt         88.7       3  0.08  0.27  0.31     Mixed         Open coast   up
+      IDA    2021                New Orleans, LA      Hurricane ≥64 kt         59.5       3  0.24  0.33  0.28     Mixed     River / inland   up
+      IDA    2021     South Jersey Port Corp, NJ Tropical storm <50 kt         60.6       2  0.15  0.26  0.20     Cargo         Open coast   up
+ NICHOLAS    2021                New Orleans, LA Tropical storm <50 kt        165.6       4  0.39  0.59  0.56     Mixed     River / inland   up
+     ALEX    2022                  PortMiami, FL Tropical storm <50 kt        140.0       2  0.01  0.11  0.11     Mixed         Open coast   up
+   NICOLE    2022        Manatee County Port, FL    Strong TS 50–63 kt         94.5       3  0.08  0.40  0.37     Cargo         Open coast   up
+   IMELDA    2019                   Beaumont, TX Tropical storm <50 kt        102.5       3 -0.21 -0.45 -0.27    Energy     River / inland down
+CRISTOBAL    2020     Greater Lafourche Port, LA Tropical storm <50 kt         42.8       3  0.01 -0.26 -0.10   Service         Open coast down
+    LAURA    2020 Orange County Nav District, TX      Hurricane ≥64 kt         63.2       3 -0.08 -0.35 -0.21    Energy     River / inland down
+    MARCO    2020 Orange County Nav District, TX Tropical storm <50 kt        191.8       1 -0.09 -0.39 -0.23    Energy     River / inland down
+    MARCO    2020  Plaquemines Port District, LA Tropical storm <50 kt         56.4       3 -0.13 -0.19 -0.22     Mixed         Open coast down
+    MARCO    2020   South Louisiana, LA, Port of Tropical storm <50 kt        146.8       2 -0.13 -0.37 -0.28    Energy     River / inland down
+      ETA    2020                  PortMiami, FL    Strong TS 50–63 kt         81.5       5 -0.11 -0.21 -0.13     Mixed         Open coast down
+CLAUDETTE    2021     Terrebonne Parish Port, LA Tropical storm <50 kt         18.4       3 -0.13 -0.27 -0.25     Mixed         Open coast down
+     ELSA    2021     South Jersey Port Corp, NJ    Strong TS 50–63 kt         59.4       2 -0.10 -0.22 -0.14     Cargo         Open coast down
+      IDA    2021     Greater Lafourche Port, LA      Hurricane ≥64 kt         21.2       4 -0.41 -0.37 -0.39   Service         Open coast down
+      IDA    2021                  Searsport, ME Tropical storm <50 kt        190.0       3  0.13 -0.53 -0.55     Mixed         Open coast down
+ NICHOLAS    2021                   Beaumont, TX Tropical storm <50 kt          6.1       5 -0.29 -0.86 -0.54    Energy     River / inland down
+== port types
+ port_type
+Cargo      14
+Energy     15
+Mixed      15
+Service     2
+dtype: int64 
+ layout
+Coastal, anchorage     2
+Open coast            35
+River / inland         9
+dtype: int64 
+ region
+Atlantic    22
+Gulf        24
+dtype: int64
+port_type
+Cargo      Albany Port District, NY, Baltimore, MD, Jacks...
+Energy     Beaumont, TX, Calhoun Port Authority, TX, Corp...
+Mixed      Boston, MA, Brownsville, TX, Canaveral Port Di...
+Service    Greater Lafourche Port, LA, Port of Iberia Dis...
+layout
+Coastal, anchorage        Galveston, TX, Sabine Pass Port Authority, TX
+Open coast            Albany Port District, NY, Baltimore, MD, Bosto...
+River / inland        Beaumont, TX, Houston Port Authority, TX, New ...
+== grouped (all events)
+   grouping                 level  window  n_events  n_ports  hours   co2  co2_lo  co2_hi   nox  share_responding  share_rel_decoupled
+ port_type                 Cargo   storm        91       14  0.933 0.934   0.859   1.004 0.927             0.176                0.055
+ port_type                Energy   storm       123       15  0.883 0.751   0.632   0.860 0.740             0.390                0.171
+ port_type                 Mixed   storm       103       15  0.785 0.652   0.545   0.748 0.630             0.427                0.204
+ port_type               Service   storm        22        2  1.072 0.801   0.660   0.917 0.800             0.318                0.091
+ port_type                 Cargo   after        91       14  1.010 1.031   0.993   1.082 1.025             0.066                0.011
+ port_type                Energy   after       123       15  1.086 1.071   1.019   1.117 1.032             0.106                0.016
+ port_type                 Mixed   after       103       15  1.050 1.072   1.017   1.140 1.059             0.165                0.087
+ port_type               Service   after        22        2  0.967 0.965   0.898   1.036 0.995             0.136                0.000
+ port_type                 Cargo event30        91       14  1.006 1.015   0.985   1.053 1.005             0.066                0.022
+ port_type                Energy event30       123       15  1.046 1.018   0.977   1.050 1.004             0.122                0.016
+ port_type                 Mixed event30       103       15  1.014 1.004   0.969   1.039 0.995             0.184                0.087
+ port_type               Service event30        22        2  0.991 0.956   0.907   1.012 0.981             0.136                0.045
+    layout    Coastal, anchorage   storm        17        2  0.903 0.803   0.680   0.940 0.784             0.294                0.118
+    layout            Open coast   storm       243       35  0.864 0.736   0.656   0.812 0.728             0.354                0.132
+    layout        River / inland   storm        79        9  0.919 0.780   0.629   0.905 0.767             0.304                0.190
+    layout    Coastal, anchorage   after        17        2  1.202 1.141   1.025   1.283 1.052             0.235                0.059
+    layout            Open coast   after       243       35  1.022 1.052   1.013   1.095 1.040             0.111                0.041
+    layout        River / inland   after        79        9  1.070 1.056   0.997   1.113 1.066             0.101                0.013
+    layout    Coastal, anchorage event30        17        2  1.099 1.065   0.992   1.134 1.028             0.118                0.000
+    layout            Open coast event30       243       35  1.004 1.003   0.980   1.026 0.996             0.111                0.049
+    layout        River / inland event30        79        9  1.058 1.019   0.975   1.059 1.030             0.177                0.025
+    region              Atlantic   storm       142       22  0.882 0.772   0.645   0.889 0.766             0.218                0.113
+    region                  Gulf   storm       197       24  0.872 0.724   0.640   0.809 0.695             0.426                0.168
+    region              Atlantic   after       142       22  1.022 1.056   1.002   1.110 1.049             0.099                0.042
+    region                  Gulf   after       197       24  1.054 1.060   1.019   1.103 1.031             0.127                0.030
+    region              Atlantic event30       142       22  1.005 1.007   0.981   1.037 1.002             0.106                0.070
+    region                  Gulf event30       197       24  1.027 1.010   0.977   1.044 0.994             0.142                0.020
+dist_class                <50 km   storm        77       35  0.868 0.804   0.721   0.867 0.787             0.325                0.078
+dist_class             50–100 km   storm        96       41  0.881 0.737   0.662   0.827 0.726             0.354                0.125
+dist_class            100–200 km   storm       166       45  0.876 0.722   0.623   0.835 0.711             0.337                0.187
+dist_class                <50 km   after        77       35  1.013 1.046   1.000   1.088 1.034             0.117                0.013
+dist_class             50–100 km   after        96       41  1.052 1.057   1.013   1.111 1.039             0.094                0.021
+dist_class            100–200 km   after       166       45  1.048 1.063   1.015   1.122 1.046             0.127                0.054
+dist_class                <50 km event30        77       35  1.004 1.016   0.988   1.042 1.004             0.130                0.039
+dist_class             50–100 km event30        96       41  1.025 1.003   0.957   1.052 0.994             0.125                0.031
+dist_class            100–200 km event30       166       45  1.020 1.008   0.984   1.034 1.000             0.127                0.048
+ dur_class              1–2 days   storm       148       45  0.914 0.811   0.727   0.890 0.804             0.297                0.162
+ dur_class              3–4 days   storm       128       45  0.851 0.705   0.572   0.818 0.679             0.352                0.133
+ dur_class               ≥5 days   storm        63       32  0.876 0.747   0.632   0.887 0.742             0.413                0.127
+ dur_class              1–2 days   after       148       45  1.041 1.047   0.997   1.098 1.032             0.122                0.034
+ dur_class              3–4 days   after       128       45  1.017 1.060   0.998   1.141 1.051             0.102                0.047
+ dur_class               ≥5 days   after        63       32  1.099 1.078   1.031   1.118 1.045             0.127                0.016
+ dur_class              1–2 days event30       148       45  1.024 1.009   0.975   1.045 0.999             0.095                0.034
+ dur_class              3–4 days event30       128       45  1.006 1.011   0.982   1.044 1.005             0.156                0.047
+ dur_class               ≥5 days event30        63       32  1.031 1.002   0.942   1.056 0.988             0.143                0.048
+ intensity      Hurricane ≥64 kt   storm        67       26  0.668 0.470   0.339   0.580 0.462             0.716                0.388
+ intensity    Strong TS 50–63 kt   storm        52       32  0.907 0.721   0.629   0.772 0.694             0.385                0.154
+ intensity Tropical storm <50 kt   storm       220       46  0.939 0.847   0.765   0.926 0.845             0.214                0.068
+ intensity      Hurricane ≥64 kt   after        67       26  1.045 1.077   0.975   1.197 1.049             0.239                0.090
+ intensity    Strong TS 50–63 kt   after        52       32  1.022 1.041   0.991   1.093 1.040             0.077                0.019
+ intensity Tropical storm <50 kt   after       220       46  1.044 1.055   1.020   1.090 1.039             0.086                0.023
+ intensity      Hurricane ≥64 kt event30        67       26  1.017 1.010   0.964   1.057 0.997             0.179                0.045
+ intensity    Strong TS 50–63 kt event30        52       32  0.985 0.968   0.921   1.028 0.971             0.096                0.038
+ intensity Tropical storm <50 kt event30       220       46  1.027 1.018   0.992   1.045 1.008             0.118                0.041
+== grouped (strong TS + hurricanes)
+  grouping              level  window  n_events  hours   co2  co2_lo  co2_hi   nox
+port_type              Cargo   storm        17  0.754 0.689   0.404   0.760 0.721
+port_type             Energy   storm        43  0.823 0.703   0.509   0.833 0.752
+port_type              Mixed   storm        50  0.706 0.525   0.397   0.640 0.498
+port_type            Service   storm         9  0.984 0.758   0.443   0.940 0.762
+port_type              Cargo   after        17  1.012 1.027   0.897   1.210 1.062
+port_type             Energy   after        43  1.086 1.067   0.976   1.159 1.024
+port_type              Mixed   after        50  1.051 1.074   0.990   1.173 1.053
+port_type            Service   after         9  0.921 0.933   0.814   1.047 0.973
+port_type              Cargo event30        17  1.004 0.990   0.913   1.130 1.005
+port_type             Energy event30        43  1.047 1.007   0.934   1.075 0.996
+port_type              Mixed event30        50  1.002 0.992   0.951   1.040 0.982
+port_type            Service event30         9  0.947 0.925   0.877   0.988 0.956
+   layout Coastal, anchorage   storm         5  0.698 0.738   0.465   1.060 0.895
+   layout         Open coast   storm        89  0.761 0.570   0.451   0.672 0.553
+   layout     River / inland   storm        25  0.944 0.687   0.505   0.808 0.662
+   layout Coastal, anchorage   after         5  1.183 1.144   1.028   1.291 0.951
+   layout         Open coast   after        89  1.022 1.058   0.993   1.140 1.047
+   layout     River / inland   after        25  1.097 1.072   0.921   1.230 1.090
+   layout Coastal, anchorage event30         5  1.099 1.056   0.923   1.183 1.003
+   layout         Open coast event30        89  0.989 0.989   0.952   1.028 0.984
+   layout     River / inland event30        25  1.093 1.012   0.935   1.072 1.031
+== determinants (OLS, standardized; * p<.05)
+ outcome                     CO2, 10 days after  CO2, storm window  CO2, whole event  Decoupling gap, 10 days after  Decoupling gap, storm window  NOx, whole event  Ship-hours, storm window
+label                                                                                                                                                                                       
+Atlantic (vs Gulf)                      -0.121              0.210            -0.058                         -0.036                        -0.038            -0.061                     0.248
+Distance (log)                           0.022              0.030             0.006                         -0.004                        -0.019             0.008                     0.048
+Duration                                 0.008              0.003             0.009                          0.002                         0.027             0.005                    -0.024
+Landfall                                 0.130              0.401             0.090                          0.095                         0.170             0.101                     0.231
+Open-water share                         0.013             -0.032             0.002                         -0.012                         0.020             0.004                    -0.052
+Passenger share                          0.033             -0.100             0.009                          0.025                        -0.029             0.015                    -0.070
+Port size (log normal CO2)              -0.033              0.021            -0.037                          0.002                         0.019            -0.028                     0.002
+Rainfall                                 0.018              0.000             0.001                          0.009                        -0.017            -0.016                     0.018
+Service-craft share                     -0.034              0.042            -0.022                         -0.004                        -0.015            -0.021                     0.057
+Storm surge                              0.014             -0.030            -0.003                          0.001                         0.019            -0.009                    -0.050
+Surge/rain not observed                 -0.001             -0.201            -0.035                          0.024                        -0.087            -0.035                    -0.114
+Tanker share                            -0.043             -0.055            -0.036                         -0.033                        -0.077            -0.030                     0.023
+Waiting-zone share                       0.015              0.053             0.010                         -0.008                         0.042             0.009                     0.011
+Wind at closest approach                -0.020             -0.283             0.001                         -0.018                        -0.131            -0.009                    -0.152
+Year                                    -0.002              0.032            -0.002                         -0.003                         0.024            -0.003                     0.007
+                      outcome                      label   coef     lo     hi     p
+            CO2, storm window   Wind at closest approach -0.283 -0.422 -0.143 0.000
+            CO2, storm window                   Landfall  0.401  0.014  0.788 0.042
+     Ship-hours, storm window   Wind at closest approach -0.152 -0.234 -0.070 0.000
+     Ship-hours, storm window             Distance (log)  0.048  0.004  0.092 0.032
+     Ship-hours, storm window        Service-craft share  0.057  0.007  0.107 0.025
+     Ship-hours, storm window            Passenger share -0.070 -0.132 -0.009 0.025
+     Ship-hours, storm window           Open-water share -0.052 -0.097 -0.006 0.026
+     Ship-hours, storm window                   Landfall  0.231  0.021  0.441 0.031
+     Ship-hours, storm window         Atlantic (vs Gulf)  0.248  0.035  0.461 0.023
+ Decoupling gap, storm window   Wind at closest approach -0.131 -0.206 -0.056 0.001
+ Decoupling gap, storm window               Tanker share -0.077 -0.148 -0.007 0.032
+           CO2, 10 days after Port size (log normal CO2) -0.033 -0.054 -0.011 0.003
+           CO2, 10 days after        Service-craft share -0.034 -0.061 -0.008 0.012
+           CO2, 10 days after            Passenger share  0.033  0.002  0.064 0.035
+           CO2, 10 days after                   Landfall  0.130  0.040  0.221 0.005
+           CO2, 10 days after         Atlantic (vs Gulf) -0.121 -0.216 -0.025 0.013
+Decoupling gap, 10 days after            Passenger share  0.025  0.003  0.046 0.023
+Decoupling gap, 10 days after                   Landfall  0.095  0.046  0.143 0.000
+             CO2, whole event Port size (log normal CO2) -0.037 -0.056 -0.018 0.000
+             CO2, whole event               Tanker share -0.036 -0.072 -0.000 0.049
+             CO2, whole event        Service-craft share -0.022 -0.039 -0.006 0.006
+             CO2, whole event                   Landfall  0.090  0.008  0.172 0.032
+             NOx, whole event                   Rainfall -0.016 -0.031 -0.001 0.035
+             NOx, whole event Port size (log normal CO2) -0.028 -0.043 -0.012 0.000
+             NOx, whole event               Tanker share -0.030 -0.057 -0.002 0.035
+             NOx, whole event        Service-craft share -0.021 -0.035 -0.007 0.003
+             NOx, whole event                   Landfall  0.101  0.009  0.194 0.032
+             NOx, whole event    Surge/rain not observed -0.035 -0.067 -0.003 0.033
+WLS significant:
+                       outcome                      label   coef     p
+            CO2, storm window   Wind at closest approach -0.214 0.000
+            CO2, storm window                Storm surge -0.146 0.012
+            CO2, storm window            Passenger share -0.135 0.026
+            CO2, storm window         Waiting-zone share  0.048 0.033
+            CO2, storm window    Surge/rain not observed -0.316 0.007
+     Ship-hours, storm window   Wind at closest approach -0.126 0.004
+     Ship-hours, storm window                Storm surge -0.146 0.007
+     Ship-hours, storm window            Passenger share -0.104 0.023
+     Ship-hours, storm window    Surge/rain not observed -0.178 0.004
+ Decoupling gap, storm window   Wind at closest approach -0.092 0.000
+ Decoupling gap, storm window               Tanker share -0.097 0.002
+           CO2, 10 days after                   Rainfall  0.048 0.004
+           CO2, 10 days after        Service-craft share -0.031 0.019
+           CO2, 10 days after            Passenger share  0.044 0.000
+           CO2, 10 days after                   Landfall  0.093 0.024
+           CO2, 10 days after         Atlantic (vs Gulf) -0.109 0.038
+Decoupling gap, 10 days after   Wind at closest approach -0.020 0.005
+Decoupling gap, 10 days after            Passenger share  0.021 0.041
+Decoupling gap, 10 days after                   Landfall  0.055 0.002
+             CO2, whole event                   Rainfall  0.026 0.035
+             CO2, whole event Port size (log normal CO2) -0.029 0.006
+             CO2, whole event               Tanker share -0.033 0.031
+             CO2, whole event        Service-craft share -0.024 0.004
+             CO2, whole event                   Landfall  0.088 0.014
+             NOx, whole event Port size (log normal CO2) -0.023 0.003
+             NOx, whole event        Service-craft share -0.019 0.009
+             NOx, whole event                   Landfall  0.094 0.018
+== class counts
+  grouping                 level window   n  no response  coupled  relative (amplified)  relative (damped)  absolute  no data
+intensity      Hurricane ≥64 kt  storm  67           18       22                    24                  2         0        1
+intensity    Strong TS 50–63 kt  storm  52           32       12                     8                  0         0        0
+intensity Tropical storm <50 kt  storm 220          173       31                    15                  0         1        0
+port_type                 Cargo  storm  91           75       11                     5                  0         0        0
+port_type                Energy  storm 123           75       26                    19                  2         1        0
+port_type                 Mixed  storm 103           58       23                    21                  0         0        1
+port_type               Service  storm  22           15        5                     2                  0         0        0
+   layout    Coastal, anchorage  storm  17           12        3                     1                  1         0        0
+   layout            Open coast  storm 243          156       53                    31                  1         1        1
+   layout        River / inland  storm  79           55        9                    15                  0         0        0
+== (5) JIT
+  grouping                 level  n_events  net_excess_wait_h  fuel_saving_index_t  share_of_national
+intensity      Hurricane ≥64 kt        67          34667.108            72679.389              0.473
+intensity    Strong TS 50–63 kt        52           2051.927             3875.461              0.025
+intensity Tropical storm <50 kt       220          39753.191            77096.765              0.502
+port_type                 Cargo        91           1945.600             3598.630              0.023
+port_type                Energy       123          52969.086           101534.549              0.661
+port_type                 Mixed       103          21540.466            49051.341              0.319
+port_type               Service        22             17.074             -532.905             -0.003
+   layout    Coastal, anchorage        17          35515.874            64580.914              0.420
+   layout            Open coast       243          31066.008            67549.850              0.440
+   layout        River / inland        79           9890.344            21520.850              0.140
+   region              Atlantic       142           5212.295            12884.690              0.084
+   region                  Gulf       197          71259.931           140766.925              0.916
+top ports (all storms):
+ port
+Galveston, TX                       0.327
+Plaquemines Port District, LA       0.214
+Sabine Pass Port Authority, TX      0.093
+South Louisiana, LA, Port of        0.074
+Port of Pascagoula, MS              0.063
+Lake Charles Harbor District, LA    0.040
+New Orleans, LA                     0.034
+Port of Savannah, GA                0.030
+top ports (hurricanes):
+ port
+Plaquemines Port District, LA       0.479
+Galveston, TX                       0.107
+South Louisiana, LA, Port of        0.074
+Port of Pascagoula, MS              0.055
+PortMiami, FL                       0.052
+Lake Charles Harbor District, LA    0.048
+New Orleans, LA                     0.036
+Port of Greater Baton Rouge, LA     0.035

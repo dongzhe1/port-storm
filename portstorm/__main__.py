@@ -9,7 +9,7 @@ COMMANDS = {
     "covariates": "covariates", "fleet": "fleet", "fuel": "fuel", "zones": "zones",
     "tiers": "tiers", "sulfur": "sulfur", "gaps": "gaps", "resilience": "resilience",
     "elasticity": "elasticity", "window": "window", "cyport": "cyport",
-    "archive": "archive",
+    "archive": "archive", "load": "engine_load", "weather": "weather", "revision": "revision",
 }
 
 

@@ -144,7 +144,6 @@ Dd = pd.read_csv(os.path.join(OUT, "panel_daily.csv.gz")); Dd = Dd[Dd.placebo_ye
 EFN = {"main_big": 91.9, "aux": 52.6, "boiler": 6.6}          # tankers and cargo ships: slow-speed main engines
 ENG = [("me_fuel_t", "main_big"), ("ae_fuel_t", "aux"), ("boiler_fuel_t", "boiler")]
 J = pd.read_csv(os.path.join(OUT, "jit_pairs.csv")); J = J[J.window == "queue"]
-PER_H = 72 * (1 - (72 / 96) ** 2) / 24
 rows = []
 for (sid, port), d in Dd.groupby(["SID", "port"]):
     k = int(d.k_days.iloc[0]); x = d.set_index("rel_day")
@@ -177,12 +176,15 @@ for (sid, port), d in Dd.groupby(["SID", "port"]):
     r["normal_co2_day"] = x["exp:all|total|co2_t"].loc[-2:k + 29].sum() / (k + 32)
     rows.append(r)
 I = pd.DataFrame(rows).merge(P[["SID", "port", "storm", "season", "intensity"]], on=["SID", "port"])
-js = J.assign(s=J.net_excess_wait_h * J.f_main_t_per_h * PER_H).groupby(["SID", "port"]).s.sum().rename("main_fuel_saved_t")
+js = J.groupby(["SID", "port"])[["central_me_fuel_saved_t", "central_ae_fuel_added_t", "central_boiler_fuel_added_t"]].sum().rename(
+    columns={"central_me_fuel_saved_t": "main_fuel_saved_t", "central_ae_fuel_added_t": "aux_fuel_added_t",
+             "central_boiler_fuel_added_t": "boiler_fuel_added_t"})          # step 05, T = 72 h, W = 24 h
 I = I.merge(js, left_on=["SID", "port"], right_index=True, how="left")
 for m in ("co2", "nox", "hotel_nox"):
     I[f"x_wait_{m}"] = I[f"obs_wait_{m}"] - I[f"exp_wait_{m}"]
 I["x_all_co2"] = I.obs_all_co2 - I.exp_all_co2; I["x_all_nox"] = I.obs_all_nox - I.exp_all_nox
-I["co2_avoided_t"] = I.main_fuel_saved_t * 3.114; I["nox_avoided_t"] = I.main_fuel_saved_t * EFN["main_big"] / 1000
+I["co2_avoided_t"] = (I.main_fuel_saved_t - I.aux_fuel_added_t - I.boiler_fuel_added_t) * 3.114
+I["nox_avoided_t"] = (I.main_fuel_saved_t * EFN["main_big"] - I.aux_fuel_added_t * EFN["aux"] - I.boiler_fuel_added_t * EFN["boiler"]) / 1000
 I.to_csv(os.path.join(OUT, "rev_intervention_events.csv"), index=False)
 H = I[I.intensity == INTS[2]]
 N_PORTDAYS = PT.shape[0] * len(pd.date_range("2015-01-01", "2023-12-31"))
